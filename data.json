@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T23:31:55.049477+00:00",
+ "generated": "2026-11-28T23:47:12.692938+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Vegas",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F131/index.m3u8?st=sV4t4cQWQkzklv6QsEuYtA&e=1795917626"
+     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=2bfksiNd1sHlEcEmnB-Ufg&e=1795919696"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "540p",
-     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=UaLF1rBAv2udvxcAdld-tA&e=1795917646"
+     "url": "https://candyshop.st/live3/F146/index.m3u8?st=3kLUDUs92qGbhxHBzEXYUA&e=1795919716"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=7ncRatGCV2umDpmsyqrcKA&e=1795917711"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=N1B7uUQhiOtyGWl-uhnj-Q&e=1795919772"
     }
    ]
   },
@@ -33,11 +33,15 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F137/index.m3u8?st=2VqcPAUWDtQYx7KTgXXUjA&e=1795917772"
+     "url": "https://candyshop.st/live3/F137/index.m3u8?st=ki3PGKwINy6pATQep_4B7Q&e=1795919847"
     },
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F138/index.m3u8?st=zs5hyLJICHKU92ja7rGj9g&e=1795917800"
+     "url": "https://candyshop.st/live3/F138/index.m3u8?st=ikZ19O6tM2Hz2DoWkO4SuQ&e=1795919871"
+    },
+    {
+     "name": "540p home",
+     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=7hXm1jXL4EB98Z2EUfrkoA&e=1795919852"
     }
    ]
   },
@@ -46,7 +50,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=Ra5Qw6juraleFZImdo9yfA&e=1795917735"
+     "url": "https://candyshop.st/live3/F134/index.m3u8?st=MpHf3_2qNHZnzxpQfWbr1g&e=1795919812"
     }
    ]
   },
@@ -55,7 +59,11 @@
    "feeds": [
     {
      "name": "540p french",
-     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=9A_qSNaNWRdndwIFOTevxw&e=1795917872"
+     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=cpVoHVy7v_YYtTvhuDI4vA&e=1795919944"
+    },
+    {
+     "name": "away",
+     "url": "https://candyshop.st/live3/F172/index.m3u8?st=xu9cd-SluQYArk_uNEjXZA&e=1795919935"
     }
    ]
   },
@@ -64,11 +72,20 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F140/index.m3u8?st=tDnxHH5g_rR5Vk_esuwoVQ&e=1795917827"
+     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=DoT15qVDo6o40pRV2iHu5A&e=1795919901"
     },
     {
      "name": "720p home",
-     "url": "https://candyshop.st/live3/F139/index.m3u8?st=I9dC4_EjxdukEcHBWP4wfg&e=1795917818"
+     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=t2Z5HnKqPlznfYSbqtNdMw&e=1795919889"
+    }
+   ]
+  },
+  {
+   "title": "Washington - St. Louis",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge1.candyshop.st/live3/F174/index.m3u8?st=css-w-BfWzmlTtn8YHJnKw&e=1795919960"
     }
    ]
   },
@@ -76,8 +93,12 @@
    "title": "Winnipeg - New Jersey",
    "feeds": [
     {
+     "name": "1080p away",
+     "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=jGM3qBmYNXreM-8ngEGhGw&e=1795919832"
+    },
+    {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=hStwxpd4-nj1TiTggCeM4Q&e=1795917749"
+     "url": "https://candyshop.st/live3/F135/index.m3u8?st=x3v5k3LFPR2MNEoUXERCAQ&e=1795919827"
     }
    ]
   },
@@ -86,11 +107,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F177/index.m3u8?st=QuEjirhOPx44ZS68pdxXaQ&e=1795917898"
+     "url": "https://edge1.candyshop.st/live3/F177/index.m3u8?st=FGOm2084OWIJFtY1w_Uk9A&e=1795919973"
     },
     {
      "name": "720p home",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=kwPT3MTOQSbPov4v88JMmg&e=1795917890"
+     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=Qvgmu22cFlwOa3n_8AjOFg&e=1795919967"
     }
    ]
   }
