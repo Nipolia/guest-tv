@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T23:01:56.786408+00:00",
+ "generated": "2026-11-28T23:17:07.520354+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Vegas",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=TnddaayFK7y9h3hXMduq1w&e=1795915646"
+     "url": "https://candyshop.st/live3/F131/index.m3u8?st=sV4t4cQWQkzklv6QsEuYtA&e=1795917626"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "540p",
-     "url": "https://candyshop.st/live3/F146/index.m3u8?st=pm8BAH2HT3ZuTw5uH11k5g&e=1795915667"
+     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=UaLF1rBAv2udvxcAdld-tA&e=1795917646"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=qZCg0ynQx9Z1a8BYkjj-jg&e=1795915737"
+     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=7ncRatGCV2umDpmsyqrcKA&e=1795917711"
     }
    ]
   },
@@ -32,8 +32,21 @@
    "title": "Calgary - NY",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=rmRuTaxAN6CNJWVGG5bWFg&e=1795915776"
+     "name": "1080p home",
+     "url": "https://candyshop.st/live3/F137/index.m3u8?st=2VqcPAUWDtQYx7KTgXXUjA&e=1795917772"
+    },
+    {
+     "name": "720p away",
+     "url": "https://candyshop.st/live3/F138/index.m3u8?st=zs5hyLJICHKU92ja7rGj9g&e=1795917800"
+    }
+   ]
+  },
+  {
+   "title": "Nashville - Detroit",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=Ra5Qw6juraleFZImdo9yfA&e=1795917735"
     }
    ]
   },
@@ -42,7 +55,46 @@
    "feeds": [
     {
      "name": "540p french",
-     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=xf2EfBeglOiozhEvih-tpA&e=1795915835"
+     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=9A_qSNaNWRdndwIFOTevxw&e=1795917872"
+    },
+    {
+     "name": "away",
+     "url": "https://edge.candyshop.st/live3/F172/index.m3u8?st=8u5obsPFXnihczO-gjVqQg&e=1795917862"
+    }
+   ]
+  },
+  {
+   "title": "Toronto - Pittsburgh",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge.candyshop.st/live3/F140/index.m3u8?st=tDnxHH5g_rR5Vk_esuwoVQ&e=1795917827"
+    },
+    {
+     "name": "720p home",
+     "url": "https://candyshop.st/live3/F139/index.m3u8?st=I9dC4_EjxdukEcHBWP4wfg&e=1795917818"
+    }
+   ]
+  },
+  {
+   "title": "Winnipeg - New Jersey",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=hStwxpd4-nj1TiTggCeM4Q&e=1795917749"
+    }
+   ]
+  },
+  {
+   "title": "NY - Philadelphia",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://candyshop.st/live3/F177/index.m3u8?st=QuEjirhOPx44ZS68pdxXaQ&e=1795917898"
+    },
+    {
+     "name": "720p home",
+     "url": "https://candyshop.st/live3/F175/index.m3u8?st=kwPT3MTOQSbPov4v88JMmg&e=1795917890"
     }
    ]
   }
