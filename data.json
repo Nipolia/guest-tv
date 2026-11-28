@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:02:04.888501+00:00",
+ "generated": "2026-11-28T21:16:55.255397+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Vegas",
@@ -7,6 +7,15 @@
     {
      "name": "1080p away",
      "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=-MIIPACke5kTY10DjYc7YA&e=1795909893"
+    }
+   ]
+  },
+  {
+   "title": "Montr\u00e9al - Vegas (french(ca))",
+   "feeds": [
+    {
+     "name": "720p",
+     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=0QnssUdLD0mXGZEZ_Wv-tQ&e=1795910743"
     }
    ]
   }
