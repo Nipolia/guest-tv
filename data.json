@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:02:01.804224+00:00",
+ "generated": "2026-11-29T01:17:01.900271+00:00",
  "games": [
   {
    "title": "Tampa Bay - Florida",
@@ -84,7 +84,7 @@
      "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=anareWrDBWFWb9BWGdKJ5g&e=1795924001"
     },
     {
-     "name": "720p home",
+     "name": "540p home",
      "url": "https://candyshop.st/live3/F175/index.m3u8?st=Bj9qEzGENSoOYXAwReb3UA&e=1795923975"
     }
    ]
