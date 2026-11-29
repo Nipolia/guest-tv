@@ -1,21 +1,16 @@
 {
- "generated": "2026-11-29T22:17:02.987638+00:00",
+ "generated": "2026-11-29T22:31:59.757745+00:00",
  "games": [
   {
    "title": "Vancouver - Boston",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=lupttPQa3lzq7ly3npZUTQ&e=1795999464"
-    }
-   ]
-  },
-  {
-   "title": "Minnesota - Chicago",
-   "feeds": [
+     "name": "1080p home",
+     "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=7pbMQvENgKb_YwQpkPwJNw&e=1796001297"
+    },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=WU9NEBn8kFzwPPc7f1YAzw&e=1795999378"
+     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=qauow1oS5qfj0XEIgVnMjA&e=1796001297"
     }
    ]
   }
