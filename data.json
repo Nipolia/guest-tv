@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:02:08.029557+00:00",
+ "generated": "2026-11-29T04:16:54.152123+00:00",
  "games": [
   {
    "title": "NY - Philadelphia",
@@ -7,10 +7,6 @@
     {
      "name": "720p away",
      "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=QEzTqprg1hDxC7zC5wEnFQ&e=1795935464"
-    },
-    {
-     "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=FO_R871wDvKIw8VS5-MbeQ&e=1795935449"
     }
    ]
   },
