@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:47:12.692938+00:00",
+ "generated": "2026-11-29T00:01:58.123392+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Vegas",
@@ -32,10 +32,6 @@
    "title": "Calgary - NY",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F137/index.m3u8?st=ki3PGKwINy6pATQep_4B7Q&e=1795919847"
-    },
-    {
      "name": "720p away",
      "url": "https://candyshop.st/live3/F138/index.m3u8?st=ikZ19O6tM2Hz2DoWkO4SuQ&e=1795919871"
     },
@@ -46,24 +42,11 @@
    ]
   },
   {
-   "title": "Nashville - Detroit",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F134/index.m3u8?st=MpHf3_2qNHZnzxpQfWbr1g&e=1795919812"
-    }
-   ]
-  },
-  {
    "title": "Ottawa - Carolina",
    "feeds": [
     {
      "name": "540p french",
      "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=cpVoHVy7v_YYtTvhuDI4vA&e=1795919944"
-    },
-    {
-     "name": "away",
-     "url": "https://candyshop.st/live3/F172/index.m3u8?st=xu9cd-SluQYArk_uNEjXZA&e=1795919935"
     }
    ]
   },
@@ -73,10 +56,6 @@
     {
      "name": "1080p away",
      "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=DoT15qVDo6o40pRV2iHu5A&e=1795919901"
-    },
-    {
-     "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=t2Z5HnKqPlznfYSbqtNdMw&e=1795919889"
     }
    ]
   },
@@ -93,12 +72,8 @@
    "title": "Winnipeg - New Jersey",
    "feeds": [
     {
-     "name": "1080p away",
+     "name": "720p away",
      "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=jGM3qBmYNXreM-8ngEGhGw&e=1795919832"
-    },
-    {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F135/index.m3u8?st=x3v5k3LFPR2MNEoUXERCAQ&e=1795919827"
     }
    ]
   },
@@ -111,7 +86,7 @@
     },
     {
      "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=Qvgmu22cFlwOa3n_8AjOFg&e=1795919967"
+     "url": "https://candyshop.st/live3/F175/index.m3u8?st=XnfdBbVJl-VBzf55eRiP8g&e=1795920583"
     }
    ]
   }
