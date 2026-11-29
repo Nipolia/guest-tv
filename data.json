@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:31:56.216768+00:00",
+ "generated": "2026-11-29T00:47:00.476032+00:00",
  "games": [
   {
    "title": "Tampa Bay - Florida",
@@ -14,7 +14,7 @@
    "title": "Calgary - NY",
    "feeds": [
     {
-     "name": "720p home",
+     "name": "1080p home",
      "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=TxkA6qKR35THNmwaXpCuXg&e=1795921811"
     },
     {
@@ -82,10 +82,6 @@
     {
      "name": "720p away",
      "url": "https://candyshop.st/live3/F177/index.m3u8?st=nhV94V4NZF3EvU1ZhQcslA&e=1795921983"
-    },
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=Bd37kV54wczVlPT4PPwfvw&e=1795921975"
     }
    ]
   }
