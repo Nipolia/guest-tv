@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:02:17.974230+00:00",
+ "generated": "2026-11-29T02:17:11.753786+00:00",
  "games": [
   {
    "title": "Tampa Bay - Florida",
@@ -29,15 +29,6 @@
     {
      "name": "540p home",
      "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=6OwWMwE_78_71LRbh1HCEA&e=1795927790"
-    }
-   ]
-  },
-  {
-   "title": "Ottawa - Carolina",
-   "feeds": [
-    {
-     "name": "away",
-     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=uEQIpf2kn77ukEKK6D0aTw&e=1795927992"
     }
    ]
   },
@@ -117,10 +108,6 @@
     {
      "name": "1080p home",
      "url": "https://candyshop.st/live3/F179/index.m3u8?st=-Y3X4RzMVhBsnVkDazmi8Q&e=1795928112"
-    },
-    {
-     "name": "720p away",
-     "url": "https://candyshop.st/live3/F180/index.m3u8?st=2uf151dK6o1KezeIYgCrEg&e=1795928135"
     }
    ]
   }
