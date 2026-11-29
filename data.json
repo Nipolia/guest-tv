@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T01:47:02.519602+00:00",
+ "generated": "2026-11-29T02:02:17.974230+00:00",
  "games": [
   {
    "title": "Tampa Bay - Florida",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=Rg77Hh9e4dQHZ82L3RUs0Q&e=1795925726"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=LiXhmdS9n6YZqqyEoSyTBA&e=1795927767"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=tA-D8WfbwkrQCVsHpzI5IA&e=1795925820"
+     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=ene2uAwATWXG2zcH1FPkHw&e=1795927862"
     },
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F138/index.m3u8?st=eZgpdKBlJyyGwrOWWMqdjg&e=1795925846"
+     "url": "https://edge1.candyshop.st/live3/F138/index.m3u8?st=qFGHa4entqoOpmWp-tsbrw&e=1795927887"
     }
    ]
   },
@@ -28,7 +28,16 @@
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F134/index.m3u8?st=NJdM7RGFI4WpyZBHxKeEPw&e=1795925752"
+     "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=6OwWMwE_78_71LRbh1HCEA&e=1795927790"
+    }
+   ]
+  },
+  {
+   "title": "Ottawa - Carolina",
+   "feeds": [
+    {
+     "name": "away",
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=uEQIpf2kn77ukEKK6D0aTw&e=1795927992"
     }
    ]
   },
@@ -37,11 +46,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=Xa0FTTALuIv9J8VCqPnr6Q&e=1795925870"
+     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=M8xHXaoPc49okLO65Gxbkw&e=1795927910"
     },
     {
      "name": "540p away",
-     "url": "https://candyshop.st/live3/F140/index.m3u8?st=ODOz77AmGKt3C1EJt4HZTw&e=1795925900"
+     "url": "https://candyshop.st/live3/F140/index.m3u8?st=-sGXdmsfAiTrnpRwZLHH5Q&e=1795927940"
     }
    ]
   },
@@ -50,7 +59,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://candyshop.st/live3/F174/index.m3u8?st=96RLn1zOqf4s1Q7Xg-o9cA&e=1795925996"
+     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=__k0hD2QSqIz7dhz6t2sRw&e=1795928037"
     }
    ]
   },
@@ -59,11 +68,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=8utVJOTh0yRnkkF05GEqnw&e=1795925783"
+     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=P7ZOCfgDKZ8rNCdh1UoVPA&e=1795927824"
     },
     {
      "name": "540p away",
-     "url": "https://edge1.candyshop.st/live3/F136/index.m3u8?st=kRwLlh3iMcqdQnnLCrwB_Q&e=1795925812"
+     "url": "https://edge1.candyshop.st/live3/F136/index.m3u8?st=NO8BqqMLNSiJjeupQtnoWw&e=1795927853"
     }
    ]
   },
@@ -72,11 +81,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F177/index.m3u8?st=0ZEoltf8VXOc1z_4BP633g&e=1795926029"
+     "url": "https://edge1.candyshop.st/live3/F177/index.m3u8?st=eKJzlTEeJ7E0Y-BvZ3erng&e=1795928069"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F175/index.m3u8?st=6ze4psjlbPidSNLpiDWaGg&e=1795926004"
+     "url": "https://edge.candyshop.st/live3/F175/index.m3u8?st=5w4pUlYRkVGCYpUwbMaKUA&e=1795928042"
     }
    ]
   },
@@ -85,11 +94,20 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F178/index.m3u8?st=gQAyBoJUm68RZ-4iJyaVtw&e=1795926068"
+     "url": "https://candyshop.st/live3/F178/index.m3u8?st=4-Dv2iSCL55c81oNzCywOw&e=1795928107"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=1yBqDw5-dtTgI_mL5iZC-w&e=1795926043"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=7V48h0MiYUlgjlZuwe-vRw&e=1795928088"
+    }
+   ]
+  },
+  {
+   "title": "Anaheim - Los Angeles",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://edge.candyshop.st/live3/F182/index.m3u8?st=tPDb-ahsPV0AFkrwLnTsJA&e=1795928144"
     }
    ]
   },
@@ -98,11 +116,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F179/index.m3u8?st=VxPvs_PU0ZOS37CTmBZz4Q&e=1795926073"
+     "url": "https://candyshop.st/live3/F179/index.m3u8?st=-Y3X4RzMVhBsnVkDazmi8Q&e=1795928112"
     },
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=8tF36gdI3TvPR3RcUMJemw&e=1795926696"
+     "url": "https://candyshop.st/live3/F180/index.m3u8?st=2uf151dK6o1KezeIYgCrEg&e=1795928135"
     }
    ]
   }
