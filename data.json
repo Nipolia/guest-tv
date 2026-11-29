@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:17:21.676938+00:00",
+ "generated": "2026-11-29T00:31:56.216768+00:00",
  "games": [
   {
    "title": "Tampa Bay - Florida",
@@ -27,7 +27,7 @@
    "title": "Nashville - Detroit",
    "feeds": [
     {
-     "name": "720p home",
+     "name": "540p home",
      "url": "https://candyshop.st/live3/F134/index.m3u8?st=2mgCsMym2bCdWzWglag7cQ&e=1795921758"
     }
    ]
@@ -38,10 +38,6 @@
     {
      "name": "540p french",
      "url": "https://candyshop.st/live3/F146/index.m3u8?st=yGlJBjbArPwVvkZHDBpzoA&e=1795921943"
-    },
-    {
-     "name": "away",
-     "url": "https://edge.candyshop.st/live3/F172/index.m3u8?st=qqO7Dx9jtrw5xN84EfKBIA&e=1795921926"
     }
    ]
   },
@@ -49,12 +45,12 @@
    "title": "Toronto - Pittsburgh",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=PCXYKQkg0AHSpFyOvACV5A&e=1795921880"
-    },
-    {
      "name": "720p home",
      "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=tugaRiQELGAJEsn1BxwYfg&e=1795921869"
+    },
+    {
+     "name": "540p away",
+     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=PCXYKQkg0AHSpFyOvACV5A&e=1795921880"
     }
    ]
   },
@@ -71,12 +67,12 @@
    "title": "Winnipeg - New Jersey",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://candyshop.st/live3/F136/index.m3u8?st=7MXy168MmKCiaLHQZ8qOUQ&e=1795921799"
-    },
-    {
      "name": "720p home",
      "url": "https://candyshop.st/live3/F135/index.m3u8?st=Z0SGReV-o-i9iLxU3CMsiA&e=1795921780"
+    },
+    {
+     "name": "540p away",
+     "url": "https://candyshop.st/live3/F136/index.m3u8?st=7MXy168MmKCiaLHQZ8qOUQ&e=1795921799"
     }
    ]
   },
