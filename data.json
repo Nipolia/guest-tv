@@ -1,16 +1,16 @@
 {
- "generated": "2026-11-29T03:46:54.345435+00:00",
+ "generated": "2026-11-29T04:02:08.029557+00:00",
  "games": [
   {
    "title": "NY - Philadelphia",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=TWEvbXnqoxyxVrICem56Bg&e=1795933652"
+     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=QEzTqprg1hDxC7zC5wEnFQ&e=1795935464"
     },
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=xnuOdG_Uh8_m1oa2twNdKg&e=1795933646"
+     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=FO_R871wDvKIw8VS5-MbeQ&e=1795935449"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F178/index.m3u8?st=GU8ABcKl0bwT3Hkjq2uD2A&e=1795933695"
+     "url": "https://edge.candyshop.st/live3/F178/index.m3u8?st=hIg_CFXR8dxYuAgvYAtwMg&e=1795935508"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=W7XGKcrUDvQhv8-JkoxSOw&e=1795933678"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=OqzNZhHTTd8EZgFbrPPRxA&e=1795935481"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F182/index.m3u8?st=ppm81gLPtbTuK4TPTyhZvw&e=1795933754"
+     "url": "https://edge1.candyshop.st/live3/F182/index.m3u8?st=aZn7wbm8sYl06fyce5emsw&e=1795935562"
     }
    ]
   },
@@ -41,11 +41,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F179/index.m3u8?st=-0CFXrLMG7eLC2z7TX_q7Q&e=1795933706"
+     "url": "https://edge1.candyshop.st/live3/F179/index.m3u8?st=4AUlD_1mpBHuDJbOJMT5Sg&e=1795935511"
     },
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=XrYIV8Mwu0mrQDNwIbebLA&e=1795933732"
+     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=91iUp25EzFmUdCnpAClM0A&e=1795935539"
     }
    ]
   },
@@ -54,11 +54,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F184/index.m3u8?st=3SUqN4I1RWYcC1Z4SQa8DA&e=1795933787"
+     "url": "https://edge.candyshop.st/live3/F184/index.m3u8?st=bGTMSOolxirGhu-xDCZ_Tg&e=1795935592"
     },
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=0giBzTzdagYh2dvxJJKklg&e=1795933767"
+     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=e75Xanbkrh5RZpZ0BhQ8Hw&e=1795935572"
     }
    ]
   }
