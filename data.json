@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T07:16:57.712584+00:00",
+ "generated": "2026-11-29T07:31:53.814020+00:00",
  "games": [
   {
    "title": "Anaheim - Los Angeles",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F182/index.m3u8?st=ddPgbnXUnulRd-nufJr3yQ&e=1795945840"
+     "url": "https://edge1.candyshop.st/live3/F182/index.m3u8?st=bXrGHOma90hgyZTXeO7sRA&e=1795947580"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F179/index.m3u8?st=2hlbRgZh7hcOfPc8JJj_fw&e=1795945797"
+     "url": "https://edge1.candyshop.st/live3/F179/index.m3u8?st=ZoqeRPvgiohpxp5jk5dYcw&e=1795947536"
     },
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=hTxVcTJ7aEB24WggncO_1A&e=1795945812"
+     "url": "https://edge.candyshop.st/live3/F180/index.m3u8?st=9lp82I2dfyCAZH8ObSrlNw&e=1795947543"
     }
    ]
   },
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F184/index.m3u8?st=Uh5xTMPZ9-dAVmRFzuENkA&e=1795945895"
+     "url": "https://edge1.candyshop.st/live3/F184/index.m3u8?st=NCMpyBzQeDbQqz1gOIjUJw&e=1795947630"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=CdpZa3VLrAUvNgMYWzRWhQ&e=1795945855"
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=-PNaFCUGn21sCUNCgh6i9g&e=1795947594"
     }
    ]
   }
