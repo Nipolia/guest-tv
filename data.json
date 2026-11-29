@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:46:59.807564+00:00",
+ "generated": "2026-11-29T10:01:51.259135+00:00",
  "games": [
   {
    "title": "Anaheim - Los Angeles",
@@ -18,7 +18,7 @@
      "url": "https://edge1.candyshop.st/live3/F179/index.m3u8?st=bmsD5YdocOspPqmWTXfgog&e=1795956177"
     },
     {
-     "name": "away",
+     "name": "720p away",
      "url": "https://candyshop.st/live3/F180/index.m3u8?st=hPsvTxL0PN0DOo6k-s9fkg&e=1795956190"
     }
    ]
