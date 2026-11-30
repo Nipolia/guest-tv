@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T01:17:02.081568+00:00",
+ "generated": "2026-11-30T01:31:58.392313+00:00",
  "games": [
   {
    "title": "Vancouver - Boston",
@@ -11,10 +11,6 @@
     {
      "name": "540p home",
      "url": "https://candyshop.st/live3/F69/index.m3u8?st=f6dXbTc9RsUcp2mponf2Og&e=1796011678"
-    },
-    {
-     "name": "away",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=i8_KvO96sM1cIOklLesXkw&e=1796011709"
     }
    ]
   }
