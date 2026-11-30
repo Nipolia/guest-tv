@@ -1,16 +1,20 @@
 {
- "generated": "2026-11-30T01:01:57.266639+00:00",
+ "generated": "2026-11-30T01:17:02.081568+00:00",
  "games": [
   {
    "title": "Vancouver - Boston",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F132/index.m3u8?st=hTYe-3S0vF9iDsi1yUvqRg&e=1796010028"
+     "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=AbkF1awai2rqxS8ihpDGKg&e=1796011678"
     },
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=frGFL_TgCxl3YjVA4HEDMg&e=1796010028"
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=f6dXbTc9RsUcp2mponf2Og&e=1796011678"
+    },
+    {
+     "name": "away",
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=i8_KvO96sM1cIOklLesXkw&e=1796011709"
     }
    ]
   }
