@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T02:31:57.157898+00:00",
+ "generated": "2026-12-01T02:47:05.129144+00:00",
  "games": [
   {
    "title": "Carolina - NY",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=CaXvT-8RCoV4iVuaRki8CA&e=1796101336"
+     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=tMJHv3rtd7SikmyZVwiA0A&e=1796103115"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=LOGfFHAwtOGJRi9P_6fdRw&e=1796101383"
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=uH_DorOuCkaHcDIC715Xgg&e=1796103163"
     },
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=nkzHnvUGdHPoleIgMGPnlw&e=1796102199"
+     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=d8KCqBaFi9GZMKwDMrOYtg&e=1796103161"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F138/index.m3u8?st=kBm6_crobjzgDm9PwJQ-Tg&e=1796101503"
+     "url": "https://candyshop.st/live3/F138/index.m3u8?st=bc38D7l_K9cz5ujxo7UGXQ&e=1796103293"
     }
    ]
   },
@@ -37,7 +37,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F135/index.m3u8?st=PhuBWSEGgsUp2zJDlOsOiQ&e=1796101434"
+     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=fR908NSO_YO9DmuRhA1oWQ&e=1796103477"
+    },
+    {
+     "name": "720p away",
+     "url": "https://candyshop.st/live3/F136/index.m3u8?st=lxYyLwnub2EZ3v5B-wTGHA&e=1796103241"
     }
    ]
   },
@@ -45,12 +49,12 @@
    "title": "Montr\u00e9al - Utah",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=PhDVZEawuK0yrDVIGZRP1Q&e=1796101518"
+     "name": "540p french",
+     "url": "https://candyshop.st/live3/F146/index.m3u8?st=esQJ1cREPAJlIPQ3ONrGSA&e=1796103343"
     },
     {
-     "name": "540p french",
-     "url": "https://candyshop.st/live3/F146/index.m3u8?st=f4MpozAn4gbcPgXdCxTupg&e=1796101882"
+     "name": "540p home",
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=1NW_AwQt-7kLReTUAcowww&e=1796103308"
     }
    ]
   }
