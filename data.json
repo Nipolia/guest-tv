@@ -1,4 +1,23 @@
 {
- "generated": "2026-12-01T23:31:54.158795+00:00",
- "games": []
+ "generated": "2026-12-01T23:46:57.185820+00:00",
+ "games": [
+  {
+   "title": "Colorado - Boston",
+   "feeds": [
+    {
+     "name": "1080p national feed",
+     "url": "https://edge2.candyshop.st/live3/F119/index.m3u8?st=cxB7u06y5S_277zTTQUh5A&e=1796178957"
+    }
+   ]
+  },
+  {
+   "title": "Buffalo - Edmonton",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://edge3.candyshop.st/live3/F69/index.m3u8?st=BVsmRCACSIwZUvdTMQWiZQ&e=1796178981"
+    }
+   ]
+  }
+ ]
 }
