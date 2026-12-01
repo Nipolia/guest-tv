@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-01T06:01:51.729346+00:00",
+ "generated": "2026-12-01T06:16:50.386599+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Utah",
    "feeds": [
     {
      "name": "540p french",
-     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=d5fQIEluvy7pjCxm4JE-Bg&e=1796114568"
+     "url": "https://candyshop.st/live3/F146/index.m3u8?st=DVJQqpSU6wEqHx1k2u1cpA&e=1796116163"
     },
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=d4prmPDsJuYknMLbxpB4Ug&e=1796114546"
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=ZU7idrztdama00pOVhfQ2A&e=1796116497"
     }
    ]
   }
