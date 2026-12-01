@@ -1,16 +1,20 @@
 {
- "generated": "2026-12-01T05:01:55.563469+00:00",
+ "generated": "2026-12-01T05:16:53.246904+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Utah",
    "feeds": [
     {
-     "name": "540p french",
-     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=1UhtP5UqUgXvaaR1SH7nTw&e=1796111390"
+     "name": "720p away",
+     "url": "https://a90.azplay58.me/hls/streama269526/index.m3u8?cst=b2320f9e5ef8ba4c6eb1c4997d06b04b"
     },
     {
-     "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=e-hmDKztzkLL4xdbbMgnhg&e=1796111368"
+     "name": "720p home",
+     "url": "https://a75.azplay58.me/hls/streama268822/index.m3u8?cst=0b4ae081a0e1c1c82bc939ed1b87c5fc"
+    },
+    {
+     "name": "540p french",
+     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=IO2fsnmy9Ih3HaNLOs6fLw&e=1796112978"
     }
    ]
   }
