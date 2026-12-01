@@ -1,18 +1,4 @@
 {
- "generated": "2026-12-01T09:31:50.697264+00:00",
- "games": [
-  {
-   "title": "Montr\u00e9al - Utah",
-   "feeds": [
-    {
-     "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=EZOxGisH5manc8FtCuuucQ&e=1796127475"
-    },
-    {
-     "name": "540p french",
-     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=JnZB2wx_fz0q-Famo_9iHw&e=1796127764"
-    }
-   ]
-  }
- ]
+ "generated": "2026-12-01T09:46:48.246905+00:00",
+ "games": []
 }
