@@ -1,38 +1,16 @@
 {
- "generated": "2026-12-01T03:17:05.916595+00:00",
+ "generated": "2026-12-01T03:31:53.378533+00:00",
  "games": [
-  {
-   "title": "Chicago - Winnipeg",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://candyshop.st/live3/F138/index.m3u8?st=HJobrx2WXFao2e3TjlsgOg&e=1796105440"
-    }
-   ]
-  },
-  {
-   "title": "Philadelphia - Toronto",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=QpaNy8ASkf81hvnJRov6LA&e=1796105129"
-    },
-    {
-     "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F136/index.m3u8?st=MakrjH2X2DbezZU5Lv_AxQ&e=1796105445"
-    }
-   ]
-  },
   {
    "title": "Montr\u00e9al - Utah",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://candyshop.st/live3/F68/index.m3u8?st=TLakIwCGUtKXkspSxebzDw&e=1796104999"
+     "name": "540p french",
+     "url": "https://candyshop.st/live3/F146/index.m3u8?st=-TIv_Q6c6aeEQddu917eDQ&e=1796106619"
     },
     {
-     "name": "540p french",
-     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=D_qVLnRG3EcC5sDVkBqCTg&e=1796105134"
+     "name": "540p home",
+     "url": "https://candyshop.st/live3/F68/index.m3u8?st=bKw4FUEhahvhVY3pffmjSg&e=1796106597"
     }
    ]
   }
