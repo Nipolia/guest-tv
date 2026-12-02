@@ -1,4 +1,14 @@
 {
- "generated": "2026-12-02T07:31:49.755943+00:00",
- "games": []
+ "generated": "2026-12-02T07:46:53.819553+00:00",
+ "games": [
+  {
+   "title": "Vegas - Los Angeles",
+   "feeds": [
+    {
+     "name": "away",
+     "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=7hM9si0Q7UUWb-wfnqZFCw&e=1796208149"
+    }
+   ]
+  }
+ ]
 }
