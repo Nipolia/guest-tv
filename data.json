@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:17:02.029940+00:00",
+ "generated": "2026-12-02T00:31:56.923518+00:00",
  "games": [
   {
    "title": "Colorado - Boston",
@@ -38,10 +38,6 @@
     {
      "name": "1080p home",
      "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=XtSpJBqk-Muz-pm0AjHDIA&e=1796180786"
-    },
-    {
-     "name": "away",
-     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=aowkFQhBHPmcJ36pWUCT-Q&e=1796180809"
     }
    ]
   },
