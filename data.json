@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T03:02:09.511801+00:00",
+ "generated": "2026-12-02T03:16:58.851500+00:00",
  "games": [
   {
    "title": "Colorado - Boston",
@@ -55,15 +55,6 @@
     {
      "name": "720p home",
      "url": "https://edge2.candyshop.st/live3/F171/index.m3u8?st=D4fTq3XCy_g-iWwaxq0sSQ&e=1796190857"
-    }
-   ]
-  },
-  {
-   "title": "Vegas - Los Angeles",
-   "feeds": [
-    {
-     "name": "SN",
-     "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=aDWFnnswobZJSud2obIKzQ&e=1796190914"
     }
    ]
   }
