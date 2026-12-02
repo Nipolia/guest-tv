@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-02T01:16:55.310158+00:00",
+ "generated": "2026-12-02T01:31:59.109685+00:00",
  "games": [
   {
    "title": "Colorado - Boston",
    "feeds": [
     {
      "name": "1080p national feed",
-     "url": "https://edge3.candyshop.st/live3/F119/index.m3u8?st=fpMXcJNEVDR01YadsNdVLQ&e=1796182809"
+     "url": "https://edge2.candyshop.st/live3/F119/index.m3u8?st=XSYVvsRvP-vm1Q_BMRcMTA&e=1796184764"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=rqNeIhDXUaBEpYB1-hWffg&e=1796184748"
     }
    ]
   },
@@ -15,11 +19,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F132/index.m3u8?st=_FRezVeDQd_RLXN7Js5Oaw&e=1796182655"
+     "url": "https://edge3.candyshop.st/live3/F132/index.m3u8?st=IIWrG37NKH0w4ftjDCm0Ww&e=1796184606"
     },
     {
      "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F131/index.m3u8?st=OlrU1u2GhnY4YGHwAUstYw&e=1796182639"
+     "url": "https://edge2.candyshop.st/live3/F131/index.m3u8?st=6M0m2ezXBTebCbWvvsydZQ&e=1796184589"
     }
    ]
   },
@@ -28,7 +32,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=odboEQ8jjwb1IOfaUVXGNQ&e=1796182677"
+     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=9xqDJLeSJ7Y8nhAVGCAjKg&e=1796184628"
     }
    ]
   },
@@ -37,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=qlHTm3wR7ae9g3kFgBuW2w&e=1796182712"
+     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=MSUK_XfVmMK24_aQzpA4hw&e=1796184665"
     }
    ]
   },
@@ -46,7 +50,7 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=gBhpKG1Q7f8yhdUEVylw9g&e=1796182751"
+     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=dH3McDOm-gwjtcpokqZnqw&e=1796184698"
     }
    ]
   },
@@ -54,8 +58,12 @@
    "title": "Buffalo - Edmonton",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F69/index.m3u8?st=gpEuPw5zwfr7uhGFiKIpjg&e=1796182844"
+     "name": "1080p home",
+     "url": "https://edge3.candyshop.st/live3/F138/index.m3u8?st=7h7eXbFDSqhAkrZ4a0XPMA&e=1796184815"
+    },
+    {
+     "name": "1080p away",
+     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=JnJaiPDmCBEBk10o_ztasQ&e=1796184875"
     }
    ]
   }
