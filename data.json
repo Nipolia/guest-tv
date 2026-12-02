@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:47:08.662681+00:00",
+ "generated": "2026-12-02T01:02:00.892925+00:00",
  "games": [
   {
    "title": "Colorado - Boston",
@@ -13,6 +13,10 @@
   {
    "title": "Calgary - Detroit",
    "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://edge2.candyshop.st/live3/F132/index.m3u8?st=_FRezVeDQd_RLXN7Js5Oaw&e=1796182655"
+    },
     {
      "name": "540p home",
      "url": "https://edge3.candyshop.st/live3/F131/index.m3u8?st=OlrU1u2GhnY4YGHwAUstYw&e=1796182639"
@@ -34,10 +38,6 @@
     {
      "name": "1080p home",
      "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=qlHTm3wR7ae9g3kFgBuW2w&e=1796182712"
-    },
-    {
-     "name": "away",
-     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=MmcruFMjsd4iOF6KHozQlg&e=1796182740"
     }
    ]
   },
