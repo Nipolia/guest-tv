@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:31:55.483201+00:00",
+ "generated": "2026-12-03T08:46:50.420375+00:00",
  "games": [
   {
    "title": "Tampa Bay - Montr\u00e9al",
@@ -7,28 +7,6 @@
     {
      "name": "540p Prime",
      "url": "https://edge2.candyshop.st/live3/F69/index.m3u8?st=j34QYEH3pAHWFjM9kzXydQ&e=1796296583"
-    },
-    {
-     "name": "540p Prime",
-     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=MZ7M9geOsoJyW0UVAJOXeA&e=1796296583"
-    }
-   ]
-  },
-  {
-   "title": "Pittsburgh - St. Louis",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=BuLzBopuAnqHrJiU76ZJGQ&e=1796297093"
-    }
-   ]
-  },
-  {
-   "title": "Winnipeg - Utah",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F135/index.m3u8?st=4mXdJ9jaVb4DSNJiyewpng&e=1796296779"
     }
    ]
   }
