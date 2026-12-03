@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-03T01:46:56.275318+00:00",
+ "generated": "2026-12-03T02:01:59.819863+00:00",
  "games": [
   {
    "title": "Tampa Bay - Montr\u00e9al",
    "feeds": [
     {
      "name": "540p Prime",
-     "url": "https://edge2.candyshop.st/live3/F69/index.m3u8?st=0Y6rr-WyhT00q_xSWyI9Gg&e=1796271922"
+     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=nACLf9eL7M446Wg052HHRQ&e=1796273602"
     },
     {
      "name": "540p Prime",
-     "url": "https://edge2.candyshop.st/live3/F131/index.m3u8?st=hoq0pXUUY8ILpaQKnRe7fw&e=1796272535"
+     "url": "https://edge1.candyshop.st/live3/F131/index.m3u8?st=AATPPjE59aTU14dqejypvQ&e=1796273602"
     }
    ]
   },
@@ -19,7 +19,16 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=Zl1XLka67RMuZoOc1PrmoA&e=1796272029"
+     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=FIgqQvveMe-pun28UCbpYg&e=1796273705"
+    }
+   ]
+  },
+  {
+   "title": "Winnipeg - Utah",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://candyshop.st/live3/F135/index.m3u8?st=xKi-vnPYAfQuR4MJfAh_-A&e=1796273726"
     }
    ]
   }
