@@ -1,25 +1,20 @@
 {
- "generated": "2026-12-03T00:46:58.501061+00:00",
+ "generated": "2026-12-03T01:02:06.285351+00:00",
  "games": [
   {
    "title": "Tampa Bay - Montr\u00e9al",
    "feeds": [
     {
      "name": "540p Prime",
-     "url": "https://edge3.candyshop.st/live3/F131/index.m3u8?st=a0XxUKmOvMV8vHNLjKRKfA&e=1796268572"
-    }
-   ]
-  },
-  {
-   "title": "Tampa Bay - Montr\u00e9al (english(int))",
-   "feeds": [
-    {
-     "name": "720p",
-     "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=nC2C77yUqMikpYCzm3YkiA&e=1796268604"
+     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=NrHl2iDwuImQC3EtYFZ-KA&e=1796270242"
     },
     {
-     "name": "540p",
-     "url": "https://edge2.candyshop.st/live3/F69/index.m3u8?st=JlarZl9qyC1yDJB561MqcA&e=1796268605"
+     "name": "540p Prime",
+     "url": "https://edge1.candyshop.st/live3/F131/index.m3u8?st=5-5Tv38xIYEqjJSBixrE-g&e=1796270242"
+    },
+    {
+     "name": "540p Prime",
+     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=8XcOgholzmNxKQOrXrOIfg&e=1796270242"
     }
    ]
   },
@@ -28,7 +23,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F133/index.m3u8?st=t-4A2tRiuI8-wsJRz0hZDg&e=1796268661"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=ZGSwUiRK6xEh7wruR3WvpA&e=1796270347"
     }
    ]
   }
