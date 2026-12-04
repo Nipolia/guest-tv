@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:46:59.228529+00:00",
+ "generated": "2026-12-04T09:01:52.513249+00:00",
  "games": [
   {
    "title": "Buffalo - Calgary",
@@ -23,7 +23,7 @@
     },
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F174/index.m3u8?st=uxcUlRfygX0UuvBc1XQjCw&e=1796384182"
+     "url": "https://candyshop.st/live3/F174/index.m3u8?st=Sre-ql6wHlA2NIrOnj_8KA&e=1796385165"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F179/index.m3u8?st=Vr4vN2MCOaRCIOsOIs6mVA&e=1796384400"
+     "url": "https://edge1.candyshop.st/live3/F179/index.m3u8?st=xsKgzwy0qD7oNQn5SDzIxA&e=1796385165"
     }
    ]
   },
