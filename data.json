@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-04T04:46:55.061965+00:00",
+ "generated": "2026-12-04T05:02:03.783571+00:00",
  "games": [
   {
    "title": "Buffalo - Calgary",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=wqkfMMtjUz8ON0UFs3Ef0A&e=1796368410"
+     "url": "https://edge2.candyshop.st/live3/F172/index.m3u8?st=1-jnBZUk32ZOsVYARn25cQ&e=1796370336"
     },
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=8m4h6IQKnD2qyi-LZRH60w&e=1796368446"
+     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=A9MI3-HBB4yxW_hCVU0qpg&e=1796370383"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F175/index.m3u8?st=8xy1Wa8thT8KyQluO7cLhQ&e=1796368515"
+     "url": "https://edge.candyshop.st/live3/F175/index.m3u8?st=nUIMD_NBhE0izPmr5W-HDA&e=1796370466"
     },
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=Vqx2si-CiB14FHtRROVOfw&e=1796368464"
+     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=kHDZIE_eEhiuo_YBdf5L6Q&e=1796370412"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=C_0Uu4pkT95GBUApBGp4vQ&e=1796368545"
+     "url": "https://candyshop.st/live3/F177/index.m3u8?st=29ZHPp0IVzcMg_bWu_d63w&e=1796370499"
     }
    ]
   },
@@ -41,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F179/index.m3u8?st=xg92Cq2jDQVMv-NRwj-X6g&e=1796368642"
+     "url": "https://candyshop.st/live3/F179/index.m3u8?st=28ZrEAAdjVsbycx-6l7mog&e=1796370597"
     }
    ]
   },
@@ -50,11 +50,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F178/index.m3u8?st=s9bOZNbRE2pV9fRe0pZmxw&e=1796368572"
+     "url": "https://edge2.candyshop.st/live3/F178/index.m3u8?st=-SyMdpKyK778GSqrF6Ws6A&e=1796370527"
     },
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=USR6ZI-33C-UQpDHP6wU9A&e=1796368576"
+     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=eUpm7w8LpmD3-tViEEQVaA&e=1796370531"
     }
    ]
   }
