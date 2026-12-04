@@ -1,4 +1,14 @@
 {
- "generated": "2026-12-04T23:02:15.990402+00:00",
- "games": []
+ "generated": "2026-12-04T23:16:51.702551+00:00",
+ "games": [
+  {
+   "title": "Chicago - St. Louis",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=vcmJiIp8IiyahtMxG3Uc8A&e=1796435690"
+    }
+   ]
+  }
+ ]
 }
