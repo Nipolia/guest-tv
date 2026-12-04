@@ -1,12 +1,60 @@
 {
- "generated": "2026-12-04T00:17:12.651625+00:00",
+ "generated": "2026-12-04T00:32:01.456326+00:00",
  "games": [
   {
    "title": "Colorado - Detroit",
    "feeds": [
     {
+     "name": "1080p away",
+     "url": "https://candyshop.st/live3/F135/index.m3u8?st=iQewI8_izjD79blzsnWAjg&e=1796354538"
+    },
+    {
+     "name": "720p home",
+     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=Aw2r2ta8PJU1-WDIBs_IrQ&e=1796354488"
+    },
+    {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F68/index.m3u8?st=Q3Fq7GxH7AP1nA-aYZGvXA&e=1796352643"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=I69MOuHaIuIfvWzmtScyhw&e=1796354491"
+    }
+   ]
+  },
+  {
+   "title": "Columbus - Carolina",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://edge2.candyshop.st/live3/F138/index.m3u8?st=ohVH8y8XoUbXjRZ9b0-kxg&e=1796354592"
+    }
+   ]
+  },
+  {
+   "title": "Florida - Toronto",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://candyshop.st/live3/F131/index.m3u8?st=bX41CVO4ObC6B-tVsFlZNw&e=1796354396"
+    }
+   ]
+  },
+  {
+   "title": "New Jersey - Ottawa",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=yRFBlEZcnQ7nhwGFEyKuLw&e=1796354466"
+    }
+   ]
+  },
+  {
+   "title": "San Jose - NY",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=2CFUf4asghjjhzjAGfUD2w&e=1796354583"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=-VluE6IxJAeK3ru91yM4BQ&e=1796354552"
     }
    ]
   }
