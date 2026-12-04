@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-04T07:01:58.897434+00:00",
+ "generated": "2026-12-04T07:16:55.557112+00:00",
  "games": [
   {
    "title": "Buffalo - Calgary",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=HjOy7uWffbVBzu98MnKhnw&e=1796376180"
+     "name": "1080p away",
+     "url": "https://edge1.candyshop.st/live3/F173/index.m3u8?st=VO-WINgL-VWsFi4_wVvkTg&e=1796378212"
     },
     {
-     "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=16Y3s-Owb99-A41lRT_7ug&e=1796376229"
+     "name": "1080p home",
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=GjhrcH3zJ5izkPeaPv5X_g&e=1796378166"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F174/index.m3u8?st=QSkCtk5BeZGDqOxVidEyQQ&e=1796376258"
+     "url": "https://candyshop.st/live3/F174/index.m3u8?st=LM-1KDQjJberhydqSI9-9g&e=1796378240"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F179/index.m3u8?st=XhenHttTo19Eqg7wSDtCyA&e=1796376470"
+     "url": "https://edge3.candyshop.st/live3/F179/index.m3u8?st=Lcjls1wzXEOSvbKMHqkxzA&e=1796378458"
     }
    ]
   },
@@ -37,11 +37,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F178/index.m3u8?st=TUz8fRVkTx3t-h85gFP6lw&e=1796376386"
+     "url": "https://edge2.candyshop.st/live3/F178/index.m3u8?st=U3Ebir7JeHHpxOA-9MMdbw&e=1796378365"
     },
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=rKb3QyoHPwuRec3_QQm7bg&e=1796376389"
+     "url": "https://edge3.candyshop.st/live3/F69/index.m3u8?st=jjOFwMQA-AOFgA21X_drfA&e=1796378371"
     }
    ]
   }
