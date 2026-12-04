@@ -1,13 +1,9 @@
 {
- "generated": "2026-12-04T05:02:03.783571+00:00",
+ "generated": "2026-12-04T05:17:00.875578+00:00",
  "games": [
   {
    "title": "Buffalo - Calgary",
    "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F172/index.m3u8?st=1-jnBZUk32ZOsVYARn25cQ&e=1796370336"
-    },
     {
      "name": "1080p away",
      "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=A9MI3-HBB4yxW_hCVU0qpg&e=1796370383"
