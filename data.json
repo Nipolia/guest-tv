@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-04T03:17:11.325162+00:00",
+ "generated": "2026-12-04T03:32:00.557245+00:00",
  "games": [
-  {
-   "title": "NY - Philadelphia",
-   "feeds": [
-    {
-     "name": "720p english",
-     "url": "https://candyshop.st/live3/F139/index.m3u8?st=XNuAZR3AzUBzzFv3M20uhw&e=1796364567"
-    }
-   ]
-  },
   {
    "title": "Buffalo - Calgary",
    "feeds": [
