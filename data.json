@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:32:01.161149+00:00",
+ "generated": "2026-12-04T06:46:58.452618+00:00",
  "games": [
   {
    "title": "Buffalo - Calgary",
@@ -7,10 +7,6 @@
     {
      "name": "1080p home",
      "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=HjOy7uWffbVBzu98MnKhnw&e=1796376180"
-    },
-    {
-     "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=16Y3s-Owb99-A41lRT_7ug&e=1796376229"
     }
    ]
   },
@@ -35,10 +31,6 @@
   {
    "title": "Utah - Vegas",
    "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F178/index.m3u8?st=TUz8fRVkTx3t-h85gFP6lw&e=1796376386"
-    },
     {
      "name": "540p home",
      "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=rKb3QyoHPwuRec3_QQm7bg&e=1796376389"
