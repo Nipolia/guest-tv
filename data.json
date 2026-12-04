@@ -1,56 +1,12 @@
 {
- "generated": "2026-12-04T03:02:11.113800+00:00",
+ "generated": "2026-12-04T03:17:11.325162+00:00",
  "games": [
-  {
-   "title": "Colorado - Detroit",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://candyshop.st/live3/F135/index.m3u8?st=Nm2C4Nfq68XVMsByoEXaKg&e=1796362569"
-    },
-    {
-     "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=o00c7R8BFMTcd56ib0VhVg&e=1796362531"
-    }
-   ]
-  },
-  {
-   "title": "Florida - Toronto",
-   "feeds": [
-    {
-     "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F131/index.m3u8?st=0Z571EHZfWkJIkYNRgew3g&e=1796362437"
-    }
-   ]
-  },
-  {
-   "title": "New Jersey - Ottawa",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=v277vGkijgdeoo7AyWzMvQ&e=1796362503"
-    }
-   ]
-  },
-  {
-   "title": "San Jose - NY",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=kRmmnjJv9gYXM9tudDJt0w&e=1796362624"
-    },
-    {
-     "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=vbOnZlKl3jBp1EVPVPncKw&e=1796362595"
-    }
-   ]
-  },
   {
    "title": "NY - Philadelphia",
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://edge1.candyshop.st/live3/F139/index.m3u8?st=ZxWujeZnoWQEEcq0eBlaHQ&e=1796362666"
+     "url": "https://candyshop.st/live3/F139/index.m3u8?st=XNuAZR3AzUBzzFv3M20uhw&e=1796364567"
     }
    ]
   },
@@ -59,11 +15,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F172/index.m3u8?st=emySbFo-_P4gr2O164Eg1w&e=1796362726"
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=sS-P7Fc991NgUp_f0NCJ2A&e=1796364615"
     },
     {
      "name": "1080p away",
-     "url": "https://candyshop.st/live3/F173/index.m3u8?st=mL2bbIz5K4qAJLNAvZRo9A&e=1796362763"
+     "url": "https://candyshop.st/live3/F173/index.m3u8?st=9hC_xMxIJD3JRU0732aEhQ&e=1796364648"
     }
    ]
   },
@@ -72,11 +28,29 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F175/index.m3u8?st=qK5YeYHWQGzXKDH0oEHXjA&e=1796362828"
+     "url": "https://edge3.candyshop.st/live3/F175/index.m3u8?st=v1oNGWil-hP1kWyXgKkmEg&e=1796364711"
     },
     {
      "name": "720p home",
-     "url": "https://candyshop.st/live3/F174/index.m3u8?st=Wnr64zCxBQCHbiFJqjffJQ&e=1796362783"
+     "url": "https://edge3.candyshop.st/live3/F174/index.m3u8?st=lczvViVblJ9vKUl1lx9Z2g&e=1796364666"
+    }
+   ]
+  },
+  {
+   "title": "Dallas - Seattle",
+   "feeds": [
+    {
+     "name": "720p english",
+     "url": "https://edge3.candyshop.st/live3/F177/index.m3u8?st=zsdI0lxSJHlQzhWHYo_fRw&e=1796364730"
+    }
+   ]
+  },
+  {
+   "title": "Minnesota - Los Angeles",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://edge2.candyshop.st/live3/F179/index.m3u8?st=TrFSfHBj87WPp_kyY3MVyg&e=1796364834"
     }
    ]
   },
@@ -84,8 +58,12 @@
    "title": "Utah - Vegas",
    "feeds": [
     {
+     "name": "1080p home",
+     "url": "https://candyshop.st/live3/F178/index.m3u8?st=bJQPdaKwYjcq-K4NweEJjw&e=1796364756"
+    },
+    {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=CtCYqPG8V9XzobziwNZ71w&e=1796362849"
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=6zQ_D52v-eNAPTjD9u-UcQ&e=1796364759"
     }
    ]
   }
