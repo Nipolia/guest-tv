@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-04T05:46:52.641018+00:00",
+ "generated": "2026-12-04T06:02:07.497484+00:00",
  "games": [
   {
    "title": "Buffalo - Calgary",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F173/index.m3u8?st=PuZYexOATY7TB67uUclRhg&e=1796372328"
+     "name": "1080p home",
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=nUKakWoqglXvEZe6VyO6SA&e=1796374229"
     },
     {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F172/index.m3u8?st=8-EeJAULQ5JL0UkGTzqpig&e=1796372279"
+     "name": "1080p away",
+     "url": "https://edge1.candyshop.st/live3/F173/index.m3u8?st=wSGPnkZ54LK15dP2BAVp4g&e=1796374281"
     }
    ]
   },
@@ -19,20 +19,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=da6KZkHyEdj_86_NZxsDZQ&e=1796372417"
+     "url": "https://edge2.candyshop.st/live3/F175/index.m3u8?st=QkQin4t9jCTIWORfYn8xkA&e=1796374363"
     },
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=djFM-lqAmzd1KUqz1E9q6A&e=1796372355"
-    }
-   ]
-  },
-  {
-   "title": "Dallas - Seattle",
-   "feeds": [
-    {
-     "name": "720p english",
-     "url": "https://edge2.candyshop.st/live3/F177/index.m3u8?st=FpVmT2B2KxhG9dKlvqKPmQ&e=1796372448"
+     "url": "https://candyshop.st/live3/F174/index.m3u8?st=LBGe_rgdAJDMSK5YiM3rew&e=1796374309"
     }
    ]
   },
@@ -41,7 +32,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F179/index.m3u8?st=npYh4hB4mHlFGfQLz_mw9A&e=1796372548"
+     "url": "https://candyshop.st/live3/F179/index.m3u8?st=y8GR5tfNMfMnx8RrV65CsA&e=1796374494"
     }
    ]
   },
@@ -50,11 +41,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F178/index.m3u8?st=QHgS_VcIIchd_0OageTwSQ&e=1796372483"
+     "url": "https://edge3.candyshop.st/live3/F178/index.m3u8?st=M34XRjjfDSeVB_UVx4RNmw&e=1796374425"
     },
     {
      "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F69/index.m3u8?st=sg_X9nWYyCJtU0vPRbPvjQ&e=1796372485"
+     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=N7QUsVvheUkuWxYD7aQsdg&e=1796374430"
     }
    ]
   }
