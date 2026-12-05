@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:16:53.176450+00:00",
+ "generated": "2026-12-05T20:31:56.530360+00:00",
  "games": [
   {
    "title": "Detroit - Boston",
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "540p",
-     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=lvTKMU4ke4J3KK_JL_wcEQ&e=1796511086"
+     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=VV7QZucSmPCMNG-M8MBzeQ&e=1796512902"
     }
    ]
   }
