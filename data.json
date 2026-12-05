@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T02:48:09.391193+00:00",
+ "generated": "2026-12-05T03:02:14.240273+00:00",
  "games": [
   {
    "title": "San Jose - NY",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F132/index.m3u8?st=TD1BJ50ptlHpy-oY6K9SGg&e=1796447635"
+     "url": "https://edge3.candyshop.st/live3/F132/index.m3u8?st=giGJCPaXzq5vEJX80zLGnw&e=1796449528"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=obvSiOc3fSdkEWr2SjkUzA&e=1796447734"
+     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=r1cDMxv1JzvlPlkHFPTEuw&e=1796449627"
     },
     {
      "name": "720p home",
-     "url": "https://candyshop.st/live3/F133/index.m3u8?st=pdmooVuF9zJuhabY4P4ONA&e=1796447692"
+     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=OB6TR0jyySer1Udq7hqz6A&e=1796449582"
     }
    ]
   },
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=ndWcIfwQV4Q8qX9HwPUouw&e=1796447806"
+     "url": "https://candyshop.st/live3/F136/index.m3u8?st=cg_3WlDbXB7W7oCvH9PP2A&e=1796449697"
     },
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=TpNsk4LJmlvpic99z7ZNZQ&e=1796447743"
+     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=bvGyn8Z48GjeH3V8OnTywQ&e=1796449634"
     }
    ]
   },
@@ -41,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=wCRxbSDMAc_5wwozG-1LhA&e=1796447811"
+     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=uskgO5O6GVU5StWdfPLbTg&e=1796449712"
     }
    ]
   }
