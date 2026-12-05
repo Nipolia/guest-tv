@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-05T01:32:01.988575+00:00",
+ "generated": "2026-12-05T01:47:01.935123+00:00",
  "games": [
-  {
-   "title": "San Jose - NY",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://candyshop.st/live3/F132/index.m3u8?st=2OyGNR3ECcjj_9wNmrxwNw&e=1796443945"
-    }
-   ]
-  },
   {
    "title": "Chicago - St. Louis",
    "feeds": [
