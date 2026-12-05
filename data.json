@@ -1,42 +1,12 @@
 {
- "generated": "2026-12-05T08:31:52.153309+00:00",
+ "generated": "2026-12-05T08:46:50.351584+00:00",
  "games": [
   {
    "title": "Chicago - St. Louis",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=5sc5i14SRPTLBgtqeDaoTg&e=1796469445"
-    },
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F133/index.m3u8?st=LtoVp1vUy3rBVgPuIYvUWg&e=1796469410"
-    },
-    {
      "name": "540p home",
      "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=kX6uHMJuui-742set4BZag&e=1796469410"
-    }
-   ]
-  },
-  {
-   "title": "Buffalo - Vancouver",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=_iM7J7ycTlOXK50j2K3zeQ&e=1796469536"
-    },
-    {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F135/index.m3u8?st=rtIGvvVzM7z4nPchGYISeg&e=1796469458"
-    }
-   ]
-  },
-  {
-   "title": "Seattle - Anaheim",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F137/index.m3u8?st=lawKuklPviZlVMqtfLRX7w&e=1796469575"
     }
    ]
   }
