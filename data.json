@@ -1,11 +1,15 @@
 {
- "generated": "2026-12-05T00:17:00.813405+00:00",
+ "generated": "2026-12-05T00:31:55.043219+00:00",
  "games": [
   {
    "title": "San Jose - NY",
    "feeds": [
     {
-     "name": "away",
+     "name": "720p french",
+     "url": "https://a116.azplay58.me/hls/streama272078/index.m3u8?cst=f104d7c820d4c8de718c046a4a8ab76f"
+    },
+    {
+     "name": "720p away",
      "url": "https://edge3.candyshop.st/live3/F132/index.m3u8?st=kHzLbtT8ERxaJ4BWSAM2Uw&e=1796439979"
     }
    ]
