@@ -1,16 +1,20 @@
 {
- "generated": "2026-12-05T04:16:51.517017+00:00",
+ "generated": "2026-12-05T04:31:52.690093+00:00",
  "games": [
   {
    "title": "Chicago - St. Louis",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=5LcxbRCBXVYa1oClmf6eNw&e=1796453159"
+     "url": "https://candyshop.st/live3/F134/index.m3u8?st=-WSSbjszFTg6nQQy1L2_uQ&e=1796454927"
     },
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=A4ltXfCAIbvaS3gJLibAeg&e=1796453120"
+     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=DF1u_VMBcog_l4vNvUcEsQ&e=1796454889"
+    },
+    {
+     "name": "540p home",
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=IIJf9Axelv5S_ebtEVBrcA&e=1796454889"
     }
    ]
   },
@@ -19,11 +23,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=-LgXWvG3PYe3UvgJJoVVaA&e=1796453242"
+     "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=GcnEf2MpWWkEu3YZRyAkQA&e=1796455000"
     },
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=8I2xTrWIlnvk0uCfn73QnA&e=1796453175"
+     "url": "https://edge1.candyshop.st/live3/F135/index.m3u8?st=s3cde9q-HyFuYgpnHDQJrQ&e=1796454942"
     }
    ]
   },
@@ -32,7 +36,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=PC4VnYPuESfBkV04oJ9eDA&e=1796453269"
+     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=osK8sLhyo72V6TlhZ0RrEA&e=1796455028"
     }
    ]
   }
