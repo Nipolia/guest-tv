@@ -1,64 +1,16 @@
 {
- "generated": "2026-12-06T03:01:59.913198+00:00",
+ "generated": "2026-12-06T03:16:55.262907+00:00",
  "games": [
-  {
-   "title": "Colorado - NY",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F171/index.m3u8?st=SlosJbGlv-1mnbDMCSUHww&e=1796535017"
-    },
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F140/index.m3u8?st=B0fYOPyFNgTOKjP9J9OUzQ&e=1796534943"
-    },
-    {
-     "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=Z18homj5oKaqUBZ_IMTs4g&e=1796534946"
-    }
-   ]
-  },
-  {
-   "title": "Tampa Bay - Ottawa",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F139/index.m3u8?st=fU2nT3Fwx112f5tS3unHYg&e=1796534896"
-    }
-   ]
-  },
-  {
-   "title": "Toronto - Carolina",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F173/index.m3u8?st=9n3kLcDY-NYYWz3s1EsKRQ&e=1796535092"
-    },
-    {
-     "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=gd_nZBaMRkN0PnpmoVqA7A&e=1796535040"
-    }
-   ]
-  },
-  {
-   "title": "Winnipeg - Vegas",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F175/index.m3u8?st=x2iRFZ1bb5yL7vil03t5-w&e=1796535167"
-    }
-   ]
-  },
   {
    "title": "Philadelphia - Minnesota",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F177/index.m3u8?st=BaMg5-YIOKmqWYRLiQtiqg&e=1796535767"
+     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=oggJsK3x-Ukvxq3Tdch-zw&e=1796536996"
     },
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F178/index.m3u8?st=_38GiIwxbEN1uc7vtXa36Q&e=1796535240"
+     "url": "https://edge2.candyshop.st/live3/F178/index.m3u8?st=FUBXBccF1F8c5PSIl34unw&e=1796537017"
     }
    ]
   },
@@ -67,7 +19,7 @@
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=LqccFQ2xgqals_U5zsDA9A&e=1796535268"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=M84JLmbJgY3kZ5aEGy0efw&e=1796537086"
     }
    ]
   }
