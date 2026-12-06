@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-06T21:02:00.079802+00:00",
+ "generated": "2026-12-06T21:16:55.423558+00:00",
  "games": [
   {
    "title": "San Jose - Pittsburgh",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F132/index.m3u8?st=JjekwM1QY9dRZPx7hc1CPw&e=1796600376"
+     "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=wkdMclxJUL3E33q-3XZ9rg&e=1796602206"
     },
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F131/index.m3u8?st=nGfHl0d4rh7c92T-pTOJZA&e=1796600363"
+     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=nNGqfq7gtB71ky5fU3g1Qw&e=1796602193"
     }
    ]
   }
