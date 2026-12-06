@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-06T02:31:56.833223+00:00",
+ "generated": "2026-12-06T02:47:02.254697+00:00",
  "games": [
   {
    "title": "Colorado - NY",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F171/index.m3u8?st=g28tVUk1Oi5xRAqlntgXKQ&e=1796532978"
+     "url": "https://edge3.candyshop.st/live3/F171/index.m3u8?st=SlosJbGlv-1mnbDMCSUHww&e=1796535017"
     },
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F140/index.m3u8?st=hwE564iWIFFCzEMV477QSw&e=1796532902"
+     "url": "https://candyshop.st/live3/F140/index.m3u8?st=B0fYOPyFNgTOKjP9J9OUzQ&e=1796534943"
     },
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=63V4k9slSGh2HNsxLcuJ3g&e=1796532910"
+     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=Z18homj5oKaqUBZ_IMTs4g&e=1796534946"
     }
    ]
   },
@@ -23,7 +23,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F139/index.m3u8?st=sXEHpONr4Is3Z0e1Euyu9A&e=1796532856"
+     "url": "https://edge1.candyshop.st/live3/F139/index.m3u8?st=fU2nT3Fwx112f5tS3unHYg&e=1796534896"
     }
    ]
   },
@@ -32,11 +32,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=JQ-Cy2m7wXpPjvyuY1Ly5g&e=1796533058"
+     "url": "https://edge3.candyshop.st/live3/F173/index.m3u8?st=9n3kLcDY-NYYWz3s1EsKRQ&e=1796535092"
     },
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F172/index.m3u8?st=QmMlwU0pShZuzJ-SVDOuWA&e=1796532999"
+     "url": "https://edge3.candyshop.st/live3/F172/index.m3u8?st=gd_nZBaMRkN0PnpmoVqA7A&e=1796535040"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F175/index.m3u8?st=W83W2cuJ6zemK9WWP1VbCQ&e=1796533130"
+     "url": "https://edge3.candyshop.st/live3/F175/index.m3u8?st=x2iRFZ1bb5yL7vil03t5-w&e=1796535167"
     }
    ]
   },
@@ -54,11 +54,20 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F177/index.m3u8?st=cWmAonov_wpGTeE9c5-4Pg&e=1796533159"
+     "url": "https://edge1.candyshop.st/live3/F177/index.m3u8?st=BaMg5-YIOKmqWYRLiQtiqg&e=1796535767"
     },
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F178/index.m3u8?st=GmBhxZriZZlSBhQlJEy21g&e=1796533201"
+     "url": "https://edge2.candyshop.st/live3/F178/index.m3u8?st=_38GiIwxbEN1uc7vtXa36Q&e=1796535240"
+    }
+   ]
+  },
+  {
+   "title": "Dallas - Vancouver",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=LqccFQ2xgqals_U5zsDA9A&e=1796535268"
     }
    ]
   }
