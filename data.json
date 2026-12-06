@@ -1,16 +1,20 @@
 {
- "generated": "2026-12-06T00:16:56.428572+00:00",
+ "generated": "2026-12-06T00:31:57.413089+00:00",
  "games": [
   {
    "title": "Colorado - NY",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F171/index.m3u8?st=B7SXrughdFc4KE5gqxm2FQ&e=1796525054"
+     "url": "https://edge2.candyshop.st/live3/F171/index.m3u8?st=q9RbCVGDRetiv-zsv8862g&e=1796526999"
     },
     {
      "name": "720p home",
-     "url": "https://edge3.candyshop.st/live3/F140/index.m3u8?st=F55WgZpn52vHXUD739_HUg&e=1796524994"
+     "url": "https://edge.candyshop.st/live3/F140/index.m3u8?st=BJkMPK_2ru71rUL3O5Dmrw&e=1796526926"
+    },
+    {
+     "name": "540p home",
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=PR0226dlTW4iEC87bSs5bg&e=1796526931"
     }
    ]
   },
@@ -19,7 +23,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=zE8maIaxh1lJg6SiovyKeQ&e=1796524968"
+     "url": "https://edge3.candyshop.st/live3/F139/index.m3u8?st=l2hFqCdj7YaWUEchGb78Gw&e=1796526887"
     }
    ]
   },
@@ -28,11 +32,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=ld2hmSwMGqZU9T3qge-oiQ&e=1796525114"
+     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=v9ZDYDXA0P7X2g-J8C-IgQ&e=1796527069"
     },
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F172/index.m3u8?st=6dbXMdcuG4pqAm_5zKqkXw&e=1796525071"
+     "url": "https://candyshop.st/live3/F172/index.m3u8?st=FTeXtAJ7YHUt8lXjGr3OvA&e=1796527018"
     }
    ]
   },
@@ -41,7 +45,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=srR1VSOhJJGEaCl0DVprrA&e=1796525183"
+     "url": "https://edge2.candyshop.st/live3/F175/index.m3u8?st=p0xu09CNXmEyiCzfKsZPzw&e=1796527138"
     }
    ]
   }
