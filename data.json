@@ -1,20 +1,16 @@
 {
- "generated": "2026-12-06T00:47:02.995682+00:00",
+ "generated": "2026-12-06T01:02:09.771751+00:00",
  "games": [
   {
    "title": "Colorado - NY",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F171/index.m3u8?st=q9RbCVGDRetiv-zsv8862g&e=1796526999"
+     "url": "https://candyshop.st/live3/F171/index.m3u8?st=cDKj9pFM4uuev_bgaoD0KA&e=1796528962"
     },
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F140/index.m3u8?st=BJkMPK_2ru71rUL3O5Dmrw&e=1796526926"
-    },
-    {
-     "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=PR0226dlTW4iEC87bSs5bg&e=1796526931"
+     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=YRCVB8ybpYdGHm1zhqwOZw&e=1796528887"
     }
    ]
   },
@@ -23,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F139/index.m3u8?st=l2hFqCdj7YaWUEchGb78Gw&e=1796526887"
+     "url": "https://edge1.candyshop.st/live3/F139/index.m3u8?st=O3QBls696TVM4UMxPDtJGg&e=1796528835"
     }
    ]
   },
@@ -32,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=v9ZDYDXA0P7X2g-J8C-IgQ&e=1796527069"
+     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=1soxy6Rkqwqw3Q-h87tp-A&e=1796529035"
     },
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F172/index.m3u8?st=FTeXtAJ7YHUt8lXjGr3OvA&e=1796527018"
+     "url": "https://candyshop.st/live3/F172/index.m3u8?st=sAuQJr4OaQvAdT4SfJrKiQ&e=1796528984"
     }
    ]
   },
@@ -45,7 +41,20 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F175/index.m3u8?st=p0xu09CNXmEyiCzfKsZPzw&e=1796527138"
+     "url": "https://candyshop.st/live3/F175/index.m3u8?st=Ep77Dvp1IHVAKnRt5CnhLw&e=1796529110"
+    }
+   ]
+  },
+  {
+   "title": "Philadelphia - Minnesota",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://candyshop.st/live3/F178/index.m3u8?st=TBiG5Gyv5KMXFZiYv4bJhw&e=1796529505"
+    },
+    {
+     "name": "720p home",
+     "url": "https://edge3.candyshop.st/live3/F177/index.m3u8?st=uM3HS-ik6XMB663I-xaVqw&e=1796529145"
     }
    ]
   }
