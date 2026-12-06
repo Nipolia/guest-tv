@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:16:59.531162+00:00",
+ "generated": "2026-12-06T23:31:52.557735+00:00",
  "games": [
   {
    "title": "Nashville - St. Louis",
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=NISz6pVx_b-Y-oL8vJTN2Q&e=1796609681"
+     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=636CPvKkLnghEtJPoLxXTA&e=1796610652"
     },
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=FWBmmCSY5KBywyk6Vm4a2Q&e=1796609667"
+     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=Z0qG_xSBA8T5kc7eVvNISg&e=1796610652"
     },
     {
      "name": "540p french",
