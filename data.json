@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:47:00.678975+00:00",
+ "generated": "2026-12-07T05:01:56.472309+00:00",
  "games": [
   {
    "title": "Edmonton - Chicago",
@@ -7,10 +7,6 @@
     {
      "name": "1080p home",
      "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=2Jr-nzIpFkxt2-16p7mkEw&e=1796629501"
-    },
-    {
-     "name": "1080p home",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b6551684-2b02-4085-bcef-dabb80c51a8c/default.jobtemplate.hls.m3u8"
     },
     {
      "name": "720p away",
@@ -21,14 +17,6 @@
   {
    "title": "Ottawa - Montr\u00e9al",
    "feeds": [
-    {
-     "name": "1920p home",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e0eaeda1-a684-4d55-a8f7-89f06d9fbf41/default.vertical.jobtemplate.hls.m3u8"
-    },
-    {
-     "name": "1080p away",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b59e0da-24f4-4618-88db-e7ecfa85a5bd/default.jobtemplate.hls.m3u8"
-    },
     {
      "name": "540p french",
      "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=0uc9DemuLngMiJjirxFB5Q&e=1796628588"
@@ -52,16 +40,8 @@
    "title": "Winnipeg - Anaheim",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cee515d5-87b5-497a-b752-9c0f7b8a9166/default.jobtemplate.hls.m3u8"
-    },
-    {
-     "name": "1080p away",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6fd5f33f-f0eb-440b-9c62-b11c0d673a11/default.jobtemplate.hls.m3u8"
-    },
-    {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=b5hmuobqivvFXc83hBW-iw&e=1796628808"
+     "url": "https://candyshop.st/live3/F139/index.m3u8?st=CU3UokOGMKl8Du8pgIh-Iw&e=1796630123"
     }
    ]
   }
