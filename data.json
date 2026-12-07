@@ -1,17 +1,9 @@
 {
- "generated": "2026-12-07T07:31:54.562258+00:00",
+ "generated": "2026-12-07T07:46:52.048017+00:00",
  "games": [
   {
    "title": "Edmonton - Chicago",
    "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F136/index.m3u8?st=xWmZWn5RZdzhqSMPFTeCIw&e=1796638400"
-    },
-    {
-     "name": "1080p away",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b6551684-2b02-4085-bcef-dabb80c51a8c/default.jobtemplate.hls.m3u8"
-    },
     {
      "name": "720p away",
      "url": "https://edge2.candyshop.st/live3/F137/index.m3u8?st=dc-14gG0IYsOU-_x10jPFw&e=1796638461"
@@ -32,7 +24,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F171/index.m3u8?st=Gnvz-tn9PZPtQ96nXx4jTg&e=1796639030"
+     "url": "https://edge3.candyshop.st/live3/F171/index.m3u8?st=wtIPdL0ad_8RzWXH2o1-1w&e=1796639663"
     },
     {
      "name": "1080p home",
@@ -43,10 +35,6 @@
   {
    "title": "Winnipeg - Anaheim",
    "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cee515d5-87b5-497a-b752-9c0f7b8a9166/default.jobtemplate.hls.m3u8"
-    },
     {
      "name": "720p away",
      "url": "https://edge3.candyshop.st/live3/F139/index.m3u8?st=JBxxgF_9SC-Yhn9LuASl9Q&e=1796638590"
