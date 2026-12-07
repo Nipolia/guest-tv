@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T00:16:50.838016+00:00",
+ "generated": "2026-12-07T00:31:50.526347+00:00",
  "games": [
   {
    "title": "Nashville - St. Louis",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=prgzYpU1CJ_yR2TVtgdOcA&e=1796611315"
+     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=ObksnxYiIISVzgeWkAM1IQ&e=1796613112"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F136/index.m3u8?st=A-Cum8UnanmHNUeNnlXdIA&e=1796611417"
+     "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=ArtkoUHA3emo0aPhCe7yKQ&e=1796613266"
     },
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=Q2MjHSCX6WC711tBYTdOxQ&e=1796611467"
+     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=SIfAkjYHBPaNpTUr5gbN2w&e=1796613326"
     }
    ]
   },
@@ -27,16 +27,8 @@
    "title": "Ottawa - Montr\u00e9al",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F135/index.m3u8?st=k9pBbFvbpL34yD6JnTiVYw&e=1796611377"
-    },
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F134/index.m3u8?st=bYNIjPPxmnz7bzE2kIwl6Q&e=1796611362"
-    },
-    {
      "name": "540p french",
-     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=J2_S1a9man3M8dsrPDmG8g&e=1796611390"
+     "url": "https://edge3.candyshop.st/live3/F146/index.m3u8?st=gRXrW8CtgMrh2oLVCw3eLg&e=1796613234"
     }
    ]
   }
