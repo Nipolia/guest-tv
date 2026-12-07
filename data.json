@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:31:59.036610+00:00",
+ "generated": "2026-12-07T16:46:53.947867+00:00",
  "games": [
   {
    "title": "Colorado - NY",
@@ -7,10 +7,6 @@
     {
      "name": "1080p away",
      "url": "https://candyshop.st/live3/F132/index.m3u8?st=xxKiJUQlnrW3EwexeHVjwg&e=1796671789"
-    },
-    {
-     "name": "720p croatian",
-     "url": "https://a115.azplay59.me/hls/streama268644/index.m3u8?cst=8da9c8edf195edf058c3d1ada2f221a7"
     }
    ]
   }
