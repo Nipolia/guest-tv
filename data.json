@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:16:52.925666+00:00",
+ "generated": "2026-12-07T05:32:02.418066+00:00",
  "games": [
   {
    "title": "Edmonton - Chicago",
@@ -7,10 +7,6 @@
     {
      "name": "1080p home",
      "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=vwjsSPzfNP4-WMHdtwI7Fw&e=1796631033"
-    },
-    {
-     "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=wpIdYTykct8COlN4z8D58w&e=1796630636"
     }
    ]
   },
