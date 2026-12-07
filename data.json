@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:46:56.250417+00:00",
+ "generated": "2026-12-07T15:01:59.674308+00:00",
  "games": [
   {
    "title": "Colorado - NY",
@@ -7,10 +7,6 @@
     {
      "name": "1080p away",
      "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=q1xJyZqNQzDajKT96Ruq6A&e=1796665334"
-    },
-    {
-     "name": "540p NHLN",
-     "url": "https://candyshop.st/live3/F131/index.m3u8?st=-gy3H5QXx0ze7KUOALMhsQ&e=1796665194"
     }
    ]
   }
