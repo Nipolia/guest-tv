@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-07T03:16:52.777691+00:00",
+ "generated": "2026-12-07T03:31:58.791372+00:00",
  "games": [
   {
    "title": "Edmonton - Chicago",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=33XMoMcu7vdWdv_itZLXbA&e=1796622822"
+     "url": "https://candyshop.st/live3/F136/index.m3u8?st=meetwA5WivZj4_FewpaYHQ&e=1796624747"
     },
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=L9CmjJg6AIQJ0Mz5GFgb8A&e=1796622877"
+     "url": "https://candyshop.st/live3/F137/index.m3u8?st=KeV-txOS64rOojPaBAd6RA&e=1796624803"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "540p french",
-     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=wB63TKAUmK0-KsaDlU6fug&e=1796622790"
+     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=RFn5zroeM5z9AI4veq9ZPA&e=1796624709"
     }
    ]
   },
@@ -27,12 +27,12 @@
    "title": "Buffalo - Seattle",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F140/index.m3u8?st=64TG_s4ETWSM-HDF7ow2rg&e=1796623026"
+     "name": "1080p away",
+     "url": "https://edge.candyshop.st/live3/F171/index.m3u8?st=AlD8CGhuQ0kBmbHVgAJMjA&e=1796624991"
     },
     {
-     "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F171/index.m3u8?st=zqP63_SRWsb_PjvcL2a8Yw&e=1796623061"
+     "name": "1080p home",
+     "url": "https://candyshop.st/live3/F140/index.m3u8?st=yjfIRlX1KsmskwRh9F4DZQ&e=1796624950"
     }
    ]
   },
@@ -41,7 +41,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F139/index.m3u8?st=_Ws0x-TctxcyTlS6Ee4_SQ&e=1796622990"
+     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=uawlRjzR6tkKUce0CGkwoQ&e=1796624928"
     }
    ]
   }
