@@ -1,16 +1,20 @@
 {
- "generated": "2026-12-07T04:31:52.085385+00:00",
+ "generated": "2026-12-07T04:47:00.678975+00:00",
  "games": [
   {
    "title": "Edmonton - Chicago",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=UIvgNmkpYmLkCin0nOVVIg&e=1796626681"
+     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=2Jr-nzIpFkxt2-16p7mkEw&e=1796629501"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b6551684-2b02-4085-bcef-dabb80c51a8c/default.jobtemplate.hls.m3u8"
     },
     {
      "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=UvRIn-NfqVxqboN8Egh1NQ&e=1796626746"
+     "url": "https://candyshop.st/live3/F137/index.m3u8?st=cvI_QAq53nMddokXK21s-Q&e=1796628681"
     }
    ]
   },
@@ -18,8 +22,16 @@
    "title": "Ottawa - Montr\u00e9al",
    "feeds": [
     {
+     "name": "1920p home",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e0eaeda1-a684-4d55-a8f7-89f06d9fbf41/default.vertical.jobtemplate.hls.m3u8"
+    },
+    {
+     "name": "1080p away",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b59e0da-24f4-4618-88db-e7ecfa85a5bd/default.jobtemplate.hls.m3u8"
+    },
+    {
      "name": "540p french",
-     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=ipfRs2wlLlKdzjAmmh4WeA&e=1796626640"
+     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=0uc9DemuLngMiJjirxFB5Q&e=1796628588"
     }
    ]
   },
@@ -28,11 +40,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F171/index.m3u8?st=bKBGYiXz-2ykiwtIumnuPw&e=1796627974"
+     "url": "https://candyshop.st/live3/F171/index.m3u8?st=nUpge_5W7XsSYB2ZvmeTtw&e=1796628885"
     },
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F140/index.m3u8?st=H1taGV5O8hHePn2BDvcWwA&e=1796626907"
+     "url": "https://edge2.candyshop.st/live3/F140/index.m3u8?st=xHAp60tKlzOjGce3_82H1A&e=1796628845"
     }
    ]
   },
@@ -40,8 +52,16 @@
    "title": "Winnipeg - Anaheim",
    "feeds": [
     {
+     "name": "1080p home",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cee515d5-87b5-497a-b752-9c0f7b8a9166/default.jobtemplate.hls.m3u8"
+    },
+    {
+     "name": "1080p away",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6fd5f33f-f0eb-440b-9c62-b11c0d673a11/default.jobtemplate.hls.m3u8"
+    },
+    {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F139/index.m3u8?st=K8XsDBJeDh5rixv6IYuRqA&e=1796626873"
+     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=b5hmuobqivvFXc83hBW-iw&e=1796628808"
     }
    ]
   }
