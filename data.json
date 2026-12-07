@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:31:55.947750+00:00",
+ "generated": "2026-12-07T09:46:51.472395+00:00",
  "games": [
   {
    "title": "Edmonton - Chicago",
@@ -7,10 +7,6 @@
     {
      "name": "1080p home",
      "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=h58fQjQ9UdS2WoMVDpXMGA&e=1796646208"
-    },
-    {
-     "name": "away",
-     "url": "https://candyshop.st/live3/F137/index.m3u8?st=DjNhodgLB2ATUwRrOjtWOg&e=1796646262"
     }
    ]
   },
@@ -29,10 +25,6 @@
     {
      "name": "1080p home",
      "url": "https://edge3.candyshop.st/live3/F140/index.m3u8?st=GdMISxUH6HCXiKkgARq4lA&e=1796646424"
-    },
-    {
-     "name": "away",
-     "url": "https://candyshop.st/live3/F171/index.m3u8?st=ClO2xwuz3u4hNjEYR1XCVg&e=1796646464"
     }
    ]
   },
