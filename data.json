@@ -1,18 +1,4 @@
 {
- "generated": "2026-12-08T23:02:00.553032+00:00",
- "games": [
-  {
-   "title": "Boston - Florida",
-   "feeds": [
-    {
-     "name": "1080p SN",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/45881e0a-1d3d-4407-9d06-a3686d2bb23e/default.jobtemplate.hls.m3u8"
-    },
-    {
-     "name": "1080p SN",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4b5bb626-63f5-4634-a648-969b782705a1/default.jobtemplate.hls.m3u8"
-    }
-   ]
-  }
- ]
+ "generated": "2026-12-08T23:16:54.822567+00:00",
+ "games": []
 }
