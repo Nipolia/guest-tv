@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:01:54.136966+00:00",
+ "generated": "2026-12-08T04:16:53.934947+00:00",
  "games": [
   {
    "title": "Columbus - Tampa Bay",
@@ -30,10 +30,6 @@
   {
    "title": "Washington - Vancouver",
    "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=-pRkDd9eWolrq1OIupEZAA&e=1796712995"
-    },
     {
      "name": "720p home",
      "url": "https://candyshop.st/live3/F136/index.m3u8?st=tS8NL0eTVPjaZsGVeshJtA&e=1796712437"
