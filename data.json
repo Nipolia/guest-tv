@@ -1,40 +1,4 @@
 {
- "generated": "2026-12-08T11:16:51.891208+00:00",
- "games": [
-  {
-   "title": "Columbus - Tampa Bay",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=ZGnnk9T8EID_nGyj21eWZQ&e=1796737610"
-    }
-   ]
-  },
-  {
-   "title": "New Jersey - NY",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://candyshop.st/live3/F134/index.m3u8?st=AftRS6pA6sVQnvZZqtTsUw&e=1796737670"
-    },
-    {
-     "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=bL5hiPF7RSBlv4Q3TWSX7Q&e=1796737747"
-    }
-   ]
-  },
-  {
-   "title": "Washington - Vancouver",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=VzWJIvscb_fSAN4FT3vshg&e=1796738922"
-    },
-    {
-     "name": "540p home",
-     "url": "https://candyshop.st/live3/F68/index.m3u8?st=PdwfI1XlBATspVpVPYayVw&e=1796737775"
-    }
-   ]
-  }
- ]
+ "generated": "2026-12-08T11:31:48.390898+00:00",
+ "games": []
 }
