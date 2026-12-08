@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T01:16:56.968205+00:00",
+ "generated": "2026-12-08T01:31:55.690209+00:00",
  "games": [
   {
    "title": "Columbus - Tampa Bay",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=p2qw0XN4hfYd1rHvivrJAQ&e=1796701631"
+     "url": "https://candyshop.st/live3/F133/index.m3u8?st=Wf041yV1HEjvsrP7WZua_g&e=1796703349"
     }
    ]
   },
@@ -15,15 +15,24 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=km64Gs7FgTCpgchR_TbeJw&e=1796701680"
+     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=McWc7rrLNnkbaN8BzDmTlg&e=1796703397"
     },
     {
      "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=Utk0Cz95VkdpGmri_6sVOw&e=1796701761"
+     "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=i8HjgrikU97rPPu1K298yw&e=1796703474"
+    }
+   ]
+  },
+  {
+   "title": "Washington - Vancouver",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=c3xAvLJuqvPe4g57uaiXXg&e=1796703504"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=NtT9BYi1QXSxEZX7HBrugg&e=1796701683"
+     "url": "https://edge3.candyshop.st/live3/F68/index.m3u8?st=N0qBYBJ5CSqKk81rwVcFJQ&e=1796703489"
     }
    ]
   }
