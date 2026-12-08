@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T00:46:51.297995+00:00",
+ "generated": "2026-12-08T01:01:56.769252+00:00",
  "games": [
   {
    "title": "Columbus - Tampa Bay",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=XDPOdKHpe9EaIDCONxfUZA&e=1796699928"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=p2qw0XN4hfYd1rHvivrJAQ&e=1796701631"
     }
    ]
   },
@@ -15,11 +15,15 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=Fg9HCEdI3WUTITystEnO8g&e=1796699976"
+     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=km64Gs7FgTCpgchR_TbeJw&e=1796701680"
     },
     {
      "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=zK8khykEuOCZKrtzzn6iLA&e=1796700059"
+     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=Utk0Cz95VkdpGmri_6sVOw&e=1796701761"
+    },
+    {
+     "name": "540p home",
+     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=NtT9BYi1QXSxEZX7HBrugg&e=1796701683"
     }
    ]
   }
