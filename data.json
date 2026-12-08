@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T08:16:53.333697+00:00",
+ "generated": "2026-12-08T08:31:53.025417+00:00",
  "games": [
   {
    "title": "Columbus - Tampa Bay",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=iFmn-5fIxvAgtYj8O1YYhQ&e=1796726690"
+     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=Tv47w73yETELJDP7HiaT0w&e=1796728580"
     }
    ]
   },
@@ -15,15 +15,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=SGMZzU80qv3-LViUXZQ6kA&e=1796726759"
+     "url": "https://candyshop.st/live3/F134/index.m3u8?st=nbdJ8oaacODEhaIy7uQkYA&e=1796728642"
     },
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=Rj54EZVey2qJ4aZON-3PtA&e=1796726869"
-    },
-    {
-     "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F69/index.m3u8?st=EorcoxNydT2WDD4-ppLTng&e=1796726761"
+     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=Q9fMqY9dL-aW6IHkAMrtww&e=1796728725"
     }
    ]
   },
@@ -32,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=kFlua6Kw_2OljU1oaoDoxg&e=1796726937"
+     "url": "https://candyshop.st/live3/F137/index.m3u8?st=bChrGqdcbWoGsRZuegJdCw&e=1796728783"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=RDNczxxFOrMGMMlU3ovDbQ&e=1796726898"
+     "url": "https://candyshop.st/live3/F68/index.m3u8?st=DA2yjZ5Mwb5zsfYwZDTgyg&e=1796728752"
     }
    ]
   }
