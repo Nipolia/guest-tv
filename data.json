@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:47:06.322040+00:00",
+ "generated": "2026-12-09T02:02:03.988493+00:00",
  "games": [
   {
    "title": "Boston - Florida",
@@ -11,15 +11,6 @@
     {
      "name": "1080p home",
      "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=f4AoP-ChhC2DnjB_dAuN2Q&e=1796790763"
-    }
-   ]
-  },
-  {
-   "title": "Anaheim - Ottawa",
-   "feeds": [
-    {
-     "name": "1080p bulgarian",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7e28d57e-0a9d-453e-9edf-aad23dfd4750/default.jobtemplate.hls.m3u8"
     }
    ]
   },
@@ -45,7 +36,7 @@
     },
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=iceOVSn27-KF2fNqoAqwbQ&e=1796790949"
+     "url": "https://edge1.candyshop.st/live3/F139/index.m3u8?st=SwEWftuJrB5bUkuXKI_fLA&e=1796792203"
     }
    ]
   },
