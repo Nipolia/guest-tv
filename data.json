@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:17:01.503928+00:00",
+ "generated": "2026-12-09T01:32:01.447896+00:00",
  "games": [
   {
    "title": "Boston - Florida",
@@ -36,7 +36,7 @@
     },
     {
      "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F139/index.m3u8?st=AtMiYim6ddNHJ39LE443bA&e=1796789682"
+     "url": "https://edge1.candyshop.st/live3/F139/index.m3u8?st=8408n8px4m7IKEc7gF7vJA&e=1796790000"
     }
    ]
   },
@@ -71,11 +71,11 @@
    "feeds": [
     {
      "name": "1080p TNT",
-     "url": "https://edge1.candyshop.st/live3/F119/index.m3u8?st=BrzB41H-YFN-cPS1BUlk6g&e=1796789021"
+     "url": "https://edge1.candyshop.st/live3/F119/index.m3u8?st=w2CugC4MM2tFSYHaSyl8Sw&e=1796790002"
     },
     {
      "name": "1080p TNT",
-     "url": "https://edge1.candyshop.st/live3/F174/index.m3u8?st=zYgkn750CfHjirww1ifUsw&e=1796789018"
+     "url": "https://edge2.candyshop.st/live3/F174/index.m3u8?st=GfoUaV8uCJDGGe25xwvORA&e=1796790003"
     },
     {
      "name": "540p TNT",
