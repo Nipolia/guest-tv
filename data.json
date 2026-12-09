@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:17:09.125381+00:00",
+ "generated": "2026-12-09T02:32:00.294006+00:00",
  "games": [
   {
    "title": "Boston - Florida",
@@ -9,7 +9,7 @@
      "url": "https://candyshop.st/live3/F134/index.m3u8?st=u9sGFYsOfh1X-RE5fYJusw&e=1796792895"
     },
     {
-     "name": "away",
+     "name": "1080p away",
      "url": "https://edge.candyshop.st/live3/F135/index.m3u8?st=VR7gtHmF2IUBbijpOtWhpA&e=1796792942"
     }
    ]
@@ -18,12 +18,12 @@
    "title": "NY - Carolina",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F136/index.m3u8?st=uJjubaUAr6JNXXzu5rFs5A&e=1796792985"
+     "name": "1080p away",
+     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=HoXuPjb2QJTKU51oJ3Xr1Q&e=1796793030"
     },
     {
-     "name": "away",
-     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=HoXuPjb2QJTKU51oJ3Xr1Q&e=1796793030"
+     "name": "720p home",
+     "url": "https://candyshop.st/live3/F136/index.m3u8?st=uJjubaUAr6JNXXzu5rFs5A&e=1796792985"
     }
    ]
   },
@@ -71,7 +71,7 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://edge.candyshop.st/live3/F172/index.m3u8?st=azCPH0ggO5BTeZ3sTBvlmQ&e=1796793181"
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=gpg_qeHX4hcPmIBykmy0aw&e=1796794089"
     }
    ]
   },
