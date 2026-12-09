@@ -1,16 +1,20 @@
 {
- "generated": "2026-12-09T04:16:55.729968+00:00",
+ "generated": "2026-12-09T04:32:04.458052+00:00",
  "games": [
   {
    "title": "Chicago - Pittsburgh",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://candyshop.st/live3/F171/index.m3u8?st=TsnY8O7DlTO6s4MmzTAFdw&e=1796799052"
+     "url": "https://candyshop.st/live3/F171/index.m3u8?st=GVhSTW0nySvCJQZg8ZA-Og&e=1796800970"
     },
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=XQ-MybHIXrLOyAk69puJhA&e=1796799021"
+     "url": "https://edge.candyshop.st/live3/F140/index.m3u8?st=1YL-CbygdwRwDR8pbRUF7w&e=1796800940"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7ff34bc1-138a-4738-bb37-14df28914a8b/default.jobtemplate.hls.m3u8"
     }
    ]
   },
@@ -19,15 +23,15 @@
    "feeds": [
     {
      "name": "1080p TNT",
-     "url": "https://candyshop.st/live3/F174/index.m3u8?st=11e8shAaQivA5nnConSOQQ&e=1796799185"
+     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=HEuluragW8i82PakhO1QCA&e=1796801118"
+    },
+    {
+     "name": "1080p SN",
+     "url": "https://candyshop.st/live3/F177/index.m3u8?st=nYqTtYUBSH4uIcRFnVwapw&e=1796801177"
     },
     {
      "name": "1080p TNT",
-     "url": "https://edge2.candyshop.st/live3/F119/index.m3u8?st=7Yj2Kzsi6IgD7_wrjmUO6w&e=1796799191"
-    },
-    {
-     "name": "540p TNT",
-     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=F22nvG6DaBumymMvymZQcw&e=1796800392"
+     "url": "https://edge1.candyshop.st/live3/F119/index.m3u8?st=J6AzGylRxW90e9KSloT4yg&e=1796801128"
     }
    ]
   },
@@ -35,8 +39,16 @@
    "title": "Nashville - Calgary",
    "feeds": [
     {
+     "name": "1080p away",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/45881e0a-1d3d-4407-9d06-a3686d2bb23e/default.jobtemplate.hls.m3u8"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/766acf01-556e-4e0e-a5e8-2530b1da778a/default.jobtemplate.hls.m3u8"
+    },
+    {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=y8zwWGXohHHWcd6E5jjb7w&e=1796799137"
+     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=8wdXJ_1twGhl2pF4edTAGQ&e=1796801063"
     }
    ]
   },
@@ -44,12 +56,12 @@
    "title": "Seattle - San Jose",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=cgvgoYNkf_War1FeClyuEQ&e=1796799261"
+     "name": "1080p home",
+     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cee515d5-87b5-497a-b752-9c0f7b8a9166/default.jobtemplate.hls.m3u8"
     },
     {
-     "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=ILuRHGQe6PX0HGAq4h2a7w&e=1796799272"
+     "name": "720p home",
+     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=4c0Od4pexObIjMX19TIshA&e=1796801196"
     }
    ]
   }
