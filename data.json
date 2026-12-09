@@ -1,4 +1,49 @@
 {
- "generated": "2026-12-09T00:02:12.772125+00:00",
- "games": []
+ "generated": "2026-12-09T00:16:55.129224+00:00",
+ "games": [
+  {
+   "title": "Boston - Florida",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=XGspYmWg4lJS__-7Fk6bfw&e=1796784810"
+    }
+   ]
+  },
+  {
+   "title": "Anaheim - Ottawa",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://candyshop.st/live3/F132/index.m3u8?st=p7nBOILX9btOpK3H8fR4DA&e=1796784782"
+    }
+   ]
+  },
+  {
+   "title": "NY - Carolina",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge2.candyshop.st/live3/F137/index.m3u8?st=isZBXIc-MkOJi58o0omxdw&e=1796784929"
+    },
+    {
+     "name": "720p home",
+     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=JzIt2Q3q6RA8urUZVIUs2Q&e=1796784888"
+    }
+   ]
+  },
+  {
+   "title": "Vegas - Montr\u00e9al",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://candyshop.st/live3/F131/index.m3u8?st=YO7oxisV6ysUZLaFV3RJGg&e=1796784741"
+    },
+    {
+     "name": "540p french",
+     "url": "https://edge3.candyshop.st/live3/F146/index.m3u8?st=smzdLp3Vzuxpixxb6Z17og&e=1796784767"
+    }
+   ]
+  }
+ ]
 }
