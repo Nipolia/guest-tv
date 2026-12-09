@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T03:02:05.779236+00:00",
+ "generated": "2026-12-09T03:16:58.622223+00:00",
  "games": [
   {
    "title": "Boston - Florida",
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://candyshop.st/live3/F137/index.m3u8?st=hvhtt6BmPbdP7Rdv52QvHw&e=1796795155"
+     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=Xex2M7erF1npXCOrY_J2Mg&e=1796796616"
     },
     {
      "name": "720p home",
@@ -58,7 +58,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F171/index.m3u8?st=P_CdTWg362NYKpGY_eCS5g&e=1796795288"
+     "url": "https://edge2.candyshop.st/live3/F171/index.m3u8?st=lHJXcQhl_VNw2RJr0rRQbQ&e=1796796941"
     },
     {
      "name": "1080p home",
