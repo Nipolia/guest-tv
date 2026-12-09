@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:02:06.691600+00:00",
+ "generated": "2026-12-09T05:16:52.744205+00:00",
  "games": [
   {
    "title": "Chicago - Pittsburgh",
@@ -10,20 +10,7 @@
     },
     {
      "name": "1080p away",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3b59e0da-24f4-4618-88db-e7ecfa85a5bd/default.jobtemplate.hls.m3u8"
-    },
-    {
-     "name": "away",
      "url": "https://candyshop.st/live3/F171/index.m3u8?st=ZsMHVJ-RxaMhzyaX--5EkQ&e=1796802892"
-    }
-   ]
-  },
-  {
-   "title": "Colorado - St. Louis",
-   "feeds": [
-    {
-     "name": "1080p czech",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7ff34bc1-138a-4738-bb37-14df28914a8b/default.jobtemplate.hls.m3u8"
     }
    ]
   },
@@ -48,10 +35,6 @@
    "title": "Nashville - Calgary",
    "feeds": [
     {
-     "name": "1920p away",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/52a86586-39d2-4622-9fbc-1eb148815364/default.vertical.jobtemplate.hls.m3u8"
-    },
-    {
      "name": "720p home",
      "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=vp2YLJ_5fWYuQqtx4m6Syw&e=1796802981"
     }
@@ -60,10 +43,6 @@
   {
    "title": "Seattle - San Jose",
    "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6f901d0e-5f42-4f36-87b9-ad5618d2c1ae/default.jobtemplate.hls.m3u8"
-    },
     {
      "name": "720p home",
      "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=O_9BRiBCxv3DmUvQrMUhBA&e=1796803126"
