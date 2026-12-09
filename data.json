@@ -1,21 +1,16 @@
 {
- "generated": "2026-12-09T00:16:55.129224+00:00",
+ "generated": "2026-12-09T00:32:00.647896+00:00",
  "games": [
   {
    "title": "Boston - Florida",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=XGspYmWg4lJS__-7Fk6bfw&e=1796784810"
-    }
-   ]
-  },
-  {
-   "title": "Anaheim - Ottawa",
-   "feeds": [
+     "name": "1080p away",
+     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=zJdGMDmZ5LoPFdx2D5zbMg&e=1796786766"
+    },
     {
      "name": "1080p home",
-     "url": "https://candyshop.st/live3/F132/index.m3u8?st=p7nBOILX9btOpK3H8fR4DA&e=1796784782"
+     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=hBJfBwjdAI1PDHRt4mmppA&e=1796786716"
     }
    ]
   },
@@ -24,11 +19,24 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F137/index.m3u8?st=isZBXIc-MkOJi58o0omxdw&e=1796784929"
+     "url": "https://edge.candyshop.st/live3/F137/index.m3u8?st=hTOQkBI7CEd1kkuY3GsMAw&e=1796786866"
     },
     {
      "name": "720p home",
-     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=JzIt2Q3q6RA8urUZVIUs2Q&e=1796784888"
+     "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=nOsF7OKcAD_Ot560EgDAxw&e=1796786830"
+    }
+   ]
+  },
+  {
+   "title": "Philadelphia - Winnipeg",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://edge3.candyshop.st/live3/F138/index.m3u8?st=JuzLnSrvPteJo5FgMpP-aw&e=1796786888"
+    },
+    {
+     "name": "720p away",
+     "url": "https://edge3.candyshop.st/live3/F139/index.m3u8?st=pcTT3JArstKziDrBwebEJA&e=1796786923"
     }
    ]
   },
@@ -37,11 +45,20 @@
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://candyshop.st/live3/F131/index.m3u8?st=YO7oxisV6ysUZLaFV3RJGg&e=1796784741"
+     "url": "https://candyshop.st/live3/F131/index.m3u8?st=rtdMPI7ViumsOq0-sQTNZA&e=1796786601"
     },
     {
      "name": "540p french",
-     "url": "https://edge3.candyshop.st/live3/F146/index.m3u8?st=smzdLp3Vzuxpixxb6Z17og&e=1796784767"
+     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=_x3qHAPtEeorSj-MU5Nl3g&e=1796786631"
+    }
+   ]
+  },
+  {
+   "title": "Chicago - Pittsburgh",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://candyshop.st/live3/F140/index.m3u8?st=f9H8k9-7G5TffZLED9J7tg&e=1796786955"
     }
    ]
   }
