@@ -1,25 +1,16 @@
 {
- "generated": "2026-12-09T03:46:55.382807+00:00",
+ "generated": "2026-12-09T04:02:04.366068+00:00",
  "games": [
   {
    "title": "Chicago - Pittsburgh",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F171/index.m3u8?st=-7xOxeV0nnOkxtOSX77mZg&e=1796797159"
+     "url": "https://candyshop.st/live3/F171/index.m3u8?st=TsnY8O7DlTO6s4MmzTAFdw&e=1796799052"
     },
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=QN1waaqY0-dPEsmnrCC4xw&e=1796797130"
-    }
-   ]
-  },
-  {
-   "title": "Colorado - St. Louis",
-   "feeds": [
-    {
-     "name": "720p english",
-     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=U_HH1pOClyLKzpLjhy3AGw&e=1796797183"
+     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=XQ-MybHIXrLOyAk69puJhA&e=1796799021"
     }
    ]
   },
@@ -27,16 +18,12 @@
    "title": "Edmonton - Minnesota",
    "feeds": [
     {
-     "name": "1080p SN",
-     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=1k4hDAXO8RxrGbyy4c1upQ&e=1796797346"
+     "name": "1080p TNT",
+     "url": "https://candyshop.st/live3/F174/index.m3u8?st=11e8shAaQivA5nnConSOQQ&e=1796799185"
     },
     {
      "name": "1080p TNT",
-     "url": "https://edge2.candyshop.st/live3/F174/index.m3u8?st=E-zOvRTDPL4MQc9petip8w&e=1796797286"
-    },
-    {
-     "name": "1080p TNT",
-     "url": "https://candyshop.st/live3/F119/index.m3u8?st=uvWAO042URQPucIQ7UvGGA&e=1796797292"
+     "url": "https://edge2.candyshop.st/live3/F119/index.m3u8?st=7Yj2Kzsi6IgD7_wrjmUO6w&e=1796799191"
     }
    ]
   },
@@ -45,7 +32,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=-nteVp86yrg3NtIa2DcT8A&e=1796797230"
+     "url": "https://edge2.candyshop.st/live3/F173/index.m3u8?st=y8zwWGXohHHWcd6E5jjb7w&e=1796799137"
     }
    ]
   },
@@ -54,11 +41,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=0K7CqWLNgiCDHSjTt5IjGA&e=1796798508"
+     "url": "https://candyshop.st/live3/F175/index.m3u8?st=cgvgoYNkf_War1FeClyuEQ&e=1796799261"
     },
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=mOEt_1K_fLdT2Imhz8XzpQ&e=1796797363"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=ILuRHGQe6PX0HGAq4h2a7w&e=1796799272"
     }
    ]
   }
