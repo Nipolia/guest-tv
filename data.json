@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-10T01:46:54.627828+00:00",
+ "generated": "2026-12-10T02:01:56.699527+00:00",
  "games": [
   {
    "title": "Detroit - New Jersey",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://edge1.candyshop.st/live3/F119/index.m3u8?st=L7fkPjEl_w8zryqiUOKMNA&e=1796876479"
+     "url": "https://edge.candyshop.st/live3/F119/index.m3u8?st=pYWQky2DxEYhu3qKbFH8qA&e=1796878309"
     },
     {
      "name": "540p english",
-     "url": "https://edge2.candyshop.st/live3/F131/index.m3u8?st=RDDhQ3DyxHh6GzbE798V_A&e=1796876479"
+     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=zhBHKJCPZ9VbuEjtry-Q6g&e=1796878308"
     }
    ]
   },
@@ -19,11 +19,28 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F132/index.m3u8?st=4OOmB4K5ERHqw6nuRF3n9g&e=1796876590"
+     "url": "https://edge3.candyshop.st/live3/F132/index.m3u8?st=8QDRbfpbVruEv8jzsM4m4g&e=1796878419"
     },
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=zjvZugbIVoEuqMvIvGjLRQ&e=1796876623"
+     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=cJkIwlKhUj1JOU-98eraTA&e=1796878459"
+    }
+   ]
+  },
+  {
+   "title": "San Jose - Los Angeles",
+   "feeds": [
+    {
+     "name": "1080p english",
+     "url": "https://edge.candyshop.st/live3/F119/index.m3u8?st=XhseTDGdaOfn5UbI64kmnw&e=1796878475"
+    },
+    {
+     "name": "1080p english",
+     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=vVuXFGLdo3X3L9S8frOu2A&e=1796878472"
+    },
+    {
+     "name": "540p english",
+     "url": "https://edge3.candyshop.st/live3/F68/index.m3u8?st=Y1a4XPxZpOm09Se5M1i5ag&e=1796878478"
     }
    ]
   }
