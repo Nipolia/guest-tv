@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-10T04:46:59.700031+00:00",
+ "generated": "2026-12-10T05:01:54.775150+00:00",
  "games": [
   {
    "title": "San Jose - Los Angeles",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://candyshop.st/live3/F134/index.m3u8?st=fsw3YFXnidQive-p26m95Q&e=1796887368"
+     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=-Otgq2wb8Yhz1St_pH9G2A&e=1796889078"
     },
     {
      "name": "1080p english",
-     "url": "https://edge1.candyshop.st/live3/F119/index.m3u8?st=Z0bnIeFU4uzMpfWgjeFLmg&e=1796887368"
+     "url": "https://edge2.candyshop.st/live3/F119/index.m3u8?st=bQ5amXfSySXTyJkg9uNUeQ&e=1796889078"
     },
     {
      "name": "540p english",
-     "url": "https://edge2.candyshop.st/live3/F68/index.m3u8?st=98rHO4PdHMVDit5A91Prpg&e=1796887368"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=DIZ93sDYlU3RviTv2e1tIA&e=1796889078"
     }
    ]
   }
