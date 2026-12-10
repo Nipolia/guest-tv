@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-09T23:46:51.318571+00:00",
+ "generated": "2026-12-10T00:01:52.737482+00:00",
  "games": [
   {
    "title": "Detroit - New Jersey",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://edge3.candyshop.st/live3/F119/index.m3u8?st=I63O43FQxG-0nBs2eyA2KA&e=1796869188"
+     "url": "https://edge2.candyshop.st/live3/F119/index.m3u8?st=MeRrYaSZ5CkyFYlkYcS1Yw&e=1796870958"
     },
     {
      "name": "540p english",
-     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=JLJKKxrAHtG8O9bL5C1R2w&e=1796869188"
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=VFsJbgHlKylyiFQTpn67ZQ&e=1796870958"
     }
    ]
   }
