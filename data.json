@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:01:59.010767+00:00",
+ "generated": "2026-12-10T03:16:52.963212+00:00",
  "games": [
   {
    "title": "Toronto - Dallas",
@@ -24,10 +24,6 @@
     {
      "name": "1080p english",
      "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=1Mku2OJozn37WZ484OU5vg&e=1796882161"
-    },
-    {
-     "name": "720p czech",
-     "url": "https://a90.azplay59.me/hls/streama271163/index.m3u8?cst=cdc6a86e88c0672f1b780a788338db96"
     },
     {
      "name": "540p english",
