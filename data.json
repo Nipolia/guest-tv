@@ -1,12 +1,47 @@
 {
- "generated": "2026-12-10T23:46:58.258747+00:00",
+ "generated": "2026-12-11T00:02:01.486344+00:00",
  "games": [
+  {
+   "title": "Boston - Tampa Bay",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge2.candyshop.st/live3/F137/index.m3u8?st=doqYmGLZGUeJdRcuU8ROuQ&e=1796957695"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=NqUQAa4PNdItIeWvFAbrFQ&e=1796957658"
+    }
+   ]
+  },
+  {
+   "title": "Anaheim - Montr\u00e9al",
+   "feeds": [
+    {
+     "name": "540p french",
+     "url": "https://edge3.candyshop.st/live3/F146/index.m3u8?st=07UqnKQj7DA1kbnnk5AFvg&e=1796957556"
+    }
+   ]
+  },
+  {
+   "title": "Edmonton - Buffalo",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://edge2.candyshop.st/live3/F132/index.m3u8?st=3-qm4V6WRj8P-FPrHxOx8Q&e=1796957508"
+    },
+    {
+     "name": "540p home",
+     "url": "https://candyshop.st/live3/F131/index.m3u8?st=lgQxpXrTIVrqVBIMmWCkNQ&e=1796957508"
+    }
+   ]
+  },
   {
    "title": "Pittsburgh - Florida",
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://candyshop.st/live3/F111/index.m3u8?st=0-10YkdknBVGbteaZVDupA&e=1796955671"
+     "url": "https://edge3.candyshop.st/live3/F111/index.m3u8?st=f2u8vdfEtN0sQRwJaPQWQQ&e=1796957725"
     }
    ]
   }
