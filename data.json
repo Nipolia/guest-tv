@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:02:02.346800+00:00",
+ "generated": "2026-12-11T02:17:05.077878+00:00",
  "games": [
   {
    "title": "Boston - Tampa Bay",
@@ -49,7 +49,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=BMNuEVKB3s1BG6okMMqMGw&e=1796964633"
+     "url": "https://edge1.candyshop.st/live3/F173/index.m3u8?st=WDIsn1skgozRnxAWXbGf-g&e=1796965618"
     },
     {
      "name": "1080p home",
