@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-11T07:31:52.649240+00:00",
+ "generated": "2026-12-11T07:46:51.040892+00:00",
  "games": [
-  {
-   "title": "Nashville - Vancouver",
-   "feeds": [
-    {
-     "name": "home",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=Rl2JDPh9N-eCQnAxev00OA&e=1796984652"
-    }
-   ]
-  },
   {
    "title": "St. Louis - Utah",
    "feeds": [
