@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T09:16:50.804232+00:00",
+ "generated": "2026-12-11T09:31:57.620630+00:00",
  "games": [
   {
    "title": "St. Louis - Utah",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=SgnZ9i_OQeoHsKfm_ifmmQ&e=1796989969"
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=kkfN5vmOL9Y3cFW8L6ResQ&e=1796991741"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://candyshop.st/live3/F111/index.m3u8?st=gDEAlzp76opfsJVqG-u91g&e=1796990079"
+     "url": "https://candyshop.st/live3/F111/index.m3u8?st=vO-3UtA9oRvAR7KLb-7SRg&e=1796991852"
     }
    ]
   }
