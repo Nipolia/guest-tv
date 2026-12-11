@@ -1,13 +1,9 @@
 {
- "generated": "2026-12-11T01:32:00.780837+00:00",
+ "generated": "2026-12-11T01:46:59.274451+00:00",
  "games": [
   {
    "title": "Boston - Tampa Bay",
    "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=urokE3N7bSd24AZDHikIrw&e=1796962136"
-    },
     {
      "name": "1080p home",
      "url": "https://edge.candyshop.st/live3/F136/index.m3u8?st=ahJNYPIV07Hf1cYY4jOkTA&e=1796962106"
@@ -19,7 +15,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=z4YBoXVcgG9XTVl-6ji7cg&e=1796961901"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=i7wtlzCVdWqnYrhXcQE72A&e=1796964033"
     },
     {
      "name": "720p away",
@@ -45,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=jrUO6_2CAYJhz_X58mmCvg&e=1796962339"
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=mGRB5ZqWR2dkIoAZx6Mzyg&e=1796964031"
     },
     {
      "name": "1080p away",
