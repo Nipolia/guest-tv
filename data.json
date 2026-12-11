@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T03:31:53.913244+00:00",
+ "generated": "2026-12-11T03:46:51.637276+00:00",
  "games": [
   {
    "title": "St. Louis - Utah",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=-YQ-t4CNeC5aVM6895xEgg&e=1796968848"
+     "url": "https://candyshop.st/live3/F174/index.m3u8?st=LvFT1EbiHvCzplREpUnxgg&e=1796970588"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=PQtCZWlexco9ckjrjsHqDg&e=1796968848"
+     "url": "https://edge2.candyshop.st/live3/F68/index.m3u8?st=5hqKnue8-Hra98bToRa3JQ&e=1796970588"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://edge1.candyshop.st/live3/F177/index.m3u8?st=15zvm2cBL48JAyGAAuHXvA&e=1796968936"
+     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=x1TvtqJWm_LiSQxTGcVjag&e=1796970676"
     },
     {
      "name": "720p english",
-     "url": "https://edge2.candyshop.st/live3/F111/index.m3u8?st=jhSWLu1v5hFUbb70otBojg&e=1796968939"
+     "url": "https://edge2.candyshop.st/live3/F111/index.m3u8?st=ZTd99x40ClrEaQViUc0PLQ&e=1796970679"
     }
    ]
   }
