@@ -1,16 +1,25 @@
 {
- "generated": "2026-12-11T07:16:50.710264+00:00",
+ "generated": "2026-12-11T07:31:52.649240+00:00",
  "games": [
+  {
+   "title": "Nashville - Vancouver",
+   "feeds": [
+    {
+     "name": "home",
+     "url": "https://candyshop.st/live3/F175/index.m3u8?st=Rl2JDPh9N-eCQnAxev00OA&e=1796984652"
+    }
+   ]
+  },
   {
    "title": "St. Louis - Utah",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F174/index.m3u8?st=tWuPA1Xeqw7uRN2yoYA3NQ&e=1796982827"
+     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=l-jUzflBogKkpHSDD4wjRA&e=1796984598"
     },
     {
      "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F68/index.m3u8?st=AU51oPBdqg2Sjyu47Z8swA&e=1796982827"
+     "url": "https://edge2.candyshop.st/live3/F68/index.m3u8?st=DzKa6U7Fs8AI_Ck8eM-Buw&e=1796984598"
     }
    ]
   },
@@ -19,11 +28,11 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://edge3.candyshop.st/live3/F177/index.m3u8?st=RawXZBJwTumvgPaEeG2fsw&e=1796982936"
+     "url": "https://candyshop.st/live3/F111/index.m3u8?st=Zgbma5hkmnZaNuaakyd44g&e=1796984708"
     },
     {
      "name": "720p english",
-     "url": "https://edge1.candyshop.st/live3/F111/index.m3u8?st=NirhqgbsjpyBT6veL9iNTA&e=1796982939"
+     "url": "https://edge.candyshop.st/live3/F177/index.m3u8?st=InIfJA13wgLsqZMNvWQa0A&e=1796984705"
     }
    ]
   }
