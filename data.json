@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T01:46:55.257027+00:00",
+ "generated": "2026-12-12T02:01:55.801578+00:00",
  "games": [
   {
    "title": "Calgary - Philadelphia",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=SxNQvpduoo9wjebhuv79dg&e=1797049029"
+     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=UFoBDQU_dxSY-c66w-mHGQ&e=1797050835"
     },
     {
      "name": "720p home",
-     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=Tuz28VfRkObIlU_7vtkAMQ&e=1797049336"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=GZ0Pdj9xbA74ObDgyIkEfg&e=1797051537"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F136/index.m3u8?st=8MoEz58YyilqIXeayI6Z1Q&e=1797049100"
+     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=QAUWj5aIgL1dg-ch5-I1CA&e=1797050913"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=7dbElNsuBCg7auSSjC2a5w&e=1797049062"
+     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=yFAuFIgGOkU511aZuP46Qw&e=1797050875"
     }
    ]
   },
@@ -32,11 +32,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F132/index.m3u8?st=yMlJXTZ-utj3E6qIqqvugQ&e=1797048981"
+     "url": "https://candyshop.st/live3/F132/index.m3u8?st=35hXr9Dhg8QQWwhpU4VjLg&e=1797050780"
     },
     {
      "name": "540p home",
-     "url": "https://edge2.candyshop.st/live3/F131/index.m3u8?st=MxxKfl1tmeKf7fS-eMyhlQ&e=1797048948"
+     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=hijG2YWdJ7NanRTY8gI7NA&e=1797050748"
     }
    ]
   }
