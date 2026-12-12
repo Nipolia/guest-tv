@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T18:17:22.464336+00:00",
+ "generated": "2026-12-12T18:31:58.861974+00:00",
  "games": [
   {
    "title": "New Jersey - Boston",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge.candyshop.st/live3/F132/index.m3u8?st=vBMy8eahDLa-MczNJW370Q&e=1797108521"
+     "url": "https://edge1.candyshop.st/live3/F132/index.m3u8?st=S0XhK9swRS6Kc3DgJ7xDhA&e=1797110323"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=IWK3D6UIjNFNbcifmUOaSg&e=1797108517"
+     "url": "https://candyshop.st/live3/F131/index.m3u8?st=XGkkToZ3rjsPO5aCKq6Y1w&e=1797110308"
     }
    ]
   },
@@ -19,11 +19,15 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=_H-Sai_zcMMolUybibrvXA&e=1797108606"
+     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=CRAK4feIcP1dUkoF8LJolg&e=1797110395"
+    },
+    {
+     "name": "720p home",
+     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=adxygdphVz2dwbeuuvH9FQ&e=1797110370"
     },
     {
      "name": "540p french",
-     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=4N0v36erJ-qmvscU-dw5vg&e=1797108624"
+     "url": "https://candyshop.st/live3/F146/index.m3u8?st=pLFlqj68jDY5agfK_9q3qQ&e=1797110402"
     }
    ]
   }
