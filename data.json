@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:32:06.493290+00:00",
+ "generated": "2026-12-12T19:47:03.531258+00:00",
  "games": [
   {
    "title": "New Jersey - Boston",
@@ -17,14 +17,6 @@
   {
    "title": "Montr\u00e9al - Columbus",
    "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=DbXkUpnmoUcX1nXxT3U_KA&e=1797113864"
-    },
-    {
-     "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=2P7HDDJjZwEuC4J7fqKAxw&e=1797113846"
-    },
     {
      "name": "540p french",
      "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=skxD2x83gX4pXO8gg0CQkQ&e=1797113878"
