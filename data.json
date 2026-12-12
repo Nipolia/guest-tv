@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T23:02:58.398031+00:00",
+ "generated": "2026-12-12T23:17:00.907510+00:00",
  "games": [
   {
    "title": "Pittsburgh - Tampa Bay",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F135/index.m3u8?st=RTz7zZFF7k-ZJ8BpXshZOA&e=1797125868"
+     "url": "https://candyshop.st/live3/F135/index.m3u8?st=5dWGWPcrlKQcWXL2ejmk1w&e=1797127640"
     },
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=DtNkFpMMZ61yWwuBM4K5VA&e=1797125871"
+     "url": "https://edge3.candyshop.st/live3/F136/index.m3u8?st=at2JaIKqbOMrS53AbCMdhg&e=1797127642"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F138/index.m3u8?st=neCefv9l6dlvpZQHSu8OcA&e=1797125907"
+     "url": "https://edge3.candyshop.st/live3/F138/index.m3u8?st=AiE9l86mkmoRNnbMGfKVxQ&e=1797127679"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "540p english",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=6EQBn-4Zd5X-8eyfJoEGZQ&e=1797125938"
+     "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=h7hkcsnwHMp9l7wynZpXaA&e=1797127710"
     }
    ]
   }
