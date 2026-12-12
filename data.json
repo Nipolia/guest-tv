@@ -1,51 +1,12 @@
 {
- "generated": "2026-12-12T03:16:54.049546+00:00",
+ "generated": "2026-12-12T03:31:50.047189+00:00",
  "games": [
-  {
-   "title": "Calgary - Philadelphia",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://candyshop.st/live3/F134/index.m3u8?st=R8KOxRUmGDnf36k0O6n9Og&e=1797054421"
-    },
-    {
-     "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=4s5vkLY6vtPoHL9DdTNtQA&e=1797054394"
-    }
-   ]
-  },
-  {
-   "title": "NY - Carolina",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=mbuX4nhGhK7oQ-_5FslFLA&e=1797054495"
-    },
-    {
-     "name": "540p home",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=tbElgAndfrTpTGjejwHPCA&e=1797054456"
-    }
-   ]
-  },
-  {
-   "title": "NY - Detroit",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge3.candyshop.st/live3/F132/index.m3u8?st=q2Ubq354SGPM3Gt8UJj4Mg&e=1797054378"
-    },
-    {
-     "name": "540p home",
-     "url": "https://candyshop.st/live3/F131/index.m3u8?st=GOiArseUvohWYuQUxUgPbw&e=1797054349"
-    }
-   ]
-  },
   {
    "title": "Los Angeles - San Jose",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=9jHJNEdDuoTliIwTDTRFqw&e=1797054520"
+     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=6KyGR58DQowkfvJUHvxQFA&e=1797056179"
     }
    ]
   }
