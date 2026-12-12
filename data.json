@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-12T20:47:08.920449+00:00",
+ "generated": "2026-12-12T21:02:04.655631+00:00",
  "games": [
   {
    "title": "New Jersey - Boston",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge2.candyshop.st/live3/F132/index.m3u8?st=9Dslq1x0jLjfHgcapkcU5A&e=1797117234"
+     "url": "https://edge3.candyshop.st/live3/F132/index.m3u8?st=P2ghL_L0z32MK9zRXz2Kiw&e=1797119002"
     },
     {
      "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F131/index.m3u8?st=6ZE9R84VV0VsTFTbWf4-nA&e=1797117232"
+     "url": "https://edge.candyshop.st/live3/F131/index.m3u8?st=-lZ4IzJ92cNIvE41QB7vVw&e=1797119000"
     }
    ]
   },
@@ -19,15 +19,33 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://edge.candyshop.st/live3/F134/index.m3u8?st=-ZOchLgEayGOTIaZHTx0Cw&e=1797118007"
+     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=IKxkCHXdZtP0XjXejNb0mg&e=1797119600"
     },
     {
      "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=Y3lYhUuZ4xVjniIa-azJeg&e=1797117282"
+     "url": "https://candyshop.st/live3/F133/index.m3u8?st=ZnJSjaEuAtUQAYWYvnVxAw&e=1797119051"
+    }
+   ]
+  },
+  {
+   "title": "Pittsburgh - Tampa Bay",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://edge3.candyshop.st/live3/F135/index.m3u8?st=lgtjBSOkRaSncjGeEpNaDA&e=1797119098"
     },
     {
-     "name": "540p french",
-     "url": "https://edge3.candyshop.st/live3/F146/index.m3u8?st=nvuq-3aGeZgZhnhckxqKng&e=1797117315"
+     "name": "720p away",
+     "url": "https://edge1.candyshop.st/live3/F136/index.m3u8?st=Nh4RKZszS7T8mE9rHXF47g&e=1797119116"
+    }
+   ]
+  },
+  {
+   "title": "Winnipeg - Minnesota",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://edge1.candyshop.st/live3/F138/index.m3u8?st=i69LpZH0PCYEyDbur_z2mA&e=1797119149"
     }
    ]
   }
