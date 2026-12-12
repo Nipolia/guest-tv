@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-12T06:31:49.991670+00:00",
+ "generated": "2026-12-12T06:46:57.016342+00:00",
  "games": [
   {
    "title": "Los Angeles - San Jose",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge3.candyshop.st/live3/F137/index.m3u8?st=EETzFVNS1r887qElPttAag&e=1797067337"
+     "url": "https://edge1.candyshop.st/live3/F137/index.m3u8?st=Y_srL3Gacwjzm3IDJBU_fw&e=1797068380"
     }
    ]
   }
