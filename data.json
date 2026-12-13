@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:47:01.696168+00:00",
+ "generated": "2026-12-13T02:02:03.747760+00:00",
  "games": [
   {
    "title": "Anaheim - Buffalo",
@@ -41,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge3.candyshop.st/live3/F174/index.m3u8?st=6UNiIxUZ2HrZBIh-CI8UIQ&e=1797136750"
+     "url": "https://candyshop.st/live3/F174/index.m3u8?st=wRKegJelb1bA7ptDHkqxKA&e=1797137378"
     }
    ]
   },
@@ -66,6 +66,10 @@
   {
    "title": "Washington - Colorado",
    "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge1.candyshop.st/live3/F178/index.m3u8?st=DbNQMwe0Ie5jyQKc9B2RYQ&e=1797136819"
+    },
     {
      "name": "1080p home",
      "url": "https://candyshop.st/live3/F177/index.m3u8?st=FDpje4LoPlMGKTU8fP45OA&e=1797136807"
