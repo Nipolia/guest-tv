@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T01:32:18.860181+00:00",
+ "generated": "2026-12-13T01:47:01.696168+00:00",
  "games": [
   {
    "title": "Anaheim - Buffalo",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=lRpZPQjhgt2RI3-NPO9qFA&e=1797134779"
+     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=JNQJqfkZHBNbMCzJluWQlg&e=1797136580"
     },
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=BwIqwswSf9XRfRmo2Gho2A&e=1797134796"
+     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=BtReWYoushzBjhOh0ciYkQ&e=1797136596"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://edge2.candyshop.st/live3/F172/index.m3u8?st=jlCLLUU-nnuuK5rkiWdSCg&e=1797134839"
+     "url": "https://edge1.candyshop.st/live3/F172/index.m3u8?st=xbltqQq8gJTKpklyxQgGIQ&e=1797136642"
     },
     {
      "name": "540p english",
-     "url": "https://candyshop.st/live3/F69/index.m3u8?st=MeelXNyN85XQTqcuAZ2A5g&e=1797135498"
+     "url": "https://edge3.candyshop.st/live3/F69/index.m3u8?st=AvN5RBVkDyPp_-Du5q4BSA&e=1797136649"
     }
    ]
   },
@@ -32,7 +32,16 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge1.candyshop.st/live3/F173/index.m3u8?st=HI-5nG7qQRtVn6_qpP6WPQ&e=1797134916"
+     "url": "https://edge.candyshop.st/live3/F173/index.m3u8?st=NNKbFSscsk4p42ym1vZG7A&e=1797136715"
+    }
+   ]
+  },
+  {
+   "title": "Utah - Chicago",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://edge3.candyshop.st/live3/F174/index.m3u8?st=6UNiIxUZ2HrZBIh-CI8UIQ&e=1797136750"
     }
    ]
   },
@@ -41,7 +50,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge1.candyshop.st/live3/F171/index.m3u8?st=1clBayZUSwTFaNNX15t06Q&e=1797134805"
+     "url": "https://edge2.candyshop.st/live3/F171/index.m3u8?st=epm1qisXk5R6ATpCOGjD8A&e=1797136605"
     }
    ]
   },
@@ -50,7 +59,16 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F175/index.m3u8?st=6G6u4vAT768xKo-wDwuF-Q&e=1797134992"
+     "url": "https://edge3.candyshop.st/live3/F175/index.m3u8?st=B6LEOuxr0jSNzseHSrgM6A&e=1797136798"
+    }
+   ]
+  },
+  {
+   "title": "Washington - Colorado",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://candyshop.st/live3/F177/index.m3u8?st=FDpje4LoPlMGKTU8fP45OA&e=1797136807"
     }
    ]
   }
