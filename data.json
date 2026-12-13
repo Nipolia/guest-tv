@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:46:58.680134+00:00",
+ "generated": "2026-12-13T01:02:27.286406+00:00",
  "games": [
   {
    "title": "Anaheim - Buffalo",
@@ -24,15 +24,6 @@
     {
      "name": "540p english",
      "url": "https://edge.candyshop.st/live3/F69/index.m3u8?st=COmJU5oQ1QR95tUQrZIrCw&e=1797133057"
-    }
-   ]
-  },
-  {
-   "title": "Florida - Detroit",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F173/index.m3u8?st=bQgkzXkmDfN0RRetewDsdQ&e=1797133118"
     }
    ]
   },
