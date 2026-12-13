@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T05:01:54.896142+00:00",
+ "generated": "2026-12-13T05:17:15.359864+00:00",
  "games": [
   {
    "title": "Nashville - Seattle",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F181/index.m3u8?st=9Txw-sTzuUto29DnQoi44Q&e=1797147346"
+     "url": "https://edge1.candyshop.st/live3/F181/index.m3u8?st=vOzxzh_5nb01Ph6EyqknXQ&e=1797149041"
     },
     {
      "name": "540p home",
-     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=Xg8Xi3Luf21hwDllDh05uQ&e=1797147347"
+     "url": "https://edge.candyshop.st/live3/F68/index.m3u8?st=JaZerrRjVHunUwDti06sPQ&e=1797149042"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=mc_ycym70kxGPVnxev6Ebg&e=1797147322"
+     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=o_f7EFbgVBHvTlRaumtf8w&e=1797149016"
     },
     {
      "name": "540p home",
-     "url": "https://edge3.candyshop.st/live3/F179/index.m3u8?st=7PLxx4sZXwcfHStzrEcCNQ&e=1797147296"
+     "url": "https://edge1.candyshop.st/live3/F179/index.m3u8?st=5lMQlSQogtnovNdUrUEf9A&e=1797148997"
     }
    ]
   }
