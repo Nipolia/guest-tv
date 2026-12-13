@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T02:17:28.299026+00:00",
+ "generated": "2026-12-13T02:32:43.324477+00:00",
  "games": [
   {
    "title": "Anaheim - Buffalo",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=tleH0msrDGY8q18puiWdqQ&e=1797138410"
+     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=S_Xc93jr4iXfG4IgJNqyUQ&e=1797139251"
     },
     {
      "name": "720p away",
@@ -24,15 +24,6 @@
     {
      "name": "540p english",
      "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=YOuT37S3pH3sc6wCvHfrDA&e=1797138478"
-    }
-   ]
-  },
-  {
-   "title": "Florida - Detroit",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://edge3.candyshop.st/live3/F173/index.m3u8?st=3OGJGAGCXkjVQAQG2sOGCg&e=1797138547"
     }
    ]
   },
