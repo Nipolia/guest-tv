@@ -1,21 +1,12 @@
 {
- "generated": "2026-12-13T10:02:14.321827+00:00",
+ "generated": "2026-12-13T10:17:09.252190+00:00",
  "games": [
   {
    "title": "Nashville - Seattle",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=4GL1zWiQYNyMBEWVQkx_mw&e=1797165872"
-    }
-   ]
-  },
-  {
-   "title": "Vancouver - Los Angeles",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=ZAsNkvoJAyfpq9u8KDPCPQ&e=1797165842"
+     "url": "https://edge3.candyshop.st/live3/F68/index.m3u8?st=H1toAWsNkLIdGQUBBgY-lQ&e=1797167552"
     }
    ]
   }
