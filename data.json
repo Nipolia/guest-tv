@@ -1,4 +1,18 @@
 {
- "generated": "2026-12-13T23:02:15.300786+00:00",
- "games": []
+ "generated": "2026-12-13T23:16:55.642237+00:00",
+ "games": [
+  {
+   "title": "Columbus - NY",
+   "feeds": [
+    {
+     "name": "720p czech",
+     "url": "https://a120.azplay59.me/hls/streama271162/index.m3u8?cst=c9ca09d7b43020c42bd1878578af808c"
+    },
+    {
+     "name": "720p home",
+     "url": "https://a94.azplay59.me/hls/streama271160/index.m3u8?cst=7b2906e40963f97d6fe2029827cf0c80"
+    }
+   ]
+  }
+ ]
 }
