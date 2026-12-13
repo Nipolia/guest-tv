@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T02:32:43.324477+00:00",
+ "generated": "2026-12-13T02:47:38.965601+00:00",
  "games": [
   {
    "title": "Anaheim - Buffalo",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F139/index.m3u8?st=S_Xc93jr4iXfG4IgJNqyUQ&e=1797139251"
+     "url": "https://edge2.candyshop.st/live3/F139/index.m3u8?st=EcuFY37dV62NiyLt_ypZOQ&e=1797140239"
     },
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F140/index.m3u8?st=Tfe49GdfrvrD0y-yCAqWaA&e=1797138423"
+     "url": "https://candyshop.st/live3/F140/index.m3u8?st=7ImVMQ7pY25PJ-0sgvVYTQ&e=1797140256"
     }
    ]
   },
@@ -19,11 +19,24 @@
    "feeds": [
     {
      "name": "720p english",
-     "url": "https://candyshop.st/live3/F172/index.m3u8?st=batZ9A-2IJw9dk_m0cf9JQ&e=1797138476"
+     "url": "https://edge.candyshop.st/live3/F172/index.m3u8?st=-lrwbn7kXI7_LieLqrT3kw&e=1797140300"
     },
     {
      "name": "540p english",
-     "url": "https://edge1.candyshop.st/live3/F69/index.m3u8?st=YOuT37S3pH3sc6wCvHfrDA&e=1797138478"
+     "url": "https://candyshop.st/live3/F69/index.m3u8?st=GUTMPYonf9aIdLfX5Zp26Q&e=1797140311"
+    }
+   ]
+  },
+  {
+   "title": "Florida - Detroit",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://edge3.candyshop.st/live3/F173/index.m3u8?st=GlpwTYvRLCtaG0wqvYo-4w&e=1797140372"
+    },
+    {
+     "name": "720p home",
+     "url": "https://a115.azplay59.me/hls/streama271158/index.m3u8?cst=872e30aa4b162a19e5821bdaec118778"
     }
    ]
   },
@@ -32,7 +45,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge.candyshop.st/live3/F174/index.m3u8?st=RRGQVgPnaNL_tNeyjfwONQ&e=1797138575"
+     "url": "https://edge2.candyshop.st/live3/F174/index.m3u8?st=pn66KmzX1YhDAV-czRuDVg&e=1797140826"
     }
    ]
   },
@@ -41,7 +54,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F171/index.m3u8?st=7OREaKj325O56lfrYVxwPg&e=1797138435"
+     "url": "https://candyshop.st/live3/F171/index.m3u8?st=iE8BrrqrnZzpsZ90-cqjgA&e=1797140264"
     }
    ]
   },
@@ -50,7 +63,25 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F175/index.m3u8?st=Kztzh3_fYnj68ksxsP5r0A&e=1797138628"
+     "url": "https://candyshop.st/live3/F175/index.m3u8?st=9R5MvxFQKBc8LyH1VwDeGA&e=1797140446"
+    }
+   ]
+  },
+  {
+   "title": "Nashville - Seattle",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://edge1.candyshop.st/live3/F68/index.m3u8?st=42IpTeohDz24gHZ9PTM_dg&e=1797140528"
+    }
+   ]
+  },
+  {
+   "title": "Vancouver - Los Angeles",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://edge2.candyshop.st/live3/F180/index.m3u8?st=ndcztX3qDcS5TnKM2WuaDw&e=1797140511"
     }
    ]
   }
