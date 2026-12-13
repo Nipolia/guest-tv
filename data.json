@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13T09:17:06.933310+00:00",
+ "generated": "2026-12-13T09:32:07.706512+00:00",
  "games": [
   {
    "title": "Nashville - Seattle",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://edge2.candyshop.st/live3/F68/index.m3u8?st=zx7GeLcXdSFQiSYjG6Nz8Q&e=1797162491"
+     "url": "https://candyshop.st/live3/F68/index.m3u8?st=J0GVvkCtYs46eiPLO8y6Pg&e=1797164192"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://candyshop.st/live3/F180/index.m3u8?st=ErfR3JEscC905ZNNAwcRWA&e=1797162464"
+     "url": "https://edge1.candyshop.st/live3/F180/index.m3u8?st=kO3UOBjiO_fwIDYcRUn81g&e=1797164162"
     }
    ]
   }
