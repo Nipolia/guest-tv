@@ -1,4 +1,18 @@
 {
- "generated": "2026-12-14T17:31:55.085874+00:00",
- "games": []
+ "generated": "2026-12-14T17:47:07.508196+00:00",
+ "games": [
+  {
+   "title": "Buffalo - Ottawa",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://edge2.candyshop.st/live3/F132/index.m3u8?st=V0eQ9whSvoWkL0SlEfEw4Q&e=1797280833"
+    },
+    {
+     "name": "720p NHLN",
+     "url": "https://edge2.candyshop.st/live3/F131/index.m3u8?st=KNzXG2D8goJmP_f7LNLawA&e=1797280842"
+    }
+   ]
+  }
+ ]
 }
