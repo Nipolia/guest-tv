@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T08:01:52.317948+00:00",
+ "generated": "2026-12-14T08:16:52.731706+00:00",
  "games": [
   {
    "title": "Columbus - NY",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge3.candyshop.st/live3/F133/index.m3u8?st=5XxDR_1glB9zBFdDPD3PTQ&e=1797244191"
+     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=_MQPVy16Rv100m8nxa8b-g&e=1797245991"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=emqFP9Q4_fLbKuCOecQzvA&e=1797244269"
+     "url": "https://edge1.candyshop.st/live3/F134/index.m3u8?st=LtlPbKesyZBwufwF535H4Q&e=1797246069"
     },
     {
      "name": "720p away",
-     "url": "https://edge1.candyshop.st/live3/F135/index.m3u8?st=8GwrB-85ik-nmgtsm_zoUA&e=1797244317"
+     "url": "https://candyshop.st/live3/F135/index.m3u8?st=y6b19jv6ev8RwEixunWbyA&e=1797246116"
     }
    ]
   }
