@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:01:56.690200+00:00",
+ "generated": "2026-12-15T03:17:00.744747+00:00",
  "games": [
   {
    "title": "Florida - Philadelphia",
@@ -20,15 +20,6 @@
     {
      "name": "540p french",
      "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=COXj653lACsx0g0B496opQ&e=1797313950"
-    }
-   ]
-  },
-  {
-   "title": "Vancouver - San Jose",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=FMGu0bincGuPhYKcLMgDlw&e=1797314022"
     }
    ]
   }
