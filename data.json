@@ -1,32 +1,4 @@
 {
- "generated": "2026-12-15T06:32:08.156321+00:00",
- "games": [
-  {
-   "title": "Florida - Philadelphia",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=hD8mEaK3VjvPvScyprpaJA&e=1797326083"
-    }
-   ]
-  },
-  {
-   "title": "Edmonton - Montr\u00e9al",
-   "feeds": [
-    {
-     "name": "540p french",
-     "url": "https://edge3.candyshop.st/live3/F146/index.m3u8?st=ec4ugRgY6yvsMGvQh0o8vw&e=1797326179"
-    }
-   ]
-  },
-  {
-   "title": "Vancouver - San Jose",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://candyshop.st/live3/F136/index.m3u8?st=1013wpzEfnO2wjWykPdQHA&e=1797326262"
-    }
-   ]
-  }
- ]
+ "generated": "2026-12-15T06:46:59.942822+00:00",
+ "games": []
 }
