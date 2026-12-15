@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T03:17:00.744747+00:00",
+ "generated": "2026-12-15T03:31:57.890478+00:00",
  "games": [
   {
    "title": "Florida - Philadelphia",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge.candyshop.st/live3/F133/index.m3u8?st=gOwCBQEr1yWtMgpUSnkreg&e=1797313870"
+     "url": "https://edge1.candyshop.st/live3/F133/index.m3u8?st=-Z0s87QxsQG3VG15_hgqKw&e=1797315619"
     }
    ]
   },
@@ -15,11 +15,20 @@
    "feeds": [
     {
      "name": "540p english",
-     "url": "https://edge3.candyshop.st/live3/F134/index.m3u8?st=lQbIZO1tDsZePeKqIytXwA&e=1797313912"
+     "url": "https://edge2.candyshop.st/live3/F134/index.m3u8?st=PVYteyntz89XydT9a0-vEQ&e=1797315673"
     },
     {
      "name": "540p french",
-     "url": "https://edge.candyshop.st/live3/F146/index.m3u8?st=COXj653lACsx0g0B496opQ&e=1797313950"
+     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=aAvYMuP7daz5G7UE_uN2Ow&e=1797315713"
+    }
+   ]
+  },
+  {
+   "title": "Vancouver - San Jose",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://edge2.candyshop.st/live3/F136/index.m3u8?st=bPkpM2dNVIrs8zW_xl0ojA&e=1797315779"
     }
    ]
   }
