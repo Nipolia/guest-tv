@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T00:17:07.294501+00:00",
+ "generated": "2026-12-15T00:32:07.538985+00:00",
  "games": [
   {
    "title": "Florida - Philadelphia",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=BnXuHOtOUgcx9UEXZFXNxg&e=1797303826"
+     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=zByjHnMFDg43i3yfFgHs3g&e=1797305102"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "540p french",
-     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=DScFtzOkUlCynIQHz70_Hw&e=1797303875"
+     "url": "https://edge1.candyshop.st/live3/F146/index.m3u8?st=oZBbMzIJdHwl3_7k9etn4A&e=1797305102"
     }
    ]
   }
