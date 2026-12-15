@@ -1,4 +1,23 @@
 {
- "generated": "2026-12-15T00:01:58.037444+00:00",
- "games": []
+ "generated": "2026-12-15T00:17:07.294501+00:00",
+ "games": [
+  {
+   "title": "Florida - Philadelphia",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://edge2.candyshop.st/live3/F133/index.m3u8?st=BnXuHOtOUgcx9UEXZFXNxg&e=1797303826"
+    }
+   ]
+  },
+  {
+   "title": "Edmonton - Montr\u00e9al",
+   "feeds": [
+    {
+     "name": "540p french",
+     "url": "https://edge2.candyshop.st/live3/F146/index.m3u8?st=DScFtzOkUlCynIQHz70_Hw&e=1797303875"
+    }
+   ]
+  }
+ ]
 }
