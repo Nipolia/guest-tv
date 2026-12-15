@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:32:01.022333+00:00",
+ "generated": "2026-12-15T23:46:52.958696+00:00",
  "games": [
   {
    "title": "Florida - Boston",
@@ -10,7 +10,7 @@
     },
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=hv0s0GfEHwI0aJ712Ctldw&e=1797388198"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=GnMpK_NvG88Oahgm2leX8g&e=1797388509"
     }
    ]
   },
@@ -41,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=TKGQViMuTErU54mZai014A&e=1797387781"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=VCS-g14GK8eFRbnEeNbpsA&e=1797389137"
     }
    ]
   },
