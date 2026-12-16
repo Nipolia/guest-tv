@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T23:46:52.958696+00:00",
+ "generated": "2026-12-16T00:01:58.318579+00:00",
  "games": [
   {
    "title": "Florida - Boston",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=u_OlE3JJpIEwsBPG_w8S6A&e=1797387714"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=527aDQwsNx8auoxdKfUIQQ&e=1797389453"
     },
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=GnMpK_NvG88Oahgm2leX8g&e=1797388509"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=9gDPM_mzOYpwwc1195TLcA&e=1797389453"
     }
    ]
   },
@@ -19,11 +19,20 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=GKYqEHQnETelaXbRuWvJRA&e=1797387733"
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=OCuELI8tdNNkuQchXaiSdw&e=1797389496"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=4QnuJMr9E78RnJE-9D6VZQ&e=1797387745"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=v3bIeVExXK6IOyScX0jqOw&e=1797389523"
+    }
+   ]
+  },
+  {
+   "title": "Carolina - Columbus",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=zvgUrJorA_p1mlvJxzv6ZA&e=1797389638"
     }
    ]
   },
@@ -31,8 +40,12 @@
    "title": "NY - New Jersey",
    "feeds": [
     {
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=14ch6BrvMnFtM2gh78_Ajw&e=1797389550"
+    },
+    {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=ZW1aofiv9SWx_DyTevEGmw&e=1797387773"
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=99Ze84qjj136Ep84rIBnrw&e=1797389584"
     }
    ]
   },
@@ -41,7 +54,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=VCS-g14GK8eFRbnEeNbpsA&e=1797389137"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=OqI1G_sfGawp6sHuXIq9Tw&e=1797389591"
     }
    ]
   },
@@ -50,7 +63,7 @@
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=h6hIU55CR5wjYa4q4LLZow&e=1797387820"
+     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=UremV2igcJ9DIeN5_oiKmQ&e=1797389671"
     }
    ]
   }
