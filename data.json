@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T02:02:06.649011+00:00",
+ "generated": "2026-12-16T02:17:18.315554+00:00",
  "games": [
   {
    "title": "Florida - Boston",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=Ro7rlgi_XQw7NCBaS5PX9w&e=1797395183"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=9WagMBWrmobId6H7VoR9Hg&e=1797397285"
     },
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=Mabp2Fn0UxMrGGwvYXefwg&e=1797395183"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=skN3bhsyFi14lHbUrOcP5w&e=1797397285"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=aaC3Z8MhWtqIbb32sle44w&e=1797395950"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=PonTpPVg00mcnjjzu3VSQg&e=1797397336"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=QVdTIa_hFO7tM62c7Lonqg&e=1797395270"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=isweie4z1W2fRTocCPS2cw&e=1797397374"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=pJa8FBAr4O2R21SfsiVs5g&e=1797395381"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=lAqapJCkq9pAEOH9-XRaGA&e=1797397491"
     }
    ]
   },
@@ -41,11 +41,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=Yq20KurlRlCLDjMRBlk8dg&e=1797395304"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=nLQii0EaOGpWNLxQ8ijo9A&e=1797397410"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=GUUN_cjGnuX3fh9BbYwZuA&e=1797395330"
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=7zZpCEjbw01xexGl6WcE0w&e=1797397447"
     }
    ]
   },
@@ -54,7 +54,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=72PulTRb9FJhbQ82TztmVg&e=1797397133"
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=i1Ewn5YAR0-4OLu6nlnzdw&e=1797397462"
     }
    ]
   },
@@ -63,7 +63,7 @@
    "feeds": [
     {
      "name": "540p english",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=j0geWeJrnAT_BzIAL95RZg&e=1797395412"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=HVwGfgtvrrhLCPUushexbA&e=1797397534"
     }
    ]
   },
@@ -72,7 +72,7 @@
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=y_sPobgwm1A-yEHiCAsSCQ&e=1797395500"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=F0TaIYDbxRY3ossLBl_yhg&e=1797397619"
     }
    ]
   },
@@ -81,11 +81,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=uptLORZ0oyS2qvwe4sripw&e=1797395543"
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=9sJm3rRDUL96tBblqQ4FpA&e=1797397663"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=V-esLato-Xim0E8kM25csQ&e=1797395584"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=UVTZDas3m978BDqybR8VrA&e=1797397708"
     }
    ]
   },
@@ -94,11 +94,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=AkggzkTGHHrmG3J4wRCD6Q&e=1797395464"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=S3mbfQ3oEyc5uu_T-NJFrQ&e=1797397580"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=VNxTd6XSam3EUaVZqFayfQ&e=1797395494"
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=8MSeJN6ACG-XaQay_AEkIw&e=1797397606"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=iaXJxNX8tOLLAjJh0vTYtw&e=1797395617"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=pVJV0llJM4aoEqdskpne3w&e=1797397751"
     }
    ]
   }
