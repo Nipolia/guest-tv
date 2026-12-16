@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T00:47:03.891301+00:00",
+ "generated": "2026-12-16T01:02:10.731887+00:00",
  "games": [
   {
    "title": "Florida - Boston",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=9k_YfloSUNzydrRie8OP3w&e=1797391283"
+     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=bTytQ4ppeNZn9DkdGZGpQg&e=1797393174"
     },
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=8RH5_9GfjsVvTNFuEQ0hBA&e=1797391283"
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=lmxUpCXAJ8QxjCEY7q5oOA&e=1797393174"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=VQOa7-HfW6s6O8sFltVf-Q&e=1797391341"
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=IOOwokHXi3iMylOjUG8zbw&e=1797393228"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=otEZVNHFO-ShgwT70I3zog&e=1797391380"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=sB4SC-XdOPQEmUEM5ggcbw&e=1797393263"
     }
    ]
   },
@@ -31,8 +31,8 @@
    "title": "Carolina - Columbus",
    "feeds": [
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=O5lO5WN8uQTSvAhqlLOUuw&e=1797391501"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=et96SIL5ecWOmZBPaZ4NWA&e=1797393372"
     }
    ]
   },
@@ -41,11 +41,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=tF4jYw50CJ2Dh2Pte5IM7Q&e=1797391440"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=peMvnw4Aq_g_0AbvfgvNnw&e=1797393333"
     },
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=C552F1D6iE46hglztW8N2w&e=1797391408"
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=_xewWKcR9iqeU3Rbn4iO_Q&e=1797393301"
     }
    ]
   },
@@ -54,7 +54,25 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=6JLS5D9Kih5ZYjdy2AC2sQ&e=1797391445"
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=EQfd_OohU2Z-Skc8ai6U6w&e=1797393337"
+    }
+   ]
+  },
+  {
+   "title": "Los Angeles - Detroit",
+   "feeds": [
+    {
+     "name": "540p english",
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=ouVs0S7F6H65SjkBQiTK3A&e=1797393409"
+    }
+   ]
+  },
+  {
+   "title": "Seattle - Nashville",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=mbX_fEHztdZiHIyxszl5Iw&e=1797393490"
     }
    ]
   },
@@ -62,8 +80,21 @@
    "title": "Toronto - Minnesota",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=UpdcQnlyQrQG_2XRDosnrw&e=1797391534"
+     "name": "1080p home",
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=OEkECh8hVmMHHsjACHQKyQ&e=1797393518"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=hgzvgqURSmMMusqEBW8ukQ&e=1797393557"
+    }
+   ]
+  },
+  {
+   "title": "Winnipeg - St. Louis",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=8S5OJJQ7FMoDThoNXwSCjw&e=1797393475"
     }
    ]
   }
