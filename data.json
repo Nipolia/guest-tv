@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:16:59.887144+00:00",
+ "generated": "2026-12-16T10:31:55.495185+00:00",
  "games": [
   {
    "title": "Toronto - Minnesota",
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=EdSZdkhNTS_OQeEix7zn1g&e=1797426264"
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=Q91OX8GqD8AZbLknkL1cLw&e=1797427753"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F175/index.m3u8?st=N4LQxx46B1-x7cJ73MbQLQ&e=1797426433"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=lGMGwKD0pVkJKvv58ijfYg&e=1797427753"
     }
    ]
   },
@@ -37,7 +37,7 @@
    "feeds": [
     {
      "name": "1080p national feed",
-     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=6D8imuiI5Lmw4R8kl9Hh6w&e=1797426477"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=VL8pR4oU-1MCjxdkp4iuTg&e=1797427444"
     },
     {
      "name": "1080p national feed",
