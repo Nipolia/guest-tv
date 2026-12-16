@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:47:06.834195+00:00",
+ "generated": "2026-12-16T04:01:58.805896+00:00",
  "games": [
   {
    "title": "Seattle - Nashville",
@@ -36,7 +36,7 @@
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=wLgBvRwFnlvLCNMQQvyf-A&e=1797403353"
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=Y6ohpVIZuCVOfdje0EKDzA&e=1797404489"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=41-nf4-y3JIJ54uBTn9_4Q&e=1797403501"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=F5_O-eYMItRIhR2NFSzHWQ&e=1797404489"
     }
    ]
   },
