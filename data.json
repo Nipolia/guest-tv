@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T03:31:53.855691+00:00",
+ "generated": "2026-12-16T03:47:06.834195+00:00",
  "games": [
   {
    "title": "Seattle - Nashville",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=aw43wgCZJE2vgSHjkVVYMA&e=1797401505"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=77ADf4MhIdyhNDD5gBI9bQ&e=1797403361"
     }
    ]
   },
@@ -15,11 +15,15 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=prgphe6baUpIpAI9kxIp-w&e=1797401546"
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=saZR1CL58uGSjEn0DYqbJw&e=1797403407"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=SBEGXfMLLbHVkxO4fUW2sQ&e=1797401585"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=WIYqXeZjSKstiK2ZxZGjNw&e=1797403451"
+    },
+    {
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=rd9jvxnN4Y9KGg9NsUXepg&e=1797403412"
     }
    ]
   },
@@ -28,11 +32,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=WJDVuIXdDTLLdUvMYq1R3w&e=1797401461"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=sN3eNFs3xNYhnH1U-Vagkw&e=1797403323"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=PGm5L51OOg50wkSD9kZjFQ&e=1797401493"
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=wLgBvRwFnlvLCNMQQvyf-A&e=1797403353"
     }
    ]
   },
@@ -41,7 +45,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=awvdwymXWIKAex6GgzckXQ&e=1797401638"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=41-nf4-y3JIJ54uBTn9_4Q&e=1797403501"
     }
    ]
   },
@@ -50,11 +54,11 @@
    "feeds": [
     {
      "name": "1080p national feed",
-     "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=YHIQBmPC-y-f1ce3zz2kAw&e=1797401673"
+     "url": "https://x2.euinsat.click/live3/F177/index.m3u8?st=PA3VMhEEGEflyL2WvF1xSg&e=1797403539"
     },
     {
      "name": "1080p national feed",
-     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=XAVaqm4_t5da07AeCfv2Ug&e=1797401675"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=JpEVmEn0y-sixEkT4OpRVQ&e=1797403542"
     }
    ]
   }
