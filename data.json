@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:16:52.916631+00:00",
+ "generated": "2026-12-17T07:31:55.489271+00:00",
  "games": [
   {
    "title": "NY - Colorado",
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=yE8Vvx-97HYjs5tFvblpag&e=1797501698"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=v7OuvvDUSFsL_ys9zsQPvw&e=1797502753"
     },
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=6c91pnDvqyUC_SX4XZOs5Q&e=1797501701"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=KJCV_Tyt3W66EeSFkOH0yg&e=1797502753"
     }
    ]
   }
