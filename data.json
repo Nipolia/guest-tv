@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:01:55.299556+00:00",
+ "generated": "2026-12-17T10:16:52.283055+00:00",
  "games": [
   {
    "title": "NY - Colorado",
@@ -11,6 +11,15 @@
     {
      "name": "720p away",
      "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=xU3DTLkGFhmjcwQxurQLCA&e=1797512225"
+    }
+   ]
+  },
+  {
+   "title": "Vancouver - Anaheim",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=hi9ylOtBUpD_O1ZxWImzaA&e=1797512256"
     }
    ]
   },
