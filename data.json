@@ -1,16 +1,38 @@
 {
- "generated": "2026-12-17T01:01:53.645430+00:00",
+ "generated": "2026-12-17T01:16:54.144773+00:00",
  "games": [
   {
    "title": "NY - Philadelphia",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=AhQMqVqXGzqyhIk4dKwS5g&e=1797479003"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=38Moc2CKfzYk4w0YQhHgPw&e=1797480653"
     },
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=3Q1clVhzSgorMPjD_IB5IA&e=1797479003"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=DkmBAC4N-z1JwfqKc7GDUA&e=1797480653"
+    }
+   ]
+  },
+  {
+   "title": "NY - Colorado",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=2kTABSEHLPFhhGewt5XX8A&e=1797480719"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=bDqr9PDENSMUodRnNZYVPg&e=1797480743"
+    }
+   ]
+  },
+  {
+   "title": "Vancouver - Anaheim",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=hwNJIcjMr7Hiq-Ta8WAx4g&e=1797480745"
     }
    ]
   }
