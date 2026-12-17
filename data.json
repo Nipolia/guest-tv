@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:16:54.144773+00:00",
+ "generated": "2026-12-17T01:31:57.796310+00:00",
  "games": [
   {
    "title": "NY - Philadelphia",
@@ -18,10 +18,6 @@
    "title": "NY - Colorado",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=2kTABSEHLPFhhGewt5XX8A&e=1797480719"
-    },
-    {
      "name": "720p away",
      "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=bDqr9PDENSMUodRnNZYVPg&e=1797480743"
     }
@@ -32,7 +28,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=hwNJIcjMr7Hiq-Ta8WAx4g&e=1797480745"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=4JKroIpmVqS-VLXtSv4xmw&e=1797481029"
     }
    ]
   }
