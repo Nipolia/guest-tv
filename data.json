@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:46:54.014274+00:00",
+ "generated": "2026-12-17T23:01:54.880998+00:00",
  "games": [
   {
    "title": "St. Louis - Boston",
@@ -7,15 +7,6 @@
     {
      "name": "540p home",
      "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=vR65GOj1E7evjnZfdwsTIw&e=1797558317"
-    }
-   ]
-  },
-  {
-   "title": "Dallas - Edmonton",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://a123.azplay59.me/hls/streama270144/index.m3u8?cst=ee1f67d6d5889018aa080b2c09bda7de"
     }
    ]
   }
