@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T05:17:04.965671+00:00",
+ "generated": "2026-12-17T05:31:54.977264+00:00",
  "games": [
   {
    "title": "NY - Colorado",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=0tLv8IllHmFrqFvj56N6IQ&e=1797494541"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=UH2w0IIabc6pRrfOGc5Czw&e=1797496194"
     },
     {
      "name": "720p away",
@@ -20,10 +20,6 @@
     {
      "name": "720p home",
      "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=aD139vZo6VR7peldzUOtow&e=1797494588"
-    },
-    {
-     "name": "540p away",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=TO1U83EUAsxt1GBwqDRk4w&e=1797494624"
     }
    ]
   },
