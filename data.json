@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:31:58.442541+00:00",
+ "generated": "2026-12-17T08:46:55.179137+00:00",
  "games": [
   {
    "title": "NY - Colorado",
@@ -33,10 +33,6 @@
     {
      "name": "1080p english",
      "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=0FHx_qSIE1YsEBrSCaiaWA&e=1797507015"
-    },
-    {
-     "name": "720p slovenian",
-     "url": "https://a123.azplay59.me/hls/streama271152/index.m3u8?cst=94efbcc7695584894489cfb051ac0ecd"
     }
    ]
   }
