@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-17T08:17:03.229240+00:00",
+ "generated": "2026-12-17T08:31:58.442541+00:00",
  "games": [
   {
    "title": "NY - Colorado",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=NVO-E_78QuIBxE8fLIkJlw&e=1797505104"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=yywguQ1mEzyBy8aoUIOoDw&e=1797506874"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=IBo2nWAPqDmdydUujDqKuA&e=1797505144"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=xg-vHDQwSq9oFE4Ctfej6Q&e=1797506912"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=xN-cwGbM99QAAW4sZlTy6A&e=1797505176"
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=PUAzqdQMsYUV4oxfaOnbNA&e=1797506945"
     }
    ]
   },
@@ -28,11 +28,15 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=-TSDr9rjVhOhXHLpJM8LPA&e=1797505249"
+     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=3A6u7KrKFy2908aQfVC8UQ&e=1797507020"
     },
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=gA7J8WO9wod1EHhmimUMOA&e=1797505246"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=0FHx_qSIE1YsEBrSCaiaWA&e=1797507015"
+    },
+    {
+     "name": "720p slovenian",
+     "url": "https://a123.azplay59.me/hls/streama271152/index.m3u8?cst=94efbcc7695584894489cfb051ac0ecd"
     }
    ]
   }
