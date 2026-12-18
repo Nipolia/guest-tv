@@ -1,13 +1,9 @@
 {
- "generated": "2026-12-17T23:46:59.604948+00:00",
+ "generated": "2026-12-18T00:02:00.157724+00:00",
  "games": [
   {
    "title": "St. Louis - Boston",
    "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=2N66cCfwg_OTU1CLC-N0eA&e=1797561617"
-    },
     {
      "name": "540p home",
      "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=r2IsnvgiB0UVRp6ZjRrvtA&e=1797561617"
@@ -27,11 +23,7 @@
    "title": "Detroit - Washington",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=gZhX2aOOVRn0c9oaJgW0Tg&e=1797561685"
-    },
-    {
-     "name": "away",
+     "name": "720p away",
      "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=PTcpkeRW4FrS6sD3G17xVA&e=1797561708"
     }
    ]
@@ -54,7 +46,7 @@
     },
     {
      "name": "720p TSN",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=K5AZkRITTuDn2anvHMdvwQ&e=1797561732"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=A-5vhVRh-cFd6yoPSywMEg&e=1797562676"
     }
    ]
   },
@@ -63,7 +55,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=DAvLEWbUpcbCGStqRGaoiw&e=1797561750"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=mIo9gtrHFL317wntlmnnkA&e=1797562367"
     }
    ]
   }
