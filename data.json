@@ -1,18 +1,4 @@
 {
- "generated": "2026-12-18T21:17:09.736671+00:00",
- "games": [
-  {
-   "title": "Chicago - Ottawa",
-   "feeds": [
-    {
-     "name": "1080p CHSN",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=GtuzDR2kQY_rAXB8RTUAWA&e=1797638084"
-    },
-    {
-     "name": "720p TSN",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=TeGWugunr0SKDCC1Dx-m1w&e=1797638084"
-    }
-   ]
-  }
- ]
+ "generated": "2026-12-18T21:31:55.065020+00:00",
+ "games": []
 }
