@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T05:47:00.066431+00:00",
+ "generated": "2026-12-18T06:01:55.457763+00:00",
  "games": [
   {
    "title": "Dallas - Edmonton",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=U_1rDw-E8AgOVGXF3iGnwQ&e=1797581927"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=RwYzgoOEllfhODv3ff5BXw&e=1797583606"
     }
    ]
   }
