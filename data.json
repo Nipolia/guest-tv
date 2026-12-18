@@ -1,47 +1,12 @@
 {
- "generated": "2026-12-18T03:17:00.322991+00:00",
+ "generated": "2026-12-18T03:31:53.372586+00:00",
  "games": [
-  {
-   "title": "Calgary - Tampa Bay",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=XMjxr8OLbs9VCX1FZQhD3Q&e=1797573496"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=Q_yX4m-h8GpegR5cwvlPVA&e=1797573525"
-    }
-   ]
-  },
-  {
-   "title": "Los Angeles - Pittsburgh",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=YmVMN016vwwu3Tz8SJK1IA&e=1797573533"
-    }
-   ]
-  },
-  {
-   "title": "Toronto - New Jersey",
-   "feeds": [
-    {
-     "name": "1080p ESPN",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=lGvn6ln7fUnvbeoUu-XcSg&e=1797573574"
-    },
-    {
-     "name": "720p TSN",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=KKK-64agCRNC8iZd-IRfQg&e=1797573602"
-    }
-   ]
-  },
   {
    "title": "Dallas - Edmonton",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=XZ0O1viVvXjrwwhh-kcrCQ&e=1797573619"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=4YGDnk2zdOTB621I3PgLxg&e=1797575297"
     }
    ]
   },
@@ -50,7 +15,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=MdQQP-wO1v0uzMQNyk-KMA&e=1797573720"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=32X2YmleDSWVn2DKt2ETIg&e=1797575385"
     }
    ]
   }
