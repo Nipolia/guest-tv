@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-18T01:32:08.820699+00:00",
+ "generated": "2026-12-18T01:46:56.529067+00:00",
  "games": [
   {
    "title": "St. Louis - Boston",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=xm_cGAHe2CX_Ve0tquuAnQ&e=1797567317"
+     "name": "1080p home",
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=OVd83LKXY6PDIrhwMJBnbA&e=1797567317"
     },
     {
-     "name": "home",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=OVd83LKXY6PDIrhwMJBnbA&e=1797567317"
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=xm_cGAHe2CX_Ve0tquuAnQ&e=1797567317"
     }
    ]
   },
