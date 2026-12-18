@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:01:53.043558+00:00",
+ "generated": "2026-12-18T19:16:58.415625+00:00",
  "games": [
   {
    "title": "Chicago - Ottawa",
@@ -9,8 +9,21 @@
      "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=rmJ_MlaPOQJc2PLQ4l4NlA&e=1797630614"
     },
     {
+     "name": "720p swedish",
+     "url": "https://a123.azplay59.me/hls/streama269740/index.m3u8?cst=b1643108a3c22747dd6b02dc2946da74"
+    },
+    {
      "name": "720p TSN",
      "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=f-DD023QoieVpkdsxs7nGw&e=1797630614"
+    }
+   ]
+  },
+  {
+   "title": "Chicago - Ottawa (portuguese(pt))",
+   "feeds": [
+    {
+     "name": "720p",
+     "url": "https://a123.azplay59.me/hls/streama269441/index.m3u8?cst=cbbcdc6a908528182068acb161ec3844"
     }
    ]
   }
