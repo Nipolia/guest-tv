@@ -1,29 +1,16 @@
 {
- "generated": "2026-12-19T19:46:59.544197+00:00",
+ "generated": "2026-12-19T20:01:54.607197+00:00",
  "games": [
-  {
-   "title": "Boston - New Jersey",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=dG-Hi_5tz4yc-XKlzfsssQ&e=1797719097"
-    },
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=SRHkC3NYwlLTKHUVVOUa9g&e=1797719082"
-    }
-   ]
-  },
   {
    "title": "Calgary - Florida",
    "feeds": [
     {
      "name": "1080p NHLN",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=Dyh0mLq5qbrgVpFJQPrhvA&e=1797719165"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=1CyLAZdQIJDC4I-cxlepWA&e=1797720898"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=dTf24Mze7obdKwAFdFSIJw&e=1797719144"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=g3k8M2UMRcSat4YAyuiXMw&e=1797720883"
     }
    ]
   }
