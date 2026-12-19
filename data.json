@@ -1,38 +1,16 @@
 {
- "generated": "2026-12-19T03:01:57.074559+00:00",
+ "generated": "2026-12-19T03:16:56.418371+00:00",
  "games": [
-  {
-   "title": "Detroit - Philadelphia",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=u1XZKzUoIGAe3S5lM_Desw&e=1797658571"
-    },
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=4GA4FuA_zZkxqRT6n-nvPA&e=1797658516"
-    }
-   ]
-  },
-  {
-   "title": "Nashville - NY",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=F3owzSl7QPCx_hgRTAkRzg&e=1797658484"
-    }
-   ]
-  },
   {
    "title": "Montr\u00e9al - Buffalo",
    "feeds": [
     {
      "name": "1080p TSN",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=3XszrpwlXZmSCGLg5apiQA&e=1797658666"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=HlvEEPsiBqQbPrnTa5XPaw&e=1797660423"
     },
     {
      "name": "1080p ESPN",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=bvqi3GO4hH8bULYZXNDklw&e=1797658638"
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=hZQsRcYxnRJj6cwO81zxsA&e=1797660404"
     }
    ]
   },
@@ -41,11 +19,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=5JiWPz8of8P62YYdK_yVYg&e=1797659532"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=7sc0pw7m_vMg9waBOz5LIQ&e=1797660448"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=agBx3Lt6RloQVizPwSdvOA&e=1797658726"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=OfZdetsqEki8GyoPgdp7rA&e=1797660490"
     }
    ]
   },
@@ -54,7 +32,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=YuzCAEGVDxLAcxjs38UiNw&e=1797658783"
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=XlzKN-1pL8lfhGYzGw-eWA&e=1797660573"
+    },
+    {
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=y9q2G3ZoudanTjF5AeWfPQ&e=1797660544"
     }
    ]
   }
