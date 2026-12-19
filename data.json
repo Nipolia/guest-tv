@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T01:01:54.470717+00:00",
+ "generated": "2026-12-19T01:16:54.813391+00:00",
  "games": [
   {
    "title": "Detroit - Philadelphia",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=M2_tG5R0ZoHro95615D8lg&e=1797651105"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=flAgjj_BQrEeP1TFyHOJ0Q&e=1797652964"
     },
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=DBuI0LRaHowBHY4zRFy8UQ&e=1797652065"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=Fk47g85JEtzX_JDpx_rCyQ&e=1797652903"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=CLDHVj7h_WbVFfl7m30mhA&e=1797651074"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=3LhuQx2G0YsUhjIPcX84AA&e=1797652874"
     }
    ]
   },
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p TSN",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=xJxSsGfoVj7K_emc8vmcRA&e=1797651250"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=5GubYvEUOo_MJ3qSHchiTw&e=1797653072"
     },
     {
      "name": "1080p ESPN",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=9qKbRPD9Yd8GoFyzD0m_zg&e=1797651243"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=dy4hTnIMnaozu_s9WR6gcQ&e=1797653049"
     }
    ]
   }
