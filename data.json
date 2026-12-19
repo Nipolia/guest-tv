@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T00:01:50.841326+00:00",
+ "generated": "2026-12-19T00:16:53.370782+00:00",
  "games": [
   {
    "title": "Detroit - Philadelphia",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=epin_I6YIE2gkJ6dXo_Hog&e=1797647722"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=UVlP-l0LgI_jkk01zCjS1w&e=1797649407"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=qqIxEI9-2wsyHJTUrTKdcg&e=1797648972"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=1UX1mZ-6YfT0lfJ2M-IqyA&e=1797649359"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=OAJbzMM8knP0k8nZau9mcA&e=1797647684"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=XQFIFDl5kZnBZho3zH4DYA&e=1797649332"
     }
    ]
   },
@@ -27,12 +27,12 @@
    "title": "Montr\u00e9al - Buffalo",
    "feeds": [
     {
-     "name": "1080p ESPN",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=ELCtbvwYDO1HfFODy8m55w&e=1797647758"
+     "name": "1080p TSN",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=4qbsEaY3iUCrzCK-VsnOSw&e=1797649491"
     },
     {
-     "name": "1080p TSN",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=vOOJFYN-Lx28uuvrf_iXdw&e=1797647760"
+     "name": "1080p ESPN",
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=M0c7YWz2h_4Aj1vBp1Jf8g&e=1797649484"
     }
    ]
   }
