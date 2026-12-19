@@ -1,4 +1,14 @@
 {
- "generated": "2026-12-19T06:16:55.337500+00:00",
- "games": []
+ "generated": "2026-12-19T06:31:56.380313+00:00",
+ "games": [
+  {
+   "title": "NY - Vegas",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=OxL26SIoJHVstiLPnH3m_g&e=1797672343"
+    }
+   ]
+  }
+ ]
 }
