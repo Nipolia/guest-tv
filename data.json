@@ -1,16 +1,12 @@
 {
- "generated": "2026-12-19T20:46:58.285281+00:00",
+ "generated": "2026-12-19T21:02:00.838949+00:00",
  "games": [
   {
-   "title": "Calgary - Florida",
+   "title": "Utah - Edmonton",
    "feeds": [
     {
-     "name": "1080p NHLN",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=DQpSIkTyII918dxoDCbYYw&e=1797722611"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=eH0b1_mfhWGLXS4OiJGywg&e=1797722594"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=xgyIixij9T6oTDZLBVb5gA&e=1797724333"
     }
    ]
   }
