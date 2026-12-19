@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T01:46:54.657671+00:00",
+ "generated": "2026-12-19T02:02:06.386337+00:00",
  "games": [
   {
    "title": "Detroit - Philadelphia",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=nGnE7CjEkeGJq8BNhA4uhQ&e=1797654763"
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=uG31hVjEwpfrZsjzFGBDog&e=1797655791"
     },
     {
      "name": "720p away",
@@ -45,7 +45,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=rbTvn6gP9qGFLGWpVmxlTA&e=1797654965"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=o8sy0qRPggC54JIh_0ERUg&e=1797656102"
     }
    ]
   }
