@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T18:32:04.025986+00:00",
+ "generated": "2026-12-19T18:47:03.071803+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=QCwRiHAB8WTIQ17_VRqx2Q&e=1797715514"
+     "name": "1080p away",
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=ttnwtbK5unK15SfIMmyu9w&e=1797715531"
     },
     {
-     "name": "away",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=ttnwtbK5unK15SfIMmyu9w&e=1797715531"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=QCwRiHAB8WTIQ17_VRqx2Q&e=1797715514"
     }
    ]
   },
