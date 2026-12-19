@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-19T23:31:53.721469+00:00",
+ "generated": "2026-12-19T23:46:52.799248+00:00",
  "games": [
-  {
-   "title": "Utah - Edmonton",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=RxWUHY2Hiqm2KYwK_nVFVQ&e=1797732794"
-    }
-   ]
-  },
   {
    "title": "Dallas - Winnipeg",
    "feeds": [
