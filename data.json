@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T05:01:55.158751+00:00",
+ "generated": "2026-12-19T05:16:51.980133+00:00",
  "games": [
   {
    "title": "NY - Vegas",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=A4QE8idizmvcfF_5dkQM9Q&e=1797667218"
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=HMqD441shr4M7C_0_ta_KA&e=1797667347"
     },
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=4hIkggVOJqTga_6JlUCLpA&e=1797665659"
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=AWBKEXxCMNrGkL4e2FM4qQ&e=1797667300"
     }
    ]
   }
