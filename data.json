@@ -1,29 +1,16 @@
 {
- "generated": "2026-12-19T04:01:59.716708+00:00",
+ "generated": "2026-12-19T04:16:52.344242+00:00",
  "games": [
-  {
-   "title": "Anaheim - Minnesota",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=L32VuJIaq9ACaxF7Zsco4A&e=1797662204"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=e8diSpcHxEr8Km5fboRtpg&e=1797662226"
-    }
-   ]
-  },
   {
    "title": "NY - Vegas",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=F9C06iEhtvixuSjDmoTstA&e=1797662331"
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=bxiFPJvsVQolmSWzF7tiOA&e=1797664018"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=73Dre2a-YVcOylSDmXBx-w&e=1797662287"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=BiUwGqxSPHaTLFs1DfEAWg&e=1797663979"
     }
    ]
   }
