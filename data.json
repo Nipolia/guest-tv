@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T20:16:52.736451+00:00",
+ "generated": "2026-12-19T20:31:58.411317+00:00",
  "games": [
   {
    "title": "Calgary - Florida",
    "feeds": [
     {
      "name": "1080p NHLN",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=1CyLAZdQIJDC4I-cxlepWA&e=1797720898"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=DQpSIkTyII918dxoDCbYYw&e=1797722611"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=g3k8M2UMRcSat4YAyuiXMw&e=1797720883"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=eH0b1_mfhWGLXS4OiJGywg&e=1797722594"
     }
    ]
   }
