@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T21:46:54.482129+00:00",
+ "generated": "2026-12-19T22:02:00.979025+00:00",
  "games": [
   {
    "title": "Utah - Edmonton",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=I8QFj18QWDam6SSTevI0fA&e=1797726014"
+     "name": "720p german",
+     "url": "https://a123.azplay59.me/hls/streama271114/index.m3u8?cst=b6d34e353dd6b17e5dddbd986395b412"
     },
     {
-     "name": "720p czech",
-     "url": "https://a123.azplay59.me/hls/streama271162/index.m3u8?cst=5e87eb6ffc036b97048fe0396d6be22c"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=66sWR1rg89gIVtvnJOdQQA&e=1797727722"
     }
    ]
   }
