@@ -1,16 +1,25 @@
 {
- "generated": "2026-12-20T20:31:53.329359+00:00",
+ "generated": "2026-12-20T20:46:56.727929+00:00",
  "games": [
   {
    "title": "Philadelphia - Boston",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=97IL24bxsLO48RhXGFzebw&e=1797808506"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=2UUK3ozbt_XwAQ__BqVVWQ&e=1797810220"
     },
     {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=alk5e8u7KkWlistiK0BIPQ&e=1797808537"
+     "name": "home",
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=85JcPh07jb3l_Q-anrqa-w&e=1797810186"
+    }
+   ]
+  },
+  {
+   "title": "Tampa Bay - Detroit",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=7eRUswJux-cqn78wR-OpSQ&e=1797810244"
     }
    ]
   }
