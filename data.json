@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T01:17:03.478627+00:00",
+ "generated": "2026-12-20T01:31:57.100625+00:00",
  "games": [
   {
    "title": "Dallas - Winnipeg",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=OCXRmluGkMfmaetdMCUBCA&e=1797738430"
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=2wQPyqEIodMiV3-J3Aa_tg&e=1797740292"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=lZfrKshBZCHuQQDhmA2OyQ&e=1797738306"
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=8o_1wcca41uDnFRBh2N-zw&e=1797740170"
     }
    ]
   },
@@ -23,12 +23,12 @@
    "title": "Montr\u00e9al - Minnesota",
    "feeds": [
     {
-     "name": "540p french",
-     "url": "https://x1.euinsat.click/live3/F146/index.m3u8?st=mz5NxHEIQxpNHqi231fEJQ&e=1797738385"
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=HOYpYLc61ZO7pL9lkZDj9A&e=1797740202"
     },
     {
-     "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=ot2VWXOMMXtMKw5bvLVi1g&e=1797738336"
+     "name": "540p french",
+     "url": "https://x2.euinsat.click/live3/F146/index.m3u8?st=i3nBPiL5enbjriGfjuT5SA&e=1797740250"
     }
    ]
   },
@@ -37,7 +37,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=kh-Y4y6O0g0spfAN3InbCA&e=1797738269"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=w9F42R89ZC0bFoxvqezDnw&e=1797740129"
     }
    ]
   },
@@ -46,7 +46,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=RsMHykD5WA3tG7v46CE8gw&e=1797738222"
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=epXjIJ-BjltZ4nYvK2rsMw&e=1797740082"
     }
    ]
   }
