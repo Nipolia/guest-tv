@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:31:53.352107+00:00",
+ "generated": "2026-12-20T00:46:55.531909+00:00",
  "games": [
   {
    "title": "Dallas - Winnipeg",
@@ -46,7 +46,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=FE8McfbSUKvOKXdC4gq89A&e=1797737400"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=zDJuPhfDiYoiwocjH9MITw&e=1797737704"
     }
    ]
   }
