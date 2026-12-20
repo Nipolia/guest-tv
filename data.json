@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T07:46:50.765097+00:00",
+ "generated": "2026-12-20T08:01:53.394413+00:00",
  "games": [
   {
    "title": "San Jose - Vancouver",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=jDRp9P15AiEqFhbfeE3Jjg&e=1797762436"
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=2E85K-07bSh8eAKxMm9cbg&e=1797764124"
     },
     {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=QyY0KHG8M8hv1ChYFREDuw&e=1797762479"
+     "name": "home",
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=hj05A28bGqoAsgT2f9Qs5A&e=1797764083"
     }
    ]
   }
