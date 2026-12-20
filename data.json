@@ -1,4 +1,18 @@
 {
- "generated": "2026-12-20T17:46:58.818357+00:00",
- "games": []
+ "generated": "2026-12-20T18:01:57.596084+00:00",
+ "games": [
+  {
+   "title": "Philadelphia - Boston",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=zKtzNGOw_h5Vqfkj1aLKug&e=1797800149"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=WqJeDnO3_B48IZO5G_Eseg&e=1797800175"
+    }
+   ]
+  }
+ ]
 }
