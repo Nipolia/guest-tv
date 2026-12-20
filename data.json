@@ -1,12 +1,20 @@
 {
- "generated": "2026-12-20T09:31:49.984341+00:00",
+ "generated": "2026-12-20T09:46:49.100199+00:00",
  "games": [
   {
    "title": "San Jose - Vancouver",
    "feeds": [
     {
+     "name": "720p czech",
+     "url": "https://a123.azplay59.me/hls/streama271162/index.m3u8?cst=77174d68e3b809de7d459e90e3cd30af"
+    },
+    {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=sHMLCtfmRH_Jizux5Apkvg&e=1797769076"
+     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=8pxeYykO9rJFuDwF3C0OWg&e=1797770726"
+    },
+    {
+     "name": "home",
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=Ygy_Yd0Y-ydzH56qFMLp5Q&e=1797770683"
     }
    ]
   }
