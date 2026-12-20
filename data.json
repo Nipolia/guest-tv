@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T22:01:56.637039+00:00",
+ "generated": "2026-12-20T22:16:52.204544+00:00",
  "games": [
   {
    "title": "Dallas - Winnipeg",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=QA2u2Zrb_PO9qIcQk2r5ug&e=1797813503"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=0yjI-Lzde4A2J0n1fQxrvw&e=1797815420"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=VK_e22c8zZX9maHYQQZmPw&e=1797813486"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=ZUL2n7PDgeELaj46HREIBQ&e=1797815107"
     },
     {
      "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=l22Qtmonf_1cEoOcJV2Ikg&e=1797813486"
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=Ys9W3Xy7eGD8Y53kgYpKCw&e=1797815107"
     }
    ]
   }
