@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:46:52.772184+00:00",
+ "generated": "2026-12-21T01:01:58.000982+00:00",
  "games": [
   {
    "title": "Dallas - Winnipeg",
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=RRXb3P6xc7uWC_ws1vMCMw&e=1797824044"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=Jih40panwxHneYuVCnvdjA&e=1797825001"
     }
    ]
   },
@@ -41,7 +41,7 @@
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=auqtwNy7ruxpHkwhzl803g&e=1797824169"
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=qsyJaVkxWC0Ftq7qFXQ8OA&e=1797825620"
     }
    ]
   },
@@ -49,12 +49,8 @@
    "title": "NY - NY",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=oEMfpcbluyR-lPKrVUDUgw&e=1797824161"
-    },
-    {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=4-JQAZU4rv4aMMrb3BW3sQ&e=1797824132"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=wlX2WjXzXj2e-FoS-vh4RA&e=1797825001"
     }
    ]
   },
