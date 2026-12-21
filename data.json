@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T00:31:54.026745+00:00",
+ "generated": "2026-12-21T00:46:52.772184+00:00",
  "games": [
   {
    "title": "Dallas - Winnipeg",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=eDSRFLAPg_7P-V7oaxtZcw&e=1797822149"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=wy8HppqonAum7ACLZtt-tg&e=1797823986"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=j2AmItRA93RZS5ZMUlyQ8w&e=1797822097"
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=Kb3DwPmunENAUHsdLf8CGw&e=1797823935"
     },
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=gl0SH5aZrPKWre_tUo0xMw&e=1797822097"
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=yu54GbzKizPrj5lWkQ1eSg&e=1797823935"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=3lIfHHsirb7UoLQFc7MQIA&e=1797822208"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=RRXb3P6xc7uWC_ws1vMCMw&e=1797824044"
     }
    ]
   },
@@ -36,12 +36,12 @@
    "title": "Anaheim - Edmonton",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=ibXqR3Grml64B5ZVnpR4VA&e=1797822313"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=oiwLY4tGr4CxZufhAp3-SA&e=1797824214"
     },
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=K3nSbbiK4Rywqz_-u5oRuQ&e=1797822356"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=auqtwNy7ruxpHkwhzl803g&e=1797824169"
     }
    ]
   },
@@ -50,11 +50,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=6D4OQQXaBy50Vrl5GZ7qTQ&e=1797822306"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=oEMfpcbluyR-lPKrVUDUgw&e=1797824161"
     },
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=qUtQonDVZ7OKucn_nY9_Cg&e=1797823146"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=4-JQAZU4rv4aMMrb3BW3sQ&e=1797824132"
     }
    ]
   },
@@ -63,7 +63,16 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=YtgwKGPlmXVL-PJaLSjd5A&e=1797823453"
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=pVXw10ztQV7MFQ4cf_jWYg&e=1797824093"
+    }
+   ]
+  },
+  {
+   "title": "Seattle - Colorado",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=ZUn7MSMimOOf42e1vvF5AQ&e=1797824374"
     }
    ]
   }
