@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:16:54.543934+00:00",
+ "generated": "2026-12-21T01:31:59.344157+00:00",
  "games": [
   {
    "title": "Los Angeles - Buffalo",
@@ -42,15 +42,6 @@
     {
      "name": "720p home",
      "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=rZQWk0ZkQ6tb7nUBc0mdgg&e=1797825894"
-    }
-   ]
-  },
-  {
-   "title": "Seattle - Colorado",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=S0HLIgAL95lFBw-v7Bsl3w&e=1797826026"
     }
    ]
   }
