@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T02:01:59.878654+00:00",
+ "generated": "2026-12-21T02:16:58.387421+00:00",
  "games": [
   {
    "title": "Los Angeles - Buffalo",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=Sj8PpczLZmSBfUfPlGkuAQ&e=1797827648"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=j77JK25eYERfKL1DsFyZyQ&e=1797829496"
     }
    ]
   },
@@ -14,12 +14,12 @@
    "title": "Anaheim - Edmonton",
    "feeds": [
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=zR_vdwLWzlfH0fbujCLBJg&e=1797827816"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=RvoHTX5waey4HAYrpbkRYQ&e=1797829641"
     },
     {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=SDN_ZUH4vgoM7RtLSpz-WA&e=1797827777"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=t1pJSQsKkLZ6Pu1CB5Z5aQ&e=1797829674"
     }
    ]
   },
@@ -27,8 +27,12 @@
    "title": "NY - NY",
    "feeds": [
     {
+     "name": "1080p away",
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=ePYsvmdQIrgK_OsSnbZBnQ&e=1797829617"
+    },
+    {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=G7KTK03KaHUl1YtfqzvMwg&e=1797829011"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=c0SrkpOKiIaSpaVMvvJ-Pw&e=1797829596"
     }
    ]
   },
@@ -37,7 +41,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=H6VpehcSF7Y3Pb46j2GWUQ&e=1797827694"
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=uDemQmzHgqtdzqzXiRUSTg&e=1797829551"
     }
    ]
   },
@@ -46,7 +50,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=Hxj2437nKc9eqYIzYDkPMw&e=1797829013"
+     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=Y5EFDPRTSmIXc8JGurDD9Q&e=1797829696"
     }
    ]
   }
