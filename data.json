@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:46:53.686456+00:00",
+ "generated": "2026-12-21T02:01:59.878654+00:00",
  "games": [
   {
    "title": "Los Angeles - Buffalo",
@@ -27,12 +27,8 @@
    "title": "NY - NY",
    "feeds": [
     {
-     "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=B6i_vjLlDELklTEotT5h5A&e=1797827764"
-    },
-    {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=kiMXll0zGfL5FtwT_aWINQ&e=1797828392"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=G7KTK03KaHUl1YtfqzvMwg&e=1797829011"
     }
    ]
   },
@@ -50,7 +46,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=MJYmuDHYa3d06M7UMD3JJw&e=1797827837"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=Hxj2437nKc9eqYIzYDkPMw&e=1797829013"
     }
    ]
   }
