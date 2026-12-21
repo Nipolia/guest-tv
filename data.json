@@ -1,25 +1,16 @@
 {
- "generated": "2026-12-21T02:31:54.008551+00:00",
+ "generated": "2026-12-21T02:46:58.571365+00:00",
  "games": [
-  {
-   "title": "Los Angeles - Buffalo",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=j77JK25eYERfKL1DsFyZyQ&e=1797829496"
-    }
-   ]
-  },
   {
    "title": "Anaheim - Edmonton",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=RvoHTX5waey4HAYrpbkRYQ&e=1797829641"
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=StTs7s0Ei7NTgyX3wWi0Fg&e=1797831457"
     },
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=t1pJSQsKkLZ6Pu1CB5Z5aQ&e=1797829674"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=UudpXWE-6YsywRWsyoh9GQ&e=1797831417"
     }
    ]
   },
@@ -28,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=ePYsvmdQIrgK_OsSnbZBnQ&e=1797829617"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=rdxqjahlZ_FOLup1UAIe6w&e=1797831399"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=c0SrkpOKiIaSpaVMvvJ-Pw&e=1797829596"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=sBhTWX-7FeCmDC75tRkLXQ&e=1797831380"
     }
    ]
   },
@@ -41,7 +32,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=uDemQmzHgqtdzqzXiRUSTg&e=1797829551"
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=vDnxsQhYNAtJSTSDoXSQIw&e=1797831338"
     }
    ]
   },
@@ -50,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=Y5EFDPRTSmIXc8JGurDD9Q&e=1797829696"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=Uxz6x3cdT9VcJ0sEnqsl9Q&e=1797831478"
     }
    ]
   }
