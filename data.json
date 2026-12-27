@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T06:01:53.160119+00:00",
+ "generated": "2026-12-27T06:16:55.436775+00:00",
  "games": [
   {
    "title": "Columbus - Washington",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=ek48fOnUgScURGDlEjBUBw&e=1798360729"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=6onx6GaetXcVnwABDG-2mA&e=1798362468"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F175/index.m3u8?st=kJAqUm1tfufrz-otEGPGMA&e=1798360812"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=j5b5N_h-f4V2SDqMNAWqPg&e=1798362553"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F174/index.m3u8?st=k86sPdYfVqDLBXS96HYFvQ&e=1798360766"
+     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=v_TiJE4Nw2bZSjV2nzuXUQ&e=1798362507"
     }
    ]
   },
@@ -32,8 +32,12 @@
    "title": "Vegas - San Jose",
    "feeds": [
     {
+     "name": "720p czech",
+     "url": "https://a75.azplay59.me/hls/streama271162/index.m3u8?cst=84434f0e2ceee0eb720a67dabdc88508"
+    },
+    {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=2vGwJcetaGwhk901MJxADA&e=1798361057"
+     "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=6N3ltailhJxKJCQDDiTBbA&e=1798362602"
     }
    ]
   }
