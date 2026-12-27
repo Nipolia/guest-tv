@@ -1,32 +1,4 @@
 {
- "generated": "2026-12-27T10:01:50.946700+00:00",
- "games": [
-  {
-   "title": "Columbus - Washington",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=JEK4Slatm15bL--FY-m3EQ&e=1798375009"
-    }
-   ]
-  },
-  {
-   "title": "Vancouver - Calgary",
-   "feeds": [
-    {
-     "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=GQaqBcpqntVKyHoZ7EnYYw&e=1798375047"
-    }
-   ]
-  },
-  {
-   "title": "Vegas - San Jose",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F177/index.m3u8?st=uaBKsFbWe0I3Hcc1Ifz42A&e=1798375158"
-    }
-   ]
-  }
- ]
+ "generated": "2026-12-27T10:16:46.320812+00:00",
+ "games": []
 }
