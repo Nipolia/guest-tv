@@ -1,12 +1,43 @@
 {
- "generated": "2026-12-27T23:16:54.723703+00:00",
+ "generated": "2026-12-27T23:31:58.970294+00:00",
  "games": [
+  {
+   "title": "Boston - New Jersey",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F68/index.m3u8?st=8SJTQ-AtFIyHjFMUG6mkwQ&e=1798424459"
+    }
+   ]
+  },
+  {
+   "title": "NY - St. Louis",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=2XyrvGIbkxn9jV5cc6hxTQ&e=1798424356"
+    }
+   ]
+  },
   {
    "title": "Edmonton - Columbus",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=7hcmt9W7ZiNJQekKiVp8Ow&e=1798422675"
+     "name": "1080p home",
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=8IWG1tHz7vZSWLeAAfyYuw&e=1798424395"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=MLsOhT1UB5eBwjLa6kg0bA&e=1798424437"
+    }
+   ]
+  },
+  {
+   "title": "Dallas - Montr\u00e9al",
+   "feeds": [
+    {
+     "name": "1080p french",
+     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=njCr9VeG3FzgFHkBZ1BF2Q&e=1798424455"
     }
    ]
   }
