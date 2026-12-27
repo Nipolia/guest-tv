@@ -1,4 +1,18 @@
 {
- "generated": "2026-12-27T20:16:52.524605+00:00",
- "games": []
+ "generated": "2026-12-27T20:31:51.678887+00:00",
+ "games": [
+  {
+   "title": "Philadelphia - Chicago",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=3FfYU71GUOBn2Ep79ASk7Q&e=1798414089"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=VQVUW4KHH_zw_sLO4GIhWQ&e=1798414125"
+    }
+   ]
+  }
+ ]
 }
