@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T09:31:51.273470+00:00",
+ "generated": "2026-12-27T09:46:55.799167+00:00",
  "games": [
   {
    "title": "Columbus - Washington",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=8cft0G6CFLWICrFnL08kRA&e=1798373209"
+     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=JEK4Slatm15bL--FY-m3EQ&e=1798375009"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=WNqrdCyTsnOKWlCMLDRlmg&e=1798373247"
+     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=GQaqBcpqntVKyHoZ7EnYYw&e=1798375047"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=CtZQTxzNhwnpCXtLCedYyA&e=1798374411"
+     "url": "https://x2.euinsat.click/live3/F177/index.m3u8?st=uaBKsFbWe0I3Hcc1Ifz42A&e=1798375158"
     }
    ]
   }
