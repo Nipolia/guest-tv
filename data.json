@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T03:31:53.230150+00:00",
+ "generated": "2026-12-27T03:47:05.083171+00:00",
  "games": [
   {
    "title": "Columbus - Washington",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=Pb7Yay1M1XR5w-NgSsdstQ&e=1798351910"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=AY9OoNL0VB9X_gdc0_DLeQ&e=1798353648"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=7fppjg09i_-kle4MztnvRw&e=1798351994"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=U1wfEEcr-6HWSG13YzrHmA&e=1798353734"
     }
    ]
   },
@@ -24,7 +24,7 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=bA-vVF3ZbOn_f2ghGH4cFQ&e=1798351943"
+     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=zT7PEP0hkZIXynJSKvXINw&e=1798353682"
     }
    ]
   },
@@ -32,8 +32,8 @@
    "title": "Vegas - San Jose",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=npYa-5abnIQEI4pkp284gA&e=1798352041"
+     "name": "home",
+     "url": "https://x2.euinsat.click/live3/F177/index.m3u8?st=Pk065Ww_SD07BFIK9i4n5Q&e=1798353777"
     }
    ]
   }
