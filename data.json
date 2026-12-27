@@ -1,25 +1,12 @@
 {
- "generated": "2026-12-27T22:46:55.004626+00:00",
+ "generated": "2026-12-27T23:01:49.591484+00:00",
  "games": [
-  {
-   "title": "Philadelphia - Chicago",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=Vsqv8w6Nv6lxOwjRQtKHRw&e=1798420876"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=X6mWT7Z8eGrk_PSXnpNAPg&e=1798420911"
-    }
-   ]
-  },
   {
    "title": "Edmonton - Columbus",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=JQdJZKp2Qcw-vnM3citK_A&e=1798420986"
+     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=7hcmt9W7ZiNJQekKiVp8Ow&e=1798422675"
     }
    ]
   }
