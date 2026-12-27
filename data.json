@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:16:55.436775+00:00",
+ "generated": "2026-12-27T06:31:58.730817+00:00",
  "games": [
   {
    "title": "Columbus - Washington",
@@ -7,15 +7,6 @@
     {
      "name": "1080p home",
      "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=6onx6GaetXcVnwABDG-2mA&e=1798362468"
-    }
-   ]
-  },
-  {
-   "title": "Utah - Los Angeles",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=j5b5N_h-f4V2SDqMNAWqPg&e=1798362553"
     }
    ]
   },
@@ -31,10 +22,6 @@
   {
    "title": "Vegas - San Jose",
    "feeds": [
-    {
-     "name": "720p czech",
-     "url": "https://a75.azplay59.me/hls/streama271162/index.m3u8?cst=84434f0e2ceee0eb720a67dabdc88508"
-    },
     {
      "name": "720p home",
      "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=6N3ltailhJxKJCQDDiTBbA&e=1798362602"
