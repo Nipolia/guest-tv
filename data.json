@@ -1,4 +1,23 @@
 {
- "generated": "2026-12-27T19:46:51.264627+00:00",
- "games": []
+ "generated": "2026-12-27T20:01:51.303860+00:00",
+ "games": [
+  {
+   "title": "Philadelphia - Chicago",
+   "feeds": [
+    {
+     "name": "720p croatian",
+     "url": "https://a59.azplay59.me/hls/streama268645/index.m3u8?cst=99a642d5fcd8f5f80fcd403d655c9322"
+    }
+   ]
+  },
+  {
+   "title": "Philadelphia - Chicago (english(int))",
+   "feeds": [
+    {
+     "name": "720p",
+     "url": "https://a78.azplay59.me/hls/streama272067/index.m3u8?cst=e8e5c66ce4b5f61d4ed4b3d7ded63eee"
+    }
+   ]
+  }
+ ]
 }
