@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T00:47:03.591494+00:00",
+ "generated": "2026-12-27T01:01:58.594587+00:00",
  "games": [
   {
    "title": "NY - Boston",
@@ -51,10 +51,6 @@
     {
      "name": "1080p home",
      "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=0ZqlQ3eQvrP5e04G9yO2Ug&e=1798342225"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=m5qnpkbrqGcig-1cTS4CEQ&e=1798342245"
     }
    ]
   },
