@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:31:57.347348+00:00",
+ "generated": "2026-12-27T21:46:55.075042+00:00",
  "games": [
   {
    "title": "Philadelphia - Chicago",
@@ -11,15 +11,6 @@
     {
      "name": "720p away",
      "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=eaTZk3k4P6QCcqxsu2NJsA&e=1798417452"
-    }
-   ]
-  },
-  {
-   "title": "NY - St. Louis",
-   "feeds": [
-    {
-     "name": "720p latvian",
-     "url": "https://a114.azplay59.me/hls/streama272787/index.m3u8?cst=6605f2eebc1ac7427d4a187f8bc9b506"
     }
    ]
   }
