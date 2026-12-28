@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-28T02:17:01.115416+00:00",
+ "generated": "2026-12-28T02:32:05.540811+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=HffAR3IWd6FhI8bW9KfoNg&e=1798433510"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=Wgg0RG8XZTlu3tKl025uOg&e=1798435289"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=MJoJL_YLAp9OPspwGPBc_g&e=1798433475"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=rWoj55xNOd1x9IAPgfblgA&e=1798435249"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=L_xTEW8kY9zXf1Dm4QzXVQ&e=1798433446"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=cCTsiK1bVlrxT4iPEv3Wvw&e=1798435217"
     },
     {
      "name": "1080p french",
-     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=FHSskfaYAgKwM7Af6baouQ&e=1798433459"
+     "url": "https://x2.euinsat.click/live3/F183/index.m3u8?st=g9qYzI3e_2EvyEOqLC1H6w&e=1798435231"
     }
    ]
   },
@@ -32,11 +32,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=bqRYWJ9fcfKxVX7rYwiOUQ&e=1798433529"
+     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=zZe_nVC96n7y4hTJzjiUtg&e=1798435307"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=exec2DBGp0vv8JdIp6v2Aw&e=1798433562"
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=RCgWLqe0qXpg1H_I4GnrkQ&e=1798435339"
     }
    ]
   },
@@ -45,11 +45,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=YbcAUWf-oBWNfjAROVco0w&e=1798434693"
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=ICS1J2CjMgtC28Yn_E1NPw&e=1798435349"
     },
     {
      "name": "540p away",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=0o1Iyc8PNFVERgG6SZ6ijw&e=1798433616"
+     "url": "https://x1.euinsat.click/live3/F173/index.m3u8?st=StDlA9g6H5HbKM4WKFsoqw&e=1798435391"
     }
    ]
   }
