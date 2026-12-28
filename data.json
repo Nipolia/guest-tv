@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-28T06:46:58.212402+00:00",
+ "generated": "2026-12-28T07:02:14.435921+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=wchh2wfZ0sUqa8Ze10PRKA&e=1798449817"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=SSjO7p8PFupnmXcht1clrA&e=1798451645"
     },
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=TpMTI0XEWGcJ3xg2gIFBYA&e=1798449770"
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=DpdZi6ORgeS_orgSsAcGFg&e=1798451600"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p french",
-     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=dV-yLCe1bCHSKDGNhSTeew&e=1798449754"
+     "url": "https://x2.euinsat.click/live3/F183/index.m3u8?st=MXzVYRc6YDshWVJBNgosOw&e=1798451583"
     },
     {
      "name": "540p french",
-     "url": "https://x2.euinsat.click/live3/F146/index.m3u8?st=RGenBIk-ESnQTw5FR-XHfg&e=1798449754"
+     "url": "https://x2.euinsat.click/live3/F146/index.m3u8?st=tThueYETxEOE1oADxZMnDw&e=1798451583"
     }
    ]
   },
@@ -32,11 +32,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=mFCqXBwPYf8f8RsUGqKquw&e=1798449834"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=T-RQhTweNcBoiUzRZf-7Lg&e=1798451662"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=BgM_FhZK_kPbqWHo3rFTLA&e=1798449868"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=_Iiwb0wlKt1RQZAsnVizxw&e=1798451696"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=rbuzJeFGb1LBNXvQ27Wm3g&e=1798451011"
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=gQ49eP0ejb2q_4IcASaf8A&e=1798451718"
     }
    ]
   }
