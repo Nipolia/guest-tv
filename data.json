@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-27T23:46:55.591418+00:00",
+ "generated": "2026-12-28T00:01:56.967930+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F68/index.m3u8?st=8SJTQ-AtFIyHjFMUG6mkwQ&e=1798424459"
+     "name": "1080p away",
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=Dph0cPHAEE5fuWPHIDknpg&e=1798426272"
+    },
+    {
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=GROVhAMEzAD8qmKT5bCTIA&e=1798426246"
     }
    ]
   },
@@ -15,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=2XyrvGIbkxn9jV5cc6hxTQ&e=1798424356"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=R4Qf4Ju6EaK5uroPhDM7RA&e=1798426126"
     }
    ]
   },
@@ -24,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=8IWG1tHz7vZSWLeAAfyYuw&e=1798424395"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=UOwNOV18lEKV0x_Mm50vHw&e=1798426158"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=MLsOhT1UB5eBwjLa6kg0bA&e=1798424437"
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=0cb77cqTzNJ0r2iRb9ENOQ&e=1798426202"
     }
    ]
   },
@@ -37,7 +41,24 @@
    "feeds": [
     {
      "name": "1080p french",
-     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=njCr9VeG3FzgFHkBZ1BF2Q&e=1798424455"
+     "url": "https://x2.euinsat.click/live3/F183/index.m3u8?st=6mJ8rm4E7I6lyb6DDAtTqg&e=1798426239"
+    },
+    {
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=tFjGQb-oSbtb9r4yXGpbWg&e=1798426210"
+    }
+   ]
+  },
+  {
+   "title": "Ottawa - NY",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=1E2pr5_MacoEVH26ta5Kaw&e=1798426277"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=JxqlWElWIRmIEvYmmJgabQ&e=1798426292"
     }
    ]
   }
