@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T08:32:03.812711+00:00",
+ "generated": "2026-12-28T08:46:56.278382+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
@@ -49,7 +49,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=K3vFlFYn8xClMiggmsh3iw&e=1798457212"
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=3sTsR8LLSqQQ4SGKiy9nQg&e=1798458088"
     }
    ]
   }
