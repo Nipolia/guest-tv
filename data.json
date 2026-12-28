@@ -1,33 +1,16 @@
 {
- "generated": "2026-12-28T01:47:02.044817+00:00",
+ "generated": "2026-12-28T02:02:02.587495+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=zJ7DSGuRtCwf0H8A9rFGXQ&e=1798431719"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=HffAR3IWd6FhI8bW9KfoNg&e=1798433510"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=vkEkPOLk2HY_uw56uwF3Jg&e=1798431677"
-    },
-    {
-     "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=7XZlxvgOGlJRWRxTWwuFOQ&e=1798431684"
-    }
-   ]
-  },
-  {
-   "title": "Edmonton - Columbus",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=oPsmNaRiuf1NoVPfd_yR9A&e=1798431586"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=ZZJxlIwNlzo6giiyyG4TVw&e=1798431625"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=MJoJL_YLAp9OPspwGPBc_g&e=1798433475"
     }
    ]
   },
@@ -36,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=Et_ltHYIyU5TJ9uTZ_EimQ&e=1798433088"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=L_xTEW8kY9zXf1Dm4QzXVQ&e=1798433446"
     },
     {
      "name": "1080p french",
-     "url": "https://x2.euinsat.click/live3/F183/index.m3u8?st=7XFZ4yLNclEn2fdkrdqAUg&e=1798431665"
+     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=FHSskfaYAgKwM7Af6baouQ&e=1798433459"
     }
    ]
   },
@@ -49,11 +32,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=ab2OfQ06unwigghuKj0DwA&e=1798431738"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=bqRYWJ9fcfKxVX7rYwiOUQ&e=1798433529"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=WD-l-47SyWTWwjFoHWw5qw&e=1798433089"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=exec2DBGp0vv8JdIp6v2Aw&e=1798433562"
     }
    ]
   },
@@ -62,11 +45,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=C6mAJUil07zKHYa97Kk7nA&e=1798431784"
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=WqsTeJzjIuF4Kb32yPZzVw&e=1798433572"
     },
     {
      "name": "540p away",
-     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=Sn43-zSuWd2MKeUTcpPkTw&e=1798431823"
+     "url": "https://x2.euinsat.click/live3/F173/index.m3u8?st=0o1Iyc8PNFVERgG6SZ6ijw&e=1798433616"
     }
    ]
   }
