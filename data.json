@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-28T21:01:52.325357+00:00",
+ "generated": "2026-12-28T21:16:57.219319+00:00",
  "games": [
   {
    "title": "Vegas - Minnesota (english(int))",
    "feeds": [
     {
      "name": "720p",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=rTmOM3HZohMhMYVyqtzdEw&e=1798501337"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=kM0OtX7rLIIX5hyltQl5ow&e=1798503039"
     },
     {
      "name": "540p",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=ntyWfWa9ftXTIWCXBALZtw&e=1798501338"
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=mDwKdNkizwn60hWVRXpPJQ&e=1798503041"
     }
    ]
   }
