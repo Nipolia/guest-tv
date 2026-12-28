@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T00:31:58.178733+00:00",
+ "generated": "2026-12-28T00:47:02.025102+00:00",
  "games": [
   {
    "title": "Boston - New Jersey",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=pJC7Gk88BuklbFiRznWHSQ&e=1798428094"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=rWseArTkx3HltW-X6QP-eQ&e=1798429296"
     },
     {
      "name": "720p home",
@@ -45,11 +45,15 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=h0Oy_QV81p25r-n6ZNsbEA&e=1798428007"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=BqKHK8EaFRcwYYYAbrPR_A&e=1798429299"
     },
     {
      "name": "1080p french",
      "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=3keV0XWVduIB1CngeQF4iQ&e=1798428041"
+    },
+    {
+     "name": "540p french",
+     "url": "https://x2.euinsat.click/live3/F146/index.m3u8?st=bKKpa3n6lFrnHIJdMa9PMQ&e=1798428040"
     }
    ]
   },
@@ -58,7 +62,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=YKQAO2IjsdDStZMMOrEgBQ&e=1798428113"
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=rtCBbi6kul6AjNg5h0wbtw&e=1798428987"
     },
     {
      "name": "720p away",
