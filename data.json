@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-30T21:16:50.233497+00:00",
+ "generated": "2026-12-30T21:31:51.795183+00:00",
  "games": [
   {
    "title": "Washington - NY",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=2n3v3iYSRTe74LLXxS51PQ&e=1798674905"
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=uIsyshdvLVtfmCun01_y_Q&e=1798676616"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=aC6e-1qqlk_IR9_fyQoUdQ&e=1798674876"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=1fARF8qdYRX6IsxEnqZRxA&e=1798676576"
     }
    ]
   }
