@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:47:00.436840+00:00",
+ "generated": "2026-12-30T05:01:53.432984+00:00",
  "games": [
   {
    "title": "San Jose - Calgary",
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=d5hNfJ3II_qGKMp0hk7SLQ&e=1798616163"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=CWBU2I7NFd7iVU3BbL2LgA&e=1798617120"
     },
     {
      "name": "540p away",
-     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=09RtiaWbI6P4ccdffwEEVw&e=1798616458"
+     "url": "https://x2.euinsat.click/live3/F172/index.m3u8?st=FKsPhFn3CxgRN_ID2YcGpg&e=1798617437"
     }
    ]
   },
