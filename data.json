@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-30T06:01:51.708452+00:00",
+ "generated": "2026-12-30T06:16:57.315323+00:00",
  "games": [
   {
    "title": "San Jose - Calgary",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=DDwkPQhQwjuiBwsXwMQSrg&e=1798619876"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=PxCvwhvKqmVQxPvQGugaug&e=1798621798"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=VnvOPcu-eQj1effqvk2F_A&e=1798619849"
+     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=PHU4vNnLKNuB3vTyGuN60A&e=1798621772"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=MeGQp4eaWTgPDcbBc0MkdA&e=1798619816"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=Kt8oJpDu22Ur8YCXtq_XhQ&e=1798621737"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=l9M1kW8HKQp6Vtze2kbSbg&e=1798619956"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=W5OCDx6PtmxYD6_82ks70g&e=1798621878"
     }
    ]
   },
@@ -37,7 +37,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=eYr-AiUbrccfgYfr9TCjAA&e=1798620010"
+     "url": "https://x1.euinsat.click/live3/F174/index.m3u8?st=ZsXqEOlharHr_oLcPHAfHA&e=1798621929"
     }
    ]
   },
@@ -46,11 +46,15 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F175/index.m3u8?st=jesZi5eknM_v_RFyh7lR7Q&e=1798620043"
+     "url": "https://x2.euinsat.click/live3/F175/index.m3u8?st=-pa_hX640hOyQXlcGFKGUA&e=1798621966"
     },
     {
      "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=v71Y8C1RtGHSNJVO5DFgMQ&e=1798620045"
+     "url": "https://x2.euinsat.click/live3/F68/index.m3u8?st=v1gXAR4POPOgxsdCHw_uSQ&e=1798621969"
+    },
+    {
+     "name": "away",
+     "url": "https://x1.euinsat.click/live3/F177/index.m3u8?st=BcwDxlVxd9f6Tt53jtNMRA&e=1798621995"
     }
    ]
   }
