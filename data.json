@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T23:31:59.795377+00:00",
+ "generated": "2026-12-30T23:47:01.939566+00:00",
  "games": [
   {
    "title": "Edmonton - Boston",
    "feeds": [
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=J7mi6zhu7YD6_3Z-T4w51Q&e=1798683181"
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=ZbH50rtHOJw20FKNSOtaRw&e=1798684912"
     }
    ]
   },
@@ -15,11 +15,24 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=_WQ4TsCgo0vIF0GNzFGJBA&e=1798683161"
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=0nvghSiCKbvarYyAHvaWhg&e=1798684873"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=E_OjOOwWAVAiIks7Vja_xA&e=1798683125"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=OB5cXshG8utSKaPkAsM5nA&e=1798684835"
+    }
+   ]
+  },
+  {
+   "title": "Buffalo - Florida",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=EP60-6xcWtq7UAyM4Zd4Cw&e=1798684907"
+    },
+    {
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=jVHNeNLnIvz9Is1xRAVpNA&e=1798684887"
     }
    ]
   }
