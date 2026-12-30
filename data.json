@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:16:55.455652+00:00",
+ "generated": "2026-12-30T04:31:55.181872+00:00",
  "games": [
   {
    "title": "San Jose - Calgary",
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=hEt6FzQBGk_Z5yN7Jc-fLg&e=1798614175"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=BlQ_KBemjToR237WMj3x_g&e=1798615523"
     }
    ]
   },
@@ -42,15 +42,6 @@
     {
      "name": "540p home",
      "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=X6uLQSZoLYSP5RymeajaoA&e=1798614250"
-    }
-   ]
-  },
-  {
-   "title": "Philadelphia - Seattle",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=YHt5CUfDmM7wTlDMEGEEAA&e=1798614331"
     }
    ]
   },
