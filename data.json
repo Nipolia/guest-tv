@@ -1,16 +1,69 @@
 {
- "generated": "2026-12-28T22:02:02.091857+00:00",
+ "generated": "2026-12-30T04:02:59.585848+00:00",
  "games": [
   {
-   "title": "Vegas - Minnesota (english(int))",
+   "title": "San Jose - Calgary",
    "feeds": [
     {
-     "name": "720p",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=vfsxue25U0FWpXa6HcDxNA&e=1798504725"
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=R-AaGpTcGZcB8uQCoSUXMA&e=1798612339"
     },
     {
-     "name": "540p",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=3yMtK0mb_Lds95wE9f3ZnQ&e=1798504726"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=Q1hOCetqADkJJmNT5hFYBA&e=1798612314"
+    }
+   ]
+  },
+  {
+   "title": "Vegas - Chicago",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=-9g9OaB3U2AwUAx9oT4n4A&e=1798612287"
+    }
+   ]
+  },
+  {
+   "title": "New Jersey - Utah",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=wwcitplKDTxcm7OkEiKYKQ&e=1798612408"
+    },
+    {
+     "name": "540p away",
+     "url": "https://x1.euinsat.click/live3/F172/index.m3u8?st=kiJ0ATGYXgBAmw3TpB9OzQ&e=1798612423"
+    }
+   ]
+  },
+  {
+   "title": "St. Louis - Colorado",
+   "feeds": [
+    {
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F140/index.m3u8?st=CHQFBE-fp3WmnEqkbLKPaQ&e=1798612363"
+    }
+   ]
+  },
+  {
+   "title": "Philadelphia - Seattle",
+   "feeds": [
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F174/index.m3u8?st=TtZkT5JqKy7lx3o98QenbQ&e=1798612450"
+    }
+   ]
+  },
+  {
+   "title": "Toronto - Anaheim",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F175/index.m3u8?st=odooihGdfZ02yBTMw0LUAg&e=1798612482"
+    },
+    {
+     "name": "540p home",
+     "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=n44py-7pUj7MkMR4cJW3zQ&e=1798612484"
     }
    ]
   }
