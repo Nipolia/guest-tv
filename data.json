@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-30T05:31:54.968562+00:00",
+ "generated": "2026-12-30T05:47:00.315689+00:00",
  "games": [
   {
    "title": "San Jose - Calgary",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=18nkIekxRpyjdBsNnLMK3A&e=1798617988"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=DDwkPQhQwjuiBwsXwMQSrg&e=1798619876"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=cXHfZ-ErrTQoH_8rH8vVSg&e=1798617961"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=VnvOPcu-eQj1effqvk2F_A&e=1798619849"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=Szk35Iv8oo3wVEl2EwmMpA&e=1798619044"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=MeGQp4eaWTgPDcbBc0MkdA&e=1798619816"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=oUvgESNwYHLsITFIpVtRfw&e=1798618059"
+     "url": "https://x1.euinsat.click/live3/F171/index.m3u8?st=l9M1kW8HKQp6Vtze2kbSbg&e=1798619956"
     }
    ]
   },
@@ -37,7 +37,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=ZdodOewVkdXadbEptP9KVQ&e=1798618111"
+     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=eYr-AiUbrccfgYfr9TCjAA&e=1798620010"
     }
    ]
   },
@@ -46,11 +46,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=XcdDsFKg8l6rEiBO1B7ygQ&e=1798618140"
+     "url": "https://x2.euinsat.click/live3/F175/index.m3u8?st=jesZi5eknM_v_RFyh7lR7Q&e=1798620043"
     },
     {
      "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=IGU4Tw_cBSCI3v7mGtB9SA&e=1798619362"
+     "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=v71Y8C1RtGHSNJVO5DFgMQ&e=1798620045"
     }
    ]
   }
