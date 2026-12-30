@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T08:32:01.878829+00:00",
+ "generated": "2026-12-30T08:46:53.955942+00:00",
  "games": [
   {
    "title": "San Jose - Calgary",
@@ -42,10 +42,6 @@
     {
      "name": "540p home",
      "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=q6gYevkhizy1IzvbKQdPDQ&e=1798629675"
-    },
-    {
-     "name": "away",
-     "url": "https://x2.euinsat.click/live3/F177/index.m3u8?st=Q7tPyFQTBI0G8vR2eAJO6g&e=1798629701"
     }
    ]
   }
