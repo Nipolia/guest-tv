@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-30T08:46:53.955942+00:00",
+ "generated": "2026-12-30T09:02:00.902757+00:00",
  "games": [
   {
    "title": "San Jose - Calgary",
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=QdNcvt-ADSLC1ap1pLi80w&e=1798629501"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=JGiHekmITYQb87wx0mpZLg&e=1798631434"
     },
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=x9x33qoLpTAshnaPfioQ6g&e=1798629473"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=r1QHP9MN0j76zst3U3a2jg&e=1798631403"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=UQ_nYzyZ0hpHlWZU17xluQ&e=1798629440"
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=XzNqhEbx_u-vGNCTUbgJPg&e=1798631367"
     }
    ]
   },
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F174/index.m3u8?st=34_rRHcLwKWhITu7qUFpBw&e=1798629631"
+     "url": "https://x1.euinsat.click/live3/F174/index.m3u8?st=c-pck5zthllkUjoFqA9HPg&e=1798631564"
     }
    ]
   },
@@ -37,11 +37,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=w7vTEdRBPAv6r0wSOHPRpQ&e=1798629672"
+     "url": "https://x1.euinsat.click/live3/F175/index.m3u8?st=Ic5x3clqpoA7WeHX191YHg&e=1798631600"
     },
     {
      "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F68/index.m3u8?st=q6gYevkhizy1IzvbKQdPDQ&e=1798629675"
+     "url": "https://x2.euinsat.click/live3/F68/index.m3u8?st=pLDBIa1MTVgjgFx6fyGc1A&e=1798631601"
     }
    ]
   }
