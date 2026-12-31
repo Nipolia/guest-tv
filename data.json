@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:02:00.789793+00:00",
+ "generated": "2026-12-31T05:16:54.329071+00:00",
  "games": [
   {
    "title": "Edmonton - Boston",
@@ -28,7 +28,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=mukrgcMuu0DXEeGhgYF55Q&e=1798703811"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=xMEqamhkFCjOd-oKsrCvag&e=1798704831"
     },
     {
      "name": "720p away",
