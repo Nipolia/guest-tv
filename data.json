@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T20:31:54.242820+00:00",
+ "generated": "2026-12-31T20:46:59.584245+00:00",
  "games": [
   {
    "title": "Carolina - Detroit",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=_i11RXdkA8IbutjGoVcxLw&e=1798758410"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=83Y0uVbRn20t2oKaAOaxbg&e=1798760218"
     }
    ]
   },
@@ -15,15 +15,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=oKBuFvR3mPehghrDV1rjbA&e=1798758473"
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=3Lg6jxH8u2k6V96k10A_3w&e=1798760286"
     },
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=5yh_jTezbodPMtbtVkIxag&e=1798759797"
-    },
-    {
-     "name": "1080p french",
-     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=jknEnFTwwgEf324IPn_O8A&e=1798758481"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=fzOHRFEkZKSMwgNPq51bXg&e=1798760253"
     }
    ]
   },
@@ -32,11 +28,15 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=EW28dtKVciUJM-ocXLEymQ&e=1798759800"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=8nra24cWX7Fn9j0rDgZLBQ&e=1798760194"
     },
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=I6aP3AeHizcVnW1CCXk4yw&e=1798758377"
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=PQIFsd95wPGRoq11ieMr4w&e=1798760179"
+    },
+    {
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F179/index.m3u8?st=LTjgEEevU5g0ci6t3e6E-w&e=1798760468"
     }
    ]
   },
@@ -45,11 +45,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=g8TL7z9-1fprbTwIE-EETg&e=1798758509"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=92BaZmgZNbPVxOgutWBAOw&e=1798760318"
     },
     {
      "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=mbQzVC3kad3pTFgqhcMfuQ&e=1798758490"
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=XFXx0fxM31EwRHCjOpekUA&e=1798760299"
     }
    ]
   },
@@ -58,7 +58,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=KQyZNNcw_i2g4ZdZw1P7Dw&e=1798759807"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=tnRPtjwAB5xfzabCzY5W7g&e=1798760331"
     }
    ]
   }
