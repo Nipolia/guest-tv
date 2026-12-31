@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-31T02:31:57.115246+00:00",
+ "generated": "2026-12-31T02:47:00.324103+00:00",
  "games": [
   {
    "title": "Edmonton - Boston",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=2LOOeiE3Pa67OCYWvXdHwg&e=1798694869"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=k5ro3T8UyliAduf4qh4UMQ&e=1798695180"
     },
     {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=xWCpRAU-mGM4c6PfLxHuMw&e=1798693490"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=dq7X4MtPyNrgrDBLGclQ4g&e=1798695125"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=T0t-GlJCHJfp8XJ0i7FN5g&e=1798693423"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=XugBPWnMOKWFXeMPCErUNQ&e=1798695111"
     },
     {
      "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=4XXUhb7uXtKT9VeKpg7kBw&e=1798693398"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=aNr-GV3hNfI9A0k445e3_Q&e=1798695094"
     }
    ]
   },
@@ -32,7 +32,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=KcWuZF5jHsOH7PMROfUq-g&e=1798693503"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=iA7TIxxzq98K1tYPfcxDgg&e=1798695195"
     }
    ]
   },
@@ -41,11 +41,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=C7ncD4R7u4lMOr6Rksjcgw&e=1798693522"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=s3b1MgEWBzC4s4N2yFPrJw&e=1798695227"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=J5rgtFvB3L4ub1OimBYMKA&e=1798694256"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=I0GEHmFDZH7W3h19PO-WTg&e=1798695243"
     }
    ]
   }
