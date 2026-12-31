@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T18:01:56.637276+00:00",
+ "generated": "2026-12-31T18:16:52.169962+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Tampa Bay",
    "feeds": [
     {
      "name": "1080p french",
-     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=KDCsV0b46HV23Ztn-h0fxg&e=1798749872"
+     "url": "https://x2.euinsat.click/live3/F183/index.m3u8?st=wpm578dGGgA9dPQKbXR2Og&e=1798751534"
     }
    ]
   },
@@ -15,7 +15,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F179/index.m3u8?st=n4fZAGVvC7ngHUlQi61Gpg&e=1798749838"
+     "url": "https://x2.euinsat.click/live3/F179/index.m3u8?st=d5mJYhBUI4at9OVbYzf-AA&e=1798751496"
     }
    ]
   }
