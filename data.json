@@ -1,25 +1,16 @@
 {
- "generated": "2026-12-31T08:31:53.350155+00:00",
+ "generated": "2026-12-31T08:46:54.616937+00:00",
  "games": [
   {
    "title": "Edmonton - Boston",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=jaMcM5Sw0YHXgy91BayInA&e=1798715796"
-    },
-    {
      "name": "540p home",
      "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=j6VM0G7rPd8x8AylSB365Q&e=1798715796"
-    }
-   ]
-  },
-  {
-   "title": "Seattle - Vancouver",
-   "feeds": [
+    },
     {
-     "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=k2Z13-7zIIB2vkGqmxh7sQ&e=1798715888"
+     "name": "432p home",
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=jaMcM5Sw0YHXgy91BayInA&e=1798715796"
     }
    ]
   },
@@ -29,10 +20,6 @@
     {
      "name": "1080p home",
      "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=8_r2ps51UF9VHWOgerQjoA&e=1798715912"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=xhyq6OXC1nHZegh7EkdaVQ&e=1798715951"
     }
    ]
   }
