@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:16:54.164626+00:00",
+ "generated": "2026-12-31T19:31:58.902344+00:00",
  "games": [
   {
    "title": "Carolina - Detroit",
@@ -15,15 +15,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=ymICVyUGLL7WURm7zJmYnA&e=1798754900"
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=7aWvsOkMBcIJCBmZedjkyQ&e=1798755697"
     },
     {
      "name": "1080p home",
      "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=KNQ4Vjw7fKnFPAZjLYL8jw&e=1798754883"
-    },
-    {
-     "name": "540p french",
-     "url": "https://x2.euinsat.click/live3/F146/index.m3u8?st=dbc864Tnlzae_vCL8nJ4ug&e=1798754911"
     }
    ]
   },
@@ -45,7 +41,7 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=zU9V80MKI4p2qMTn_9zCzA&e=1798754938"
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=WeOis4iOgwERZ2Ug4A22gw&e=1798756213"
     },
     {
      "name": "540p home",
