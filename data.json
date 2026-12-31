@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-31T00:31:55.994246+00:00",
+ "generated": "2026-12-31T00:47:03.652814+00:00",
  "games": [
   {
    "title": "Edmonton - Boston",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=MjEpYMzY2R1KLEXaHNSWgA&e=1798686640"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=qi__9fyVDTad-BNwdZhl1Q&e=1798688331"
     },
     {
      "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=Km--ERWhNY7oedfn2UFcrQ&e=1798686644"
+     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=pQklXTvZg9TSleuDxR2dPw&e=1798688333"
     }
    ]
   },
@@ -19,11 +19,11 @@
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=b_8G6cmp9qU4prMWquMRMQ&e=1798687704"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=mqcvaIyins97CubO0PxhLg&e=1798688322"
     },
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=t1JSFdfPuK-how7uvHOjTg&e=1798687394"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=Re8aLa4vHSoqwZmIaP34vg&e=1798688286"
     }
    ]
   }
