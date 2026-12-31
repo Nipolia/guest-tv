@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:32:00.350361+00:00",
+ "generated": "2026-12-31T05:46:56.500454+00:00",
  "games": [
   {
    "title": "Edmonton - Boston",
@@ -18,7 +18,7 @@
    "title": "Seattle - Vancouver",
    "feeds": [
     {
-     "name": "720p away",
+     "name": "1080p away",
      "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=3xP-c_WRbtWnLed1y97yxA&e=1798705501"
     }
    ]
