@@ -1,64 +1,21 @@
 {
- "generated": "2026-12-31T22:01:54.456608+00:00",
+ "generated": "2026-12-31T22:16:50.308832+00:00",
  "games": [
-  {
-   "title": "Carolina - Detroit",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=YIqdg-osyNbQ4NNtTkKDog&e=1798763795"
-    }
-   ]
-  },
-  {
-   "title": "Montr\u00e9al - Tampa Bay",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=aD7zXhCD6Ac3XemPB39VGg&e=1798765204"
-    },
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=vQbun1pEVqaSOstGH-oP2g&e=1798763829"
-    }
-   ]
-  },
-  {
-   "title": "Pittsburgh - Ottawa",
-   "feeds": [
-    {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=nNRlB99sJUuPh4QEyHDrLw&e=1798764892"
-    },
-    {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=CxK8Rv2Y7j7101mFHR9MJw&e=1798763767"
-    },
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F179/index.m3u8?st=osQgm3awdwHPMFRauWLIIA&e=1798764575"
-    }
-   ]
-  },
-  {
-   "title": "Washington - Columbus",
-   "feeds": [
-    {
-     "name": "1080p away",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=3pqnfJykLVgihlYmZOeDIQ&e=1798763903"
-    },
-    {
-     "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=6A8y8hxBQ5gtquh0T7Q-bQ&e=1798763882"
-    }
-   ]
-  },
   {
    "title": "St. Louis - Vegas",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=lHhM6ZxMbQTz8Oid9-xBwg&e=1798763917"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=6bK5dPU-pUTkRpdBjrbL0Q&e=1798765566"
+    }
+   ]
+  },
+  {
+   "title": "Colorado - Utah",
+   "feeds": [
+    {
+     "name": "1080p english",
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=vJ0-TCxCJpV0pehBByQ2WA&e=1798765584"
     }
    ]
   }
