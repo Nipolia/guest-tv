@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:16:55.813276+00:00",
+ "generated": "2026-12-31T20:31:54.242820+00:00",
  "games": [
   {
    "title": "Carolina - Detroit",
@@ -19,7 +19,11 @@
     },
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=98hKNeDTm24cLnJysYBVow&e=1798758445"
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=5yh_jTezbodPMtbtVkIxag&e=1798759797"
+    },
+    {
+     "name": "1080p french",
+     "url": "https://x1.euinsat.click/live3/F183/index.m3u8?st=jknEnFTwwgEf324IPn_O8A&e=1798758481"
     }
    ]
   },
@@ -28,7 +32,7 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=3numf3oYxWOI36Ccp1-5OA&e=1798758393"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=EW28dtKVciUJM-ocXLEymQ&e=1798759800"
     },
     {
      "name": "720p home",
@@ -54,7 +58,7 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=1V4LfxAd57Ndv5IMbTgoBA&e=1798758516"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=KQyZNNcw_i2g4ZdZw1P7Dw&e=1798759807"
     }
    ]
   }
