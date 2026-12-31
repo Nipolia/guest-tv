@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T23:01:57.306992+00:00",
+ "generated": "2026-12-31T23:16:55.582449+00:00",
  "games": [
   {
    "title": "St. Louis - Vegas",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=Xr8X0W8zStqaTT0Ug5CwbQ&e=1798767276"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=ijtkAsLqcbeVHIAqcdqZNg&e=1798769014"
     }
    ]
   },
@@ -15,11 +15,11 @@
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=F5Ayvco3dBPIlN-E9bfg3w&e=1798767303"
+     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=9iTmm-glcg1B2fF_Y9QH9A&e=1798769052"
     },
     {
      "name": "540p english",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=5a2MB6gWhd_q8_dxF9-VIA&e=1798767304"
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=lKtdPo6wKomNaHAKXfFgrg&e=1798769052"
     }
    ]
   }
