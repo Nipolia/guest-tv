@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:16:50.308832+00:00",
+ "generated": "2026-12-31T22:31:48.936862+00:00",
  "games": [
   {
    "title": "St. Louis - Vegas",
@@ -7,15 +7,6 @@
     {
      "name": "1080p home",
      "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=6bK5dPU-pUTkRpdBjrbL0Q&e=1798765566"
-    }
-   ]
-  },
-  {
-   "title": "Colorado - Utah",
-   "feeds": [
-    {
-     "name": "1080p english",
-     "url": "https://x2.euinsat.click/live3/F119/index.m3u8?st=vJ0-TCxCJpV0pehBByQ2WA&e=1798765584"
     }
    ]
   }
