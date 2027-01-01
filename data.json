@@ -1,20 +1,16 @@
 {
- "generated": "2027-01-01T02:02:06.383515+00:00",
+ "generated": "2027-01-01T02:16:58.227984+00:00",
  "games": [
   {
    "title": "Colorado - Utah",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=UEYgZo1pzUhzlgW4E40akQ&e=1798777744"
+     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=evEy2yTDyO2aJGnqsc7G7A&e=1798780409"
     },
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=Mo2Cb0a3aNkYQSNCq_38sA&e=1798779364"
-    },
-    {
-     "name": "540p english",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=W47BidEBGC-D5h2JquVQYg&e=1798777744"
+     "url": "https://x1.euinsat.click/live3/F119/index.m3u8?st=GR7U5m65M_0mYLrR448nXA&e=1798780409"
     }
    ]
   },
@@ -23,7 +19,11 @@
    "feeds": [
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F181/index.m3u8?st=ZHL8wzKFcbKw08Cd_8h78g&e=1798777865"
+     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=vLBsBVuYzLmT5tcRH0LQCQ&e=1798779719"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F181/index.m3u8?st=hJAiRSZGKYHUUqi8aC52uQ&e=1798779724"
     }
    ]
   }
