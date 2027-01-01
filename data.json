@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T20:16:59.217031+00:00",
+ "generated": "2027-01-01T20:32:03.843681+00:00",
  "games": [
   {
    "title": "Boston - Chicago",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=NVPmMXWOqEcFLLAdaUBYgA&e=1798843895"
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=-YK8qIQMitWhuXDcqRQXBw&e=1798845114"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=oX-3LbaKeQ4kRFtXVENT0g&e=1798843231"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=hbq3e7G3pL6kPdyFUlHsnA&e=1798845145"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=1dcAMFmLeb7kczAkLrq9hw&e=1798843127"
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=FnzzF1hO0qiLcEnqiZYfjw&e=1798845024"
     }
    ]
   },
@@ -27,8 +27,25 @@
    "title": "New Jersey - Anaheim",
    "feeds": [
     {
-     "name": "540p home",
-     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=UkuFhRy6y_ddamth5ChX1Q&e=1798843296"
+     "name": "1080p home",
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=HoPfpLHHBzK0OC8Vz2b5Tg&e=1798845226"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=7c-__-l3apgA81R8EiSEVg&e=1798845260"
+    }
+   ]
+  },
+  {
+   "title": "Philadelphia - San Jose",
+   "feeds": [
+    {
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=yM2sYumkt5XRGWFqfhwYxg&e=1798845282"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=C6Jak5lAgybV6ccW8o4Ppg&e=1798845314"
     }
    ]
   }
