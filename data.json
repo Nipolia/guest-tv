@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:31:54.300890+00:00",
+ "generated": "2027-01-01T23:46:51.320051+00:00",
  "games": [
   {
    "title": "New Jersey - Anaheim",
@@ -10,7 +10,11 @@
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=Ax9oqqKUynzIYqKUzCOYQw&e=1798856662"
+     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=sHHGNbNRPx1Tvu6qZjW0bA&e=1798857834"
+    },
+    {
+     "name": "540p home",
+     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=VBaQEqnusyVHVOxidBt6rg&e=1798857834"
     }
    ]
   },
@@ -19,11 +23,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=ZNAlZP4ZFPSNrmsXkLJ3cA&e=1798856685"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=011AoOl_CEfYZIyNTiWjlw&e=1798856725"
+     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=p7r2OfqfdAxtxggyCcBAUw&e=1798857209"
     }
    ]
   },
