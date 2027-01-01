@@ -1,33 +1,16 @@
 {
- "generated": "2027-01-01T22:46:53.986500+00:00",
+ "generated": "2027-01-01T23:01:54.540119+00:00",
  "games": [
-  {
-   "title": "Boston - Chicago",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=nOLOLMQ7i1HD1TaOh0DPRg&e=1798852940"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=DJiatlRA876ujsOUOkbCpw&e=1798852974"
-    }
-   ]
-  },
   {
    "title": "New Jersey - Anaheim",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=jSDmxFtM2SttzQLux2l-ig&e=1798853037"
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=0csHs_ZGMvpkMQZOIJHgrg&e=1798854798"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=PUe1V6ZsoKkrIr_LLgtaPQ&e=1798854139"
-    },
-    {
-     "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=MmbMT-4i7sC6JSDTRsq0EQ&e=1798853040"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=A_LaUicIBpLZ7KbnN0ZAcg&e=1798854838"
     }
    ]
   },
@@ -35,12 +18,12 @@
    "title": "Philadelphia - San Jose",
    "feeds": [
     {
-     "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=IZPdYiGXrJ6ijtkx_ycNhw&e=1798854140"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=pZJSliFP46pbPVt0gmeoOg&e=1798854856"
     },
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=Cg6NJLkfpx2nD-9KpQZqjQ&e=1798853089"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=GzxAFL9ykikqhw0QP2U_eA&e=1798854900"
     }
    ]
   },
@@ -49,7 +32,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=FsjAt26ITwH0y5EhESaCyA&e=1798853136"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=432EB_bMNeuecb4SULFbyA&e=1798854915"
     }
    ]
   }
