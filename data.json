@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T21:46:57.756380+00:00",
+ "generated": "2027-01-01T22:02:04.164873+00:00",
  "games": [
   {
    "title": "Boston - Chicago",
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=6fv-YswKxSFRdyQSILbOKA&e=1798849093"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=xd3uW-4z_LZXI6A7X6LIBQ&e=1798851046"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=2yGVZfB5TbmLQJpddXOwnQ&e=1798849136"
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=reancspiduQDA5d5TDnYQg&e=1798851086"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=gvPZ_f94vcbuy4RuZDitCg&e=1798849009"
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=Q12Li4e0HnRY3KOOnm0Qmg&e=1798850987"
     }
    ]
   },
@@ -28,11 +28,11 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=C89fHKL4bcIFTLfTNsRYbg&e=1798849230"
+     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=os2RUwCGKXLvVfXpKcYzXw&e=1798851176"
     },
     {
      "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=hSoY7nyOS4rMHVH6IxiH4A&e=1798849271"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=_vGr_XbiFYTassP2iKediw&e=1798851221"
     }
    ]
   },
@@ -40,12 +40,12 @@
    "title": "Philadelphia - San Jose",
    "feeds": [
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=qviLsoCSkK0gUiASA3TsIg&e=1798849339"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=af9qFw8HZEzycDyhxknzFA&e=1798851239"
     },
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=xieju_rjcQ2ELiox7BCyww&e=1798850384"
+     "name": "720p away",
+     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=_FAUoPEcpTYdkjYyXBYpVA&e=1798851283"
     }
    ]
   }
