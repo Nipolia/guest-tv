@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T02:16:58.227984+00:00",
+ "generated": "2027-01-01T02:33:50.409504+00:00",
  "games": [
   {
    "title": "Colorado - Utah",
    "feeds": [
     {
      "name": "1080p english",
-     "url": "https://x1.euinsat.click/live3/F139/index.m3u8?st=evEy2yTDyO2aJGnqsc7G7A&e=1798780409"
+     "url": "https://x2.euinsat.click/live3/F139/index.m3u8?st=UYErcZgJEV4cMQT9mlOxjA&e=1798780775"
     },
     {
      "name": "1080p english",
