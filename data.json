@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T20:46:50.476343+00:00",
+ "generated": "2027-01-01T21:01:56.332586+00:00",
  "games": [
   {
    "title": "Boston - Chicago",
    "feeds": [
     {
-     "name": "1080p home",
-     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=-YK8qIQMitWhuXDcqRQXBw&e=1798845114"
+     "name": "720p home",
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=J7jocQrV3Dq1H6tI193WWQ&e=1798847124"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=hbq3e7G3pL6kPdyFUlHsnA&e=1798845145"
+     "url": "https://x2.euinsat.click/live3/F133/index.m3u8?st=0y9xpUfh_Jxin9RnT-9CYg&e=1798847165"
     }
    ]
   },
@@ -19,7 +19,7 @@
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=FnzzF1hO0qiLcEnqiZYfjw&e=1798845024"
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=-DIox-mg-NczQQwoC4NPpw&e=1798847029"
     }
    ]
   },
@@ -28,11 +28,15 @@
    "feeds": [
     {
      "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=HoPfpLHHBzK0OC8Vz2b5Tg&e=1798845226"
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=C-kFIs_LSN31XCKbw1KP4A&e=1798847249"
     },
     {
      "name": "720p away",
-     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=7c-__-l3apgA81R8EiSEVg&e=1798845260"
+     "url": "https://x1.euinsat.click/live3/F135/index.m3u8?st=U0hp4QzjqTj6F8S411gUWw&e=1798847281"
+    },
+    {
+     "name": "540p home",
+     "url": "https://x2.euinsat.click/live3/F69/index.m3u8?st=OX57Tmy4NDAnfwYMx87dNQ&e=1798847250"
     }
    ]
   },
@@ -40,12 +44,12 @@
    "title": "Philadelphia - San Jose",
    "feeds": [
     {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=6Z0xPBa5xLqidU0Jd59Zxg&e=1798846884"
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F137/index.m3u8?st=ggP_BEAw-vX--0N0E_0WLw&e=1798847321"
     },
     {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F137/index.m3u8?st=C6Jak5lAgybV6ccW8o4Ppg&e=1798845314"
+     "name": "720p home",
+     "url": "https://x1.euinsat.click/live3/F136/index.m3u8?st=jnrudwEBEPSvTH_zcjjFRA&e=1798847296"
     }
    ]
   }
