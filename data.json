@@ -1,18 +1,4 @@
 {
- "generated": "2027-01-01T06:31:56.060190+00:00",
- "games": [
-  {
-   "title": "Winnipeg - Calgary",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F140/index.m3u8?st=pf26QV9jRb30F51vd42_yw&e=1798795033"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F171/index.m3u8?st=lwjsBGs6C_pxCOifoe7GAw&e=1798795062"
-    }
-   ]
-  }
- ]
+ "generated": "2027-01-01T06:46:44.922498+00:00",
+ "games": []
 }
