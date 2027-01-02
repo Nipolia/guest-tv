@@ -1,4 +1,32 @@
 {
- "generated": "2027-01-02T17:31:50.423498+00:00",
- "games": []
+ "generated": "2027-01-02T17:46:53.355992+00:00",
+ "games": [
+  {
+   "title": "Montr\u00e9al - Florida",
+   "feeds": [
+    {
+     "name": "1080p away",
+     "url": "https://x1.euinsat.click/live3/F132/index.m3u8?st=ETLipjSsckrtz3Kks9P0tw&e=1798922412"
+    }
+   ]
+  },
+  {
+   "title": "Montr\u00e9al - Florida (english(int))",
+   "feeds": [
+    {
+     "name": "720p",
+     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=NBHsXzEQMsVq5jPFWOj6Tg&e=1798922416"
+    }
+   ]
+  },
+  {
+   "title": "Montr\u00e9al - Florida (french(ca))",
+   "feeds": [
+    {
+     "name": "540p",
+     "url": "https://x2.euinsat.click/live3/F146/index.m3u8?st=AVzXaST1d4L3iBNPIKKR2A&e=1798922427"
+    }
+   ]
+  }
+ ]
 }
