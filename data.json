@@ -1,38 +1,12 @@
 {
- "generated": "2027-01-01T23:46:51.320051+00:00",
+ "generated": "2027-01-02T00:01:54.217006+00:00",
  "games": [
-  {
-   "title": "New Jersey - Anaheim",
-   "feeds": [
-    {
-     "name": "1080p home",
-     "url": "https://x2.euinsat.click/live3/F134/index.m3u8?st=A1Ht1T3fq0tCmS6CGcZlYg&e=1798856629"
-    },
-    {
-     "name": "720p away",
-     "url": "https://x2.euinsat.click/live3/F135/index.m3u8?st=sHHGNbNRPx1Tvu6qZjW0bA&e=1798857834"
-    },
-    {
-     "name": "540p home",
-     "url": "https://x1.euinsat.click/live3/F69/index.m3u8?st=VBaQEqnusyVHVOxidBt6rg&e=1798857834"
-    }
-   ]
-  },
-  {
-   "title": "Philadelphia - San Jose",
-   "feeds": [
-    {
-     "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F136/index.m3u8?st=p7r2OfqfdAxtxggyCcBAUw&e=1798857209"
-    }
-   ]
-  },
   {
    "title": "Minnesota - Pittsburgh",
    "feeds": [
     {
      "name": "720p home",
-     "url": "https://x1.euinsat.click/live3/F138/index.m3u8?st=629EVgUKMON_lHjCk2BeJg&e=1798856742"
+     "url": "https://x2.euinsat.click/live3/F138/index.m3u8?st=C3_tMvjLMIifyBpvBRQVCw&e=1798858459"
     }
    ]
   }
