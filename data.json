@@ -1,16 +1,29 @@
 {
- "generated": "2027-01-02T20:01:50.473944+00:00",
+ "generated": "2027-01-02T20:16:59.141264+00:00",
  "games": [
   {
    "title": "Montr\u00e9al - Florida",
    "feeds": [
     {
      "name": "1080p away",
-     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=ZVE792V1pTvkIws44LWSOA&e=1798929574"
+     "url": "https://x2.euinsat.click/live3/F132/index.m3u8?st=T-pN0q6Q4ypd8zRob4d8JA&e=1798931460"
     },
     {
      "name": "720p home",
-     "url": "https://x2.euinsat.click/live3/F131/index.m3u8?st=-yYRJu6iAqRelIC28sLMag&e=1798929536"
+     "url": "https://x1.euinsat.click/live3/F131/index.m3u8?st=ZAKrUrMsBsYvzneG5CiaYg&e=1798931412"
+    }
+   ]
+  },
+  {
+   "title": "Edmonton - Detroit",
+   "feeds": [
+    {
+     "name": "1080p home",
+     "url": "https://x1.euinsat.click/live3/F133/index.m3u8?st=U4TGs9A00I9KZ2SswDqlHw&e=1798931505"
+    },
+    {
+     "name": "720p away",
+     "url": "https://x1.euinsat.click/live3/F134/index.m3u8?st=-wFTcLvfMke0Lx7hPnc-FA&e=1798931518"
     }
    ]
   }
